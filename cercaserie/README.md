@@ -9,6 +9,8 @@ Cerca video d'epoca di ogni tipo (serie TV, film, documentari, cartoni, cinegior
 - **Wikimedia Commons**: video con i diritti verificati dalla comunità di Wikimedia, con link diretto al file.
 - **Library of Congress**: video visibili online. Per le vecchie serie TV di solito ci sono solo schede di catalogo, consultabili in sede a Washington, e il programma ne riporta il numero.
 
+- **Wikidata**: il database dietro WikiFlix. Contiene opere con stato "pubblico dominio" verificato dalla comunità e collegate a un video su Commons, Internet Archive o YouTube. Trova le opere con quel titolo e quelle legate a una persona o serie con quel nome, come i film di un attore o gli episodi di una serie, spesso con il titolo italiano.
+
 Per Commons e Library of Congress il programma tiene solo i video che hanno il termine cercato nel titolo, perché la ricerca a testo pieno porta molti risultati che non c'entrano.
 
 ## Uso
@@ -24,11 +26,19 @@ Con `--contesto` si aggiunge una parola o un nome che deve comparire anche nella
 
 Serve solo Python 3, senza librerie aggiuntive. Il report in Markdown finisce in `risultati/<termine>.md`.
 
+## Dove vederlo legalmente in Italia
+
+Per i titoli protetti il programma cerca su **TMDB** su quali piattaforme italiane sono disponibili: gratis, con pubblicità, in abbonamento, a noleggio o in acquisto. I dati sono di JustWatch.
+
+Serve un token di lettura TMDB gratuito, l'"API Read Access Token" della pagina API del tuo account su themoviedb.org, non la "API Key" corta. Nell'ambiente cloud lo aggiunge il proxy di rete; altrove si passa con `TMDB_TOKEN=...`. Senza token questa parte viene saltata e il resto funziona. Con `--no-streaming` la si disattiva.
+
+Alla fine il report riporta anche link già compilati per cercare a mano edizioni DVD e Blu-ray (Amazon.it, eBay.it), la pagina JustWatch e gli archivi senza un'interfaccia per programmi (INA Madelen, BFI Player, RaiPlay).
+
 ## Come classifica i risultati
 
 | Categoria | Significato |
 |---|---|
-| LIBERO | Su Internet Archive: marcato pubblico dominio e anteriore al 1964. Su Commons: pubblico dominio o Creative Commons |
+| LIBERO | Su Internet Archive: marcato pubblico dominio e anteriore al 1964. Su Commons: pubblico dominio o Creative Commons. Su Wikidata: pubblico dominio verificato |
 | DA VERIFICARE | Marcato pubblico dominio, ma l'anno manca o è successivo |
 | IN ARCHIVIO | Protetto, ma visibile gratis sul sito ufficiale dell'archivio |
 

@@ -7,6 +7,7 @@ Interroga direttamente i database degli archivi (non i motori di ricerca):
   - Europeana (cataloghi delle TV e cineteche pubbliche europee)
   - Wikimedia Commons (video con diritti verificati dalla comunità)
   - Library of Congress (video visibili online e schede di catalogo)
+  - Wikidata (opere in pubblico dominio collegate a Commons, Internet Archive, YouTube)
 
 Per ogni risultato indica lo stato dei diritti:
   LIBERO         marcato pubblico dominio e anteriore al 1964 (negli USA le
@@ -41,9 +42,12 @@ EUROPEANA_KEY = os.environ.get("EUROPEANA_KEY", "api2demo")  # chiave demo pubbl
 VIDEO_EXT = (".mp4", ".ogv", ".webm", ".mkv", ".avi", ".mpeg", ".mpg", ".m4v")
 
 
-def get_json(url, timeout=60, tentativi=4):
+def get_json(url, timeout=60, tentativi=4, accept="application/json"):
     """GET JSON; se il server chiede di rallentare (429/503) aspetta e riprova."""
-    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/json"})
+    headers = {"User-Agent": UA}
+    if accept:
+        headers["Accept"] = accept
+    req = urllib.request.Request(url, headers=headers)
     for n in range(tentativi):
         try:
             with urllib.request.urlopen(req, timeout=timeout) as r:
@@ -52,7 +56,9 @@ def get_json(url, timeout=60, tentativi=4):
             if e.code not in (429, 503) or n == tentativi - 1:
                 raise
             attesa = e.headers.get("Retry-After")
-            time.sleep(int(attesa) if attesa and attesa.isdigit() else 5 * 2 ** n)
+            secondi = int(attesa) if attesa and attesa.isdigit() else 5 * 2 ** n
+            print(f"  (il server chiede di rallentare: attendo {secondi} s)", file=sys.stderr)
+            time.sleep(min(secondi, 90))
 
 
 def parole_di(testo):
@@ -253,13 +259,136 @@ def loc_cerca(termine, massimo, contesto=None):
     return risultati, len(catalogo)
 
 
+# ---------------------------------------------------------------- Wikidata
+
+def sparql(query):
+    return get_json("https://query.wikidata.org/sparql?" +
+                    urllib.parse.urlencode({"query": query, "format": "json"}),
+                    timeout=90, accept=None, tentativi=2)["results"]["bindings"]
+
+
+def wd_cerca(termine, massimo, contesto=None):
+    """Wikidata (il database dietro WikiFlix): opere con stato di copyright
+    "pubblico dominio" verificato dalla comunità e collegate a un video su
+    Commons, Internet Archive o YouTube. Cerca opere col titolo uguale al
+    termine e opere legate a una persona o serie con quel nome (episodi,
+    interpreti, registi). Query divise in passi piccoli: quelle composte
+    vanno in timeout."""
+    varianti = {termine, termine.title(), termine.lower()}
+    labels = " ".join(f'"{v.replace(chr(34), "")}"@{l}' for v in varianti for l in ("en", "it"))
+    # passo 1: le entità che si chiamano come il termine
+    hits = sparql("SELECT DISTINCT ?hit WHERE { VALUES ?lab { %s } ?hit rdfs:label ?lab. } LIMIT 200" % labels)
+    ids = " ".join("wd:" + h["hit"]["value"].rsplit("/", 1)[1] for h in hits)
+    if not ids:
+        return [], 0
+    # passo 2: opere in pubblico dominio con video, che sono quelle entità (a)
+    # o vi sono collegate come episodi, interpreti, registi (b). Due query semplici:
+    # unite in una sola, o raggruppate lato server, vanno in timeout.
+    corpo = """ ?item wdt:P6216 wd:Q19652.
+      OPTIONAL { ?item wdt:P10 ?commons. } OPTIONAL { ?item wdt:P724 ?ia. }
+      OPTIONAL { ?item wdt:P1651 ?yt. } OPTIONAL { ?item wdt:P577 ?data. } } LIMIT 3000"""
+    grezze = sparql("SELECT ?item ?commons ?ia ?yt ?data WHERE { VALUES ?item { %s }" % ids + corpo)
+    grezze += sparql("SELECT ?item ?commons ?ia ?yt ?data WHERE { VALUES ?hit { %s } "
+                     "VALUES ?p { wdt:P179 wdt:P161 wdt:P57 } ?item ?p ?hit." % ids + corpo)
+    opere = {}
+    for x in grezze:
+        o = opere.setdefault(x["item"]["value"], {"item": {"value": x["item"]["value"]}})
+        for k in ("commons", "ia", "yt", "data"):
+            if k in x and k not in o:
+                o[k] = x[k]
+    righe = [o for o in opere.values() if any(k in o for k in ("commons", "ia", "yt"))][:massimo]
+    # passo 3: i titoli (separati, perché uniti al passo 2 rallentano troppo la query)
+    titoli = {}
+    if righe:
+        items = " ".join("wd:" + x["item"]["value"].rsplit("/", 1)[1] for x in righe)
+        for x in sparql('SELECT ?item ?lab WHERE { VALUES ?item { %s } ?item rdfs:label ?lab. '
+                        'FILTER(LANG(?lab) IN ("it", "en")) }' % items):
+            if x["lab"].get("xml:lang") == "it" or x["item"]["value"] not in titoli:
+                titoli[x["item"]["value"]] = x["lab"]["value"]
+    risultati = []
+    for x in righe:
+        v = {k: x[k]["value"] for k in x}
+        titolo = titoli.get(v["item"]) or v["item"].rsplit("/", 1)[1]
+        video = []
+        if v.get("commons"):
+            nome = urllib.parse.unquote(v["commons"].rsplit("/", 1)[1])
+            video.append(("Commons: " + nome, "https://commons.wikimedia.org/wiki/File:" + nome.replace(" ", "_")))
+        if v.get("ia"):
+            video.append(("Internet Archive: " + v["ia"], "https://archive.org/details/" + v["ia"]))
+        if v.get("yt"):
+            video.append(("YouTube: " + v["yt"], "https://www.youtube.com/watch?v=" + v["yt"]))
+        risultati.append({
+            "fonte": "Wikidata",
+            "categoria": "LIBERO",
+            "diritti": "pubblico dominio (verificato su Wikidata)",
+            "titolo": titolo,
+            "anno": v.get("data", "")[:4],
+            "fornitore": "Wikidata / WikiFlix",
+            "link": v["item"].replace("http://www.wikidata.org/entity/", "https://www.wikidata.org/wiki/"),
+            "popolarita": 0,
+            "video": video,
+        })
+    return risultati, len(risultati)
+
+
+# ---------------------------------------------------------------- dove vederlo in Italia (TMDB)
+
+TIPI_OFFERTA = (("free", "gratis"), ("ads", "gratis con pubblicità"), ("flatrate", "in abbonamento"),
+                ("rent", "a noleggio"), ("buy", "in acquisto"))
+
+
+def tmdb(percorso, **params):
+    # la chiave (token di lettura TMDB) la aggiunge il proxy di rete dell'ambiente;
+    # fuori da questo ambiente si può passare con la variabile TMDB_TOKEN
+    url = "https://api.themoviedb.org/3/" + percorso + "?" + urllib.parse.urlencode(params)
+    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/json",
+                                               "Authorization": "Bearer " + os.environ.get("TMDB_TOKEN", "proxy-injected")})
+    with urllib.request.urlopen(req, timeout=60) as r:
+        return json.load(r)
+
+
+def dove_vederlo(termine, quanti=3):
+    """Per i titoli che corrispondono al termine (serie e film), le piattaforme
+    italiane dove sono disponibili legalmente. Dati JustWatch tramite TMDB."""
+    trovati = []
+    for tipo, chiave_titolo, chiave_data in (("tv", "name", "first_air_date"), ("movie", "title", "release_date")):
+        for r in tmdb(f"search/{tipo}", query=termine, language="it-IT").get("results", [])[:quanti]:
+            prov = tmdb(f"{tipo}/{r['id']}/watch/providers").get("results", {}).get("IT", {})
+            offerte = {etichetta: sorted({p["provider_name"] for p in prov.get(k, [])})
+                       for k, etichetta in TIPI_OFFERTA if prov.get(k)}
+            trovati.append({
+                "tipo": "serie TV" if tipo == "tv" else "film",
+                "titolo": r.get(chiave_titolo, ""),
+                "originale": r.get("original_name") or r.get("original_title") or "",
+                "anno": (r.get(chiave_data) or "")[:4],
+                "popolarita": r.get("popularity", 0),
+                "offerte": offerte,
+                "link": prov.get("link") or f"https://www.themoviedb.org/{tipo}/{r['id']}",
+            })
+    return sorted(trovati, key=lambda x: -x["popolarita"])
+
+
+def link_di_ricerca(termine):
+    """Link già compilati per cercare a mano: edizioni DVD/Blu-ray e archivi
+    senza un'interfaccia per programmi."""
+    q = urllib.parse.quote_plus(termine)
+    return [
+        ("DVD e Blu-ray su Amazon.it", f"https://www.amazon.it/s?k={q}+dvd"),
+        ("DVD e Blu-ray su eBay.it (anche usati ed edizioni estere)", f"https://www.ebay.it/sch/i.html?_nkw={q}+dvd"),
+        ("Dove vederlo in Italia su JustWatch", f"https://www.justwatch.com/it/cerca?q={q}"),
+        ("INA Madelen, archivio della TV francese (a pagamento)", "https://madelen.ina.fr/"),
+        ("BFI Player, archivio britannico (in parte gratuito, solo dal Regno Unito)", "https://player.bfi.org.uk/"),
+        ("RaiPlay, comprese le Teche Rai", "https://www.raiplay.it/"),
+    ]
+
+
 # ---------------------------------------------------------------- report
 
 CATEGORIE = (("LIBERO", "Liberi (pubblico dominio, anteriori al 1964)"),
              ("DA VERIFICARE", "Da verificare (marcati pubblico dominio, anno incerto o successivo)"),
              ("IN ARCHIVIO", "Visibili gratis sul sito dell'archivio (protetti)"))
 
-def scrivi_report(termine, risultati, stats, percorso):
+def scrivi_report(termine, risultati, stats, percorso, streaming=None, ricerche=()):
     oggi = datetime.date.today().isoformat()
     righe = [f"# Cercaserie: \"{termine}\"", "",
              f"Ricerca del {oggi}. Solo fonti legali.", "", "## Riepilogo", ""]
@@ -274,6 +403,19 @@ def scrivi_report(termine, risultati, stats, percorso):
             righe.append(f"  - {r['fonte']} · {r['fornitore']} · {r['diritti']}")
             for nome, url in r["video"]:
                 righe.append(f"  - video: [{nome}]({url})")
+    if streaming is not None:
+        righe += ["", "## Dove vederlo legalmente in Italia", "",
+                  "Dati di disponibilità forniti da JustWatch tramite TMDB.", ""]
+        for t in streaming:
+            orig = f", titolo originale *{t['originale']}*" if t["originale"] and t["originale"] != t["titolo"] else ""
+            righe.append(f"- **{t['titolo']}** ({t['tipo']}{', ' + t['anno'] if t['anno'] else ''}{orig}): {t['link']}")
+            if t["offerte"]:
+                for modo, nomi in t["offerte"].items():
+                    righe.append(f"  - {modo}: {', '.join(nomi)}")
+            else:
+                righe.append("  - al momento non risulta su nessuna piattaforma italiana")
+    if ricerche:
+        righe += ["", "## Da cercare a mano", ""] + [f"- [{n}]({u})" for n, u in ricerche]
     with open(percorso, "w", encoding="utf-8") as f:
         f.write("\n".join(righe) + "\n")
 
@@ -287,6 +429,8 @@ def main():
     ap.add_argument("--max", type=int, default=100, help="risultati massimi per fonte (default 100)")
     ap.add_argument("--file-video", action="store_true",
                     help="elenca anche i link diretti ai file video degli elementi liberi")
+    ap.add_argument("--no-streaming", action="store_true",
+                    help="non cercare dove il titolo si vede legalmente in Italia (TMDB)")
     ap.add_argument("--uscita", default=None, help="file Markdown di uscita")
     a = ap.parse_args()
 
@@ -318,6 +462,25 @@ def main():
     except Exception as e:
         stats.append(f"Library of Congress: errore ({e})")
 
+    try:
+        r, tot = wd_cerca(a.termine, a.max, a.contesto)
+        risultati += r
+        stats.append(f"Wikidata: {tot} opere in pubblico dominio con video collegato")
+    except Exception as e:
+        stats.append(f"Wikidata: errore ({e})")
+
+    streaming = None
+    if not a.no_streaming:
+        try:
+            streaming = dove_vederlo(a.termine)
+            stats.append(f"Disponibilità in Italia (TMDB/JustWatch): {len(streaming)} titoli corrispondenti")
+        except urllib.error.HTTPError as e:
+            motivo = "chiave TMDB mancante o non valida" if e.code == 401 else str(e)
+            stats.append(f"Disponibilità in Italia (TMDB/JustWatch): non disponibile ({motivo})")
+        except Exception as e:
+            stats.append(f"Disponibilità in Italia (TMDB/JustWatch): errore ({e})")
+    ricerche = link_di_ricerca(a.termine + (f" {a.contesto}" if a.contesto else ""))
+
     if a.file_video:
         for r in risultati:
             if r["fonte"] == "Internet Archive" and r["categoria"] == "LIBERO":
@@ -330,7 +493,7 @@ def main():
     uscita = a.uscita or os.path.join(os.path.dirname(os.path.abspath(__file__)), "risultati", f"{slug}.md")
     os.makedirs(os.path.dirname(uscita), exist_ok=True)
     etichetta = a.termine + (f" + {a.contesto}" if a.contesto else "")
-    scrivi_report(etichetta, risultati, stats, uscita)
+    scrivi_report(etichetta, risultati, stats, uscita, streaming, ricerche)
 
     for s in stats:
         print(s)
@@ -341,6 +504,14 @@ def main():
             print(f"  {r['anno'] or '----':>4}  {r['titolo'][:70]}  ->  {r['link']}")
             for nome, _ in r["video"]:
                 print(f"          video: {nome}")
+    if streaming:
+        print("\n[DOVE VEDERLO IN ITALIA] (dati JustWatch tramite TMDB)")
+        for t in streaming:
+            modi = "; ".join(f"{m}: {', '.join(n)}" for m, n in t["offerte"].items()) or "non disponibile in Italia"
+            print(f"  {t['anno'] or '----':>4}  {t['titolo'][:45]} ({t['tipo']})  ->  {modi}")
+    print("\n[DA CERCARE A MANO]")
+    for n, u in ricerche:
+        print(f"  {n}: {u}")
     print(f"\nReport salvato in: {uscita}")
 
 
