@@ -1,6 +1,6 @@
 # Cercaserie
 
-Cerca serie TV d'epoca **interrogando direttamente i database degli archivi pubblici**: cataloghi che i normali motori di ricerca non indicizzano. Usa solo fonti legali.
+Cerca video d'epoca di ogni tipo (serie TV, film, documentari, cartoni, cinegiornali) **interrogando direttamente i database degli archivi pubblici**: cataloghi che i normali motori di ricerca non indicizzano. Usa solo fonti legali.
 
 ## Fonti
 
@@ -16,7 +16,11 @@ Per Commons e Library of Congress il programma tiene solo i video che hanno il t
 ```
 python3 cercaserie.py "mary tyler moore" --file-video
 python3 cercaserie.py "sceneggiato" --max 50
+python3 cercaserie.py "charlie chaplin"
+python3 cercaserie.py "227" --contesto "marla gibbs"
 ```
+
+Con `--contesto` si aggiunge una parola o un nome che deve comparire anche nella scheda. Serve per i titoli brevi o fatti di numeri, come *227* o *24*, che da soli portano centinaia di risultati che non c'entrano.
 
 Serve solo Python 3, senza librerie aggiuntive. Il report in Markdown finisce in `risultati/<termine>.md`.
 

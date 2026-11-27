@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Cercaserie: cerca serie TV d'epoca negli archivi pubblici, solo fonti legali.
+"""Cercaserie: cerca video d'epoca (serie TV, film, documentari, cartoni,
+cinegiornali...) negli archivi pubblici, solo fonti legali.
 
 Interroga direttamente i database degli archivi (non i motori di ricerca):
   - Internet Archive (advancedsearch + elenco dei file video di ogni elemento)
@@ -54,6 +55,11 @@ def get_json(url, timeout=60, tentativi=4):
             time.sleep(int(attesa) if attesa and attesa.isdigit() else 5 * 2 ** n)
 
 
+def parole_di(testo):
+    """Parole significative di un termine: più di 2 lettere, oppure numeri (es. "24")."""
+    return [w for w in re.findall(r"\w+", (testo or "").lower()) if len(w) > 2 or w.isdigit()]
+
+
 def first(v):
     if isinstance(v, list):
         return v[0] if v else None
@@ -81,10 +87,14 @@ def classifica_licenza(url):
 
 # ---------------------------------------------------------------- Internet Archive
 
-def ia_cerca(termine, massimo):
+def ia_cerca(termine, massimo, contesto=None):
     t = termine.replace('"', "")
     query = (f'mediatype:movies AND (title:("{t}") OR subject:("{t}") '
              f'OR description:("{t}") OR creator:("{t}"))')
+    if contesto:
+        c = contesto.replace('"', "")
+        query += f' AND (title:("{c}") OR subject:("{c}") OR description:("{c}") OR creator:("{c}"))'
+
     params = [("q", query), ("rows", str(massimo)), ("output", "json"),
               ("sort[]", "downloads desc")]
     for f in ("identifier", "title", "year", "date", "downloads", "licenseurl",
@@ -150,8 +160,9 @@ def ia_file_video(identifier, limite=40):
 
 # ---------------------------------------------------------------- Europeana
 
-def eu_cerca(termine, massimo):
-    params = [("wskey", EUROPEANA_KEY), ("query", f'"{termine}"'), ("rows", str(min(massimo, 100))),
+def eu_cerca(termine, massimo, contesto=None):
+    q = f'"{termine}"' + (f' AND "{contesto}"' if contesto else "")
+    params = [("wskey", EUROPEANA_KEY), ("query", q), ("rows", str(min(massimo, 100))),
               ("qf", "TYPE:VIDEO"), ("profile", "rich")]
     d = get_json("https://api.europeana.eu/record/v2/search.json?" + urllib.parse.urlencode(params))
     risultati = []
@@ -176,17 +187,17 @@ def eu_cerca(termine, massimo):
 
 # ---------------------------------------------------------------- Wikimedia Commons
 
-def commons_cerca(termine, massimo):
+def commons_cerca(termine, massimo, contesto=None):
     """Video su Commons: i file sono soggetti a revisione dei diritti dalla comunità,
     quindi pubblico dominio e Creative Commons sono affidabili."""
     params = [("action", "query"), ("format", "json"), ("generator", "search"),
-              ("gsrsearch", f'"{termine}" filetype:video'), ("gsrnamespace", "6"),
+              ("gsrsearch", f'"{termine}" ' + (f'"{contesto}" ' if contesto else "") + "filetype:video"), ("gsrnamespace", "6"),
               ("gsrlimit", str(min(massimo, 50))), ("prop", "imageinfo"),
               ("iiprop", "url|extmetadata"),
               ("iiextmetadatafilter", "LicenseShortName|DateTimeOriginal|ObjectName")]
     d = get_json("https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode(params))
     pagine = sorted(d.get("query", {}).get("pages", {}).values(), key=lambda p: p.get("index", 0))
-    parole = [w for w in re.findall(r"\w+", termine.lower()) if len(w) > 2]
+    parole = parole_di(termine)
     risultati = []
     for p in pagine:
         if not all(w in p["title"].lower() for w in parole):
@@ -213,13 +224,13 @@ def commons_cerca(termine, massimo):
 
 # ---------------------------------------------------------------- Library of Congress
 
-def loc_cerca(termine, massimo):
+def loc_cerca(termine, massimo, contesto=None):
     """Library of Congress: tiene solo i video visibili online il cui titolo
     contiene il termine (la ricerca a testo pieno restituisce molte conferenze)."""
     def chiedi(extra):
-        params = [("q", termine), ("fo", "json"), ("c", str(min(massimo, 100)))] + extra
+        params = [("q", termine + (f" {contesto}" if contesto else "")), ("fo", "json"), ("c", str(min(massimo, 100)))] + extra
         return get_json("https://www.loc.gov/film-and-videos/?" + urllib.parse.urlencode(params))
-    parole = [w for w in re.findall(r"\w+", termine.lower()) if len(w) > 2]
+    parole = parole_di(termine)
     nel_titolo = lambda r: all(w in r.get("title", "").lower() for w in parole)
 
     online = [r for r in chiedi([("fa", "online-format:video")]).get("results", []) if nel_titolo(r)]
@@ -268,8 +279,11 @@ def scrivi_report(termine, risultati, stats, percorso):
 
 
 def main():
-    ap = argparse.ArgumentParser(description="Cerca serie TV d'epoca negli archivi pubblici (solo fonti legali).")
-    ap.add_argument("termine", help='titolo, attore o argomento, es. "mary tyler moore"')
+    ap = argparse.ArgumentParser(description="Cerca video d'epoca di ogni tipo negli archivi pubblici (solo fonti legali).")
+    ap.add_argument("termine", help='titolo, attore o argomento, es. "mary tyler moore", "charlie chaplin", "cinegiornale"')
+    ap.add_argument("--contesto", default=None,
+                    help='parola o nome che deve comparire anche nella scheda, es. "sitcom" o "marla gibbs"; '
+                         "utile per titoli brevi o numerici come 227 o 24")
     ap.add_argument("--max", type=int, default=100, help="risultati massimi per fonte (default 100)")
     ap.add_argument("--file-video", action="store_true",
                     help="elenca anche i link diretti ai file video degli elementi liberi")
@@ -278,26 +292,26 @@ def main():
 
     risultati, stats = [], []
     try:
-        r, tot, esaminati, esclusi = ia_cerca(a.termine, a.max)
+        r, tot, esaminati, esclusi = ia_cerca(a.termine, a.max, a.contesto)
         risultati += r
         stats.append(f"Internet Archive: {tot} video trovati, esaminati i {esaminati} più popolari: "
                      f"{len(r)} riportati, {esclusi} esclusi (senza licenza o con licenza autodichiarata)")
     except Exception as e:
         stats.append(f"Internet Archive: errore ({e})")
     try:
-        r, tot = eu_cerca(a.termine, a.max)
+        r, tot = eu_cerca(a.termine, a.max, a.contesto)
         risultati += r
         stats.append(f"Europeana: {tot} video trovati, {len(r)} riportati qui")
     except Exception as e:
         stats.append(f"Europeana: errore ({e})")
     try:
-        r, tot = commons_cerca(a.termine, a.max)
+        r, tot = commons_cerca(a.termine, a.max, a.contesto)
         risultati += r
         stats.append(f"Wikimedia Commons: {tot} video trovati, {len(r)} pertinenti (termine nel titolo)")
     except Exception as e:
         stats.append(f"Wikimedia Commons: errore ({e})")
     try:
-        r, solo_catalogo = loc_cerca(a.termine, a.max)
+        r, solo_catalogo = loc_cerca(a.termine, a.max, a.contesto)
         risultati += r
         stats.append(f"Library of Congress: {len(r)} video visibili online, {solo_catalogo} "
                      f"schede solo di catalogo (consultabili in sede a Washington)")
@@ -312,10 +326,11 @@ def main():
                 except Exception as e:
                     print(f"  (file di {r['id']} non letti: {e})", file=sys.stderr)
 
-    slug = re.sub(r"[^a-z0-9]+", "-", a.termine.lower()).strip("-")
+    slug = re.sub(r"[^a-z0-9]+", "-", (a.termine + " " + (a.contesto or "")).lower()).strip("-")
     uscita = a.uscita or os.path.join(os.path.dirname(os.path.abspath(__file__)), "risultati", f"{slug}.md")
     os.makedirs(os.path.dirname(uscita), exist_ok=True)
-    scrivi_report(a.termine, risultati, stats, uscita)
+    etichetta = a.termine + (f" + {a.contesto}" if a.contesto else "")
+    scrivi_report(etichetta, risultati, stats, uscita)
 
     for s in stats:
         print(s)
