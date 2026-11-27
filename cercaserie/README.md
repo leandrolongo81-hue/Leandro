@@ -6,6 +6,10 @@ Cerca serie TV d'epoca **interrogando direttamente i database degli archivi pubb
 
 - **Internet Archive**: ricerca nel catalogo e, con `--file-video`, link diretti ai singoli file video.
 - **Europeana**: catalogo che unisce gli archivi europei (Archivio Luce, Cineteca di Bologna, EUscreen e altri).
+- **Wikimedia Commons**: video con i diritti verificati dalla comunità di Wikimedia, con link diretto al file.
+- **Library of Congress**: video visibili online. Per le vecchie serie TV di solito ci sono solo schede di catalogo, consultabili in sede a Washington, e il programma ne riporta il numero.
+
+Per Commons e Library of Congress il programma tiene solo i video che hanno il termine cercato nel titolo, perché la ricerca a testo pieno porta molti risultati che non c'entrano.
 
 ## Uso
 
@@ -20,7 +24,7 @@ Serve solo Python 3, senza librerie aggiuntive. Il report in Markdown finisce in
 
 | Categoria | Significato |
 |---|---|
-| LIBERO | Marcato pubblico dominio e anteriore al 1964 |
+| LIBERO | Su Internet Archive: marcato pubblico dominio e anteriore al 1964. Su Commons: pubblico dominio o Creative Commons |
 | DA VERIFICARE | Marcato pubblico dominio, ma l'anno manca o è successivo |
 | IN ARCHIVIO | Protetto, ma visibile gratis sul sito ufficiale dell'archivio |
 

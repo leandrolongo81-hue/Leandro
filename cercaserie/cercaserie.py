@@ -4,6 +4,8 @@
 Interroga direttamente i database degli archivi (non i motori di ricerca):
   - Internet Archive (advancedsearch + elenco dei file video di ogni elemento)
   - Europeana (cataloghi delle TV e cineteche pubbliche europee)
+  - Wikimedia Commons (video con diritti verificati dalla comunità)
+  - Library of Congress (video visibili online e schede di catalogo)
 
 Per ogni risultato indica lo stato dei diritti:
   LIBERO         marcato pubblico dominio e anteriore al 1964 (negli USA le
@@ -28,18 +30,28 @@ import json
 import os
 import re
 import sys
+import time
+import urllib.error
 import urllib.parse
 import urllib.request
 
-UA = "cercaserie/1.0 (ricerca archivi pubblici)"
+UA = "cercaserie/1.0 (personal research script; python-urllib)"
 EUROPEANA_KEY = os.environ.get("EUROPEANA_KEY", "api2demo")  # chiave demo pubblica
 VIDEO_EXT = (".mp4", ".ogv", ".webm", ".mkv", ".avi", ".mpeg", ".mpg", ".m4v")
 
 
-def get_json(url, timeout=60):
-    req = urllib.request.Request(url, headers={"User-Agent": UA})
-    with urllib.request.urlopen(req, timeout=timeout) as r:
-        return json.load(r)
+def get_json(url, timeout=60, tentativi=4):
+    """GET JSON; se il server chiede di rallentare (429/503) aspetta e riprova."""
+    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/json"})
+    for n in range(tentativi):
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as r:
+                return json.load(r)
+        except urllib.error.HTTPError as e:
+            if e.code not in (429, 503) or n == tentativi - 1:
+                raise
+            attesa = e.headers.get("Retry-After")
+            time.sleep(int(attesa) if attesa and attesa.isdigit() else 5 * 2 ** n)
 
 
 def first(v):
@@ -162,6 +174,74 @@ def eu_cerca(termine, massimo):
     return risultati, d.get("totalResults", 0)
 
 
+# ---------------------------------------------------------------- Wikimedia Commons
+
+def commons_cerca(termine, massimo):
+    """Video su Commons: i file sono soggetti a revisione dei diritti dalla comunità,
+    quindi pubblico dominio e Creative Commons sono affidabili."""
+    params = [("action", "query"), ("format", "json"), ("generator", "search"),
+              ("gsrsearch", f'"{termine}" filetype:video'), ("gsrnamespace", "6"),
+              ("gsrlimit", str(min(massimo, 50))), ("prop", "imageinfo"),
+              ("iiprop", "url|extmetadata"),
+              ("iiextmetadatafilter", "LicenseShortName|DateTimeOriginal|ObjectName")]
+    d = get_json("https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode(params))
+    pagine = sorted(d.get("query", {}).get("pages", {}).values(), key=lambda p: p.get("index", 0))
+    parole = [w for w in re.findall(r"\w+", termine.lower()) if len(w) > 2]
+    risultati = []
+    for p in pagine:
+        if not all(w in p["title"].lower() for w in parole):
+            continue  # la parola compare solo nella descrizione: di solito non c'entra
+        ii = (p.get("imageinfo") or [{}])[0]
+        meta = {k: v.get("value", "") for k, v in ii.get("extmetadata", {}).items()}
+        lic = meta.get("LicenseShortName", "")
+        titolo = re.sub(r"^File:|\.\w+$", "", p["title"])
+        m = re.search(r"\b(1[89]\d\d|20[0-2]\d)\b", meta.get("DateTimeOriginal", "") + " " + titolo)
+        libero = lic.lower().startswith(("public domain", "pd", "cc"))
+        risultati.append({
+            "fonte": "Wikimedia Commons",
+            "categoria": "LIBERO" if libero else "DA VERIFICARE",
+            "diritti": lic or "licenza non indicata",
+            "titolo": titolo,
+            "anno": m.group(1) if m else "",
+            "fornitore": "Wikimedia Commons",
+            "link": ii.get("descriptionurl", ""),
+            "popolarita": 0,
+            "video": [(p["title"][5:], ii["url"].split("?")[0])] if ii.get("url") else [],
+        })
+    return risultati, len(pagine)
+
+
+# ---------------------------------------------------------------- Library of Congress
+
+def loc_cerca(termine, massimo):
+    """Library of Congress: tiene solo i video visibili online il cui titolo
+    contiene il termine (la ricerca a testo pieno restituisce molte conferenze)."""
+    def chiedi(extra):
+        params = [("q", termine), ("fo", "json"), ("c", str(min(massimo, 100)))] + extra
+        return get_json("https://www.loc.gov/film-and-videos/?" + urllib.parse.urlencode(params))
+    parole = [w for w in re.findall(r"\w+", termine.lower()) if len(w) > 2]
+    nel_titolo = lambda r: all(w in r.get("title", "").lower() for w in parole)
+
+    online = [r for r in chiedi([("fa", "online-format:video")]).get("results", []) if nel_titolo(r)]
+    catalogo = [r for r in chiedi([]).get("results", []) if nel_titolo(r)
+                and "video" not in (r.get("online_format") or [])]
+    risultati = []
+    for r in online:
+        url = r.get("url", "")
+        risultati.append({
+            "fonte": "Library of Congress",
+            "categoria": "IN ARCHIVIO",
+            "diritti": r.get("rights_advisory") or "visibile sul sito della Library of Congress",
+            "titolo": r.get("title", ""),
+            "anno": str(r.get("date") or "")[:4],
+            "fornitore": ", ".join((r.get("partof") or [])[:2]),
+            "link": "https:" + url if url.startswith("//") else url,
+            "popolarita": 0,
+            "video": [],
+        })
+    return risultati, len(catalogo)
+
+
 # ---------------------------------------------------------------- report
 
 CATEGORIE = (("LIBERO", "Liberi (pubblico dominio, anteriori al 1964)"),
@@ -210,6 +290,19 @@ def main():
         stats.append(f"Europeana: {tot} video trovati, {len(r)} riportati qui")
     except Exception as e:
         stats.append(f"Europeana: errore ({e})")
+    try:
+        r, tot = commons_cerca(a.termine, a.max)
+        risultati += r
+        stats.append(f"Wikimedia Commons: {tot} video trovati, {len(r)} pertinenti (termine nel titolo)")
+    except Exception as e:
+        stats.append(f"Wikimedia Commons: errore ({e})")
+    try:
+        r, solo_catalogo = loc_cerca(a.termine, a.max)
+        risultati += r
+        stats.append(f"Library of Congress: {len(r)} video visibili online, {solo_catalogo} "
+                     f"schede solo di catalogo (consultabili in sede a Washington)")
+    except Exception as e:
+        stats.append(f"Library of Congress: errore ({e})")
 
     if a.file_video:
         for r in risultati:

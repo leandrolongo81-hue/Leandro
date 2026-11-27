@@ -6,6 +6,8 @@ Ricerca del 2026-11-27. Solo fonti legali.
 
 - Internet Archive: 921 video trovati, esaminati i 100 più popolari: 6 riportati, 94 esclusi (senza licenza o con licenza autodichiarata)
 - Europeana: 0 video trovati, 0 riportati qui
+- Wikimedia Commons: 0 video trovati, 0 pertinenti (termine nel titolo)
+- Library of Congress: errore (IncompleteRead(61440 bytes read, 144921 more expected))
 
 ## Liberi (pubblico dominio, anteriori al 1964): 2
 
