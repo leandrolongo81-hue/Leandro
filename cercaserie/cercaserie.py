@@ -386,7 +386,8 @@ def link_di_ricerca(termine):
 
 CATEGORIE = (("LIBERO", "Liberi (pubblico dominio, anteriori al 1964)"),
              ("DA VERIFICARE", "Da verificare (marcati pubblico dominio, anno incerto o successivo)"),
-             ("IN ARCHIVIO", "Visibili gratis sul sito dell'archivio (protetti)"))
+             ("IN ARCHIVIO", "Visibili gratis sul sito dell'archivio (protetti)"),
+             ("FONTE TUA", "Dalle fonti aggiunte da te (diritti non verificati dal programma)"))
 
 def scrivi_report(termine, risultati, stats, percorso, streaming=None, ricerche=()):
     oggi = datetime.date.today().isoformat()
@@ -422,7 +423,7 @@ def scrivi_report(termine, risultati, stats, percorso, streaming=None, ricerche=
 
 def main():
     ap = argparse.ArgumentParser(description="Cerca video d'epoca di ogni tipo negli archivi pubblici (solo fonti legali).")
-    ap.add_argument("termine", help='titolo, attore o argomento, es. "mary tyler moore", "charlie chaplin", "cinegiornale"')
+    ap.add_argument("termine", nargs="?", help='titolo, attore o argomento, es. "mary tyler moore", "charlie chaplin", "cinegiornale"')
     ap.add_argument("--contesto", default=None,
                     help='parola o nome che deve comparire anche nella scheda, es. "sitcom" o "marla gibbs"; '
                          "utile per titoli brevi o numerici come 227 o 24")
@@ -432,7 +433,43 @@ def main():
     ap.add_argument("--no-streaming", action="store_true",
                     help="non cercare dove il titolo si vede legalmente in Italia (TMDB)")
     ap.add_argument("--uscita", default=None, help="file Markdown di uscita")
+    ap.add_argument("--analizza", metavar="URL",
+                    help="analizza un sito e mostra se offre interfacce pubbliche per cercare in automatico")
+    ap.add_argument("--aggiungi", type=int, metavar="N", nargs="?", const=1,
+                    help="con --analizza: salva come fonte il metodo N trovato (default il primo)")
+    ap.add_argument("--fonti", action="store_true", help="elenca le fonti aggiunte da te")
+    ap.add_argument("--rimuovi", metavar="SITO", help="toglie una fonte aggiunta da te")
     a = ap.parse_args()
+
+    import analizzasito as az
+    if a.fonti or a.rimuovi:
+        fonti = az.carica_fonti()
+        if a.rimuovi:
+            fonti = [f for f in fonti if f["sito"] != a.rimuovi]
+            with open(az.FILE_FONTI, "w", encoding="utf-8") as f:
+                json.dump(fonti, f, ensure_ascii=False, indent=2)
+            print(f"Rimossa: {a.rimuovi}")
+        for f in fonti:
+            print(f"  {f['sito']}: {f['nome'] or f['tipo']}  ->  {f['modello']}")
+        if not fonti:
+            print("Nessuna fonte aggiunta.")
+        return
+    if a.analizza:
+        try:
+            esito = az.analizza(a.analizza)
+        except Exception as e:
+            sys.exit(f"Analisi non riuscita: {e}")
+        az.stampa_esito(esito)
+        if a.aggiungi:
+            if not 1 <= a.aggiungi <= len(esito["metodi"]):
+                sys.exit("\nNessun metodo con quel numero: fonte non aggiunta.")
+            az.salva_fonte(esito["sito"], esito["metodi"][a.aggiungi - 1])
+            print(f"\nFonte aggiunta: {esito['sito']}. Verrà usata nelle prossime ricerche.")
+        elif esito["metodi"]:
+            print("\nPer aggiungerlo alle fonti ripeti il comando con --aggiungi")
+        return
+    if not a.termine:
+        ap.error("indica cosa cercare, oppure usa --analizza URL")
 
     risultati, stats = [], []
     try:
@@ -468,6 +505,19 @@ def main():
         stats.append(f"Wikidata: {tot} opere in pubblico dominio con video collegato")
     except Exception as e:
         stats.append(f"Wikidata: errore ({e})")
+
+    for fonte in az.carica_fonti():
+        try:
+            trovati = az.cerca_in_fonte(fonte, a.termine + (f" {a.contesto}" if a.contesto else ""), a.max)
+        except Exception as e:
+            stats.append(f"{fonte['sito']} (fonte tua): errore ({e})")
+            continue
+        for titolo, link in trovati:
+            risultati.append({"fonte": fonte["sito"], "categoria": "FONTE TUA",
+                              "diritti": "non verificati: controlla tu prima di scaricare",
+                              "titolo": titolo or link, "anno": "", "fornitore": fonte["nome"] or fonte["tipo"],
+                              "link": link, "popolarita": 0, "video": []})
+        stats.append(f"{fonte['sito']} (fonte tua): {len(trovati)} risultati")
 
     streaming = None
     if not a.no_streaming:

@@ -34,6 +34,33 @@ Serve un token di lettura TMDB gratuito, l'"API Read Access Token" della pagina 
 
 Alla fine il report riporta anche link già compilati per cercare a mano edizioni DVD e Blu-ray (Amazon.it, eBay.it), la pagina JustWatch e gli archivi senza un'interfaccia per programmi (INA Madelen, BFI Player, RaiPlay).
 
+## Aggiungere un sito a tua scelta
+
+Puoi indicare un sito qualsiasi: il programma lo analizza e scopre se offre interfacce pubbliche standard per cercare in automatico.
+
+```
+python3 cercaserie.py --analizza https://esempio.org              # mostra cosa offre il sito
+python3 cercaserie.py --analizza https://esempio.org --aggiungi   # e lo aggiunge alle fonti
+python3 cercaserie.py --fonti                                     # elenca le fonti aggiunte
+python3 cercaserie.py --rimuovi esempio.org                       # ne toglie una
+```
+
+Cosa cerca, tra ciò che il sito stesso pubblica:
+- la ricerca OpenSearch, la stessa che i browser usano per "aggiungi motore di ricerca";
+- la ricerca di WordPress;
+- i feed RSS/Atom;
+- la mappa del sito;
+- l'interfaccia OAI-PMH di biblioteche e archivi;
+- i video descritti nella pagina.
+
+Diventano fonti i siti con OpenSearch in formato feed o con la ricerca di WordPress. Per gli altri il programma dice cosa ha trovato.
+
+Rispetta `robots.txt` e non aggira login o protezioni: se un sito vieta la lettura ai programmi, si ferma. Molti grandi siti lo fanno, per esempio Commons e Library of Congress con la loro ricerca OpenSearch.
+
+I risultati delle fonti aggiunte da te escono nella categoria **FONTE TUA**: il programma non ne verifica i diritti, e prima di scaricare tocca a te controllare. Le fonti sono salvate in `fonti.json`, che non viene caricato nel repository.
+
+Nell'ambiente cloud di Claude ogni nuovo sito va prima abilitato nella rete dell'ambiente. Sul tuo computer, con Python 3, funziona con qualsiasi sito.
+
 ## Come classifica i risultati
 
 | Categoria | Significato |
