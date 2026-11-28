@@ -1,0 +1,55 @@
+# Crea i pacchetti di Cercaserie per Windows e Mac a ogni modifica del
+# programma. I file si scaricano dalla pagina dell'esecuzione, sezione
+# "Artifacts" (serve essere collegati a GitHub).
+name: Pacchetti Cercaserie
+
+on:
+  push:
+    paths:
+      - "cercaserie/**"
+      - "docs/**"
+      - ".github/workflows/pacchetti.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  pacchetto:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: windows-latest
+            nome: Cercaserie-Windows
+          - os: macos-latest
+            nome: Cercaserie-Mac
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Installa PyInstaller
+        run: python -m pip install pyinstaller==6.11.1 pillow==11.0.0
+      - name: Crea il pacchetto
+        run: >
+          pyinstaller --noconfirm --onefile --name Cercaserie
+          --icon docs/icona.png
+          --add-data "docs/index.html:web"
+          --add-data "docs/icona.png:web"
+          cercaserie/app.py
+      - name: Prova che il pacchetto si avvii
+        shell: bash
+        run: |
+          ./dist/Cercaserie --no-browser &
+          for i in $(seq 1 30); do
+            if curl -sf http://127.0.0.1:47821/ | grep -q CS_DESKTOP; then echo "avviato"; exit 0; fi
+            sleep 2
+          done
+          echo "il pacchetto non risponde"; exit 1
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ matrix.nome }}
+          path: dist/Cercaserie*
+          retention-days: 90

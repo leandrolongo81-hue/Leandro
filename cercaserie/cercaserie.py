@@ -445,9 +445,8 @@ def main():
     if a.fonti or a.rimuovi:
         fonti = az.carica_fonti()
         if a.rimuovi:
-            fonti = [f for f in fonti if f["sito"] != a.rimuovi]
-            with open(az.FILE_FONTI, "w", encoding="utf-8") as f:
-                json.dump(fonti, f, ensure_ascii=False, indent=2)
+            az.rimuovi_fonte(a.rimuovi)
+            fonti = az.carica_fonti()
             print(f"Rimossa: {a.rimuovi}")
         for f in fonti:
             print(f"  {f['sito']}: {f['nome'] or f['tipo']}  ->  {f['modello']}")

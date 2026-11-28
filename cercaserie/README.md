@@ -86,3 +86,21 @@ Si pubblica con GitHub Pages: nel repository vai in Settings → Pages, scegli "
 Su iPhone si apre con Safari. Con Condividi → "Aggiungi alla schermata Home" diventa un'icona come un'app. Il token TMDB si inserisce nelle impostazioni della pagina e resta salvato solo su quel dispositivo.
 
 L'analisi di siti a scelta resta solo nel programma per computer, perché dal browser i siti non lo consentono (regole CORS).
+
+## Programma per PC (Windows e Mac)
+
+`app.py` apre la stessa interfaccia della versione per iPhone nel browser del computer, e aggiunge le funzioni che dal browser non si possono fare: nelle impostazioni c'è la sezione **Fonti tue**, per analizzare un sito a scelta e aggiungerlo alle ricerche.
+
+**Senza installare nulla.** A ogni modifica GitHub crea i pacchetti pronti:
+1. Nel repository apri la scheda **Actions** e poi l'ultima esecuzione di "Pacchetti Cercaserie".
+2. In fondo, alla voce **Artifacts**, scarica `Cercaserie-Windows` o `Cercaserie-Mac`. Serve essere collegati a GitHub.
+3. Estrai lo zip e avvia `Cercaserie`. Si apre una piccola finestra di testo e poi il browser. Per uscire chiudi la finestra.
+
+I pacchetti non sono firmati, quindi al primo avvio il sistema chiede conferma:
+- **Windows**: compare "Windows ha protetto il PC"; scegli "Ulteriori informazioni" e poi "Esegui comunque".
+- **Mac**: fai clic destro sul file e scegli "Apri", poi conferma. Se il Mac lo blocca ancora, vai in Impostazioni di Sistema → Privacy e sicurezza e scegli "Apri comunque".
+
+**Con Python installato**: `python3 cercaserie/app.py`.
+
+Il programma risponde solo dal tuo computer (indirizzo 127.0.0.1) e accetta comandi solo dalla sua pagina. Le fonti aggiunte sono salvate nella cartella `.cercaserie` della tua cartella utente, e valgono anche per il programma da riga di comando.
+

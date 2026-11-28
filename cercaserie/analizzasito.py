@@ -27,7 +27,10 @@ import xml.etree.ElementTree as ET
 
 UA = "cercaserie/1.0 (personal research script; python-urllib)"
 MAX_BYTES = 3_000_000  # non scarica pagine più grandi di 3 MB
-FILE_FONTI = os.path.join(os.path.dirname(os.path.abspath(__file__)), "fonti.json")
+# le fonti aggiunte stanno nella cartella dell'utente, così valgono sia per il
+# programma da riga di comando sia per l'app per PC
+CARTELLA = os.environ.get("CERCASERIE_DIR") or os.path.join(os.path.expanduser("~"), ".cercaserie")
+FILE_FONTI = os.path.join(CARTELLA, "fonti.json")
 VIDEO_EXT = (".mp4", ".ogv", ".webm", ".mkv", ".avi", ".mpeg", ".mpg", ".m4v", ".mov")
 
 
@@ -233,11 +236,23 @@ def carica_fonti():
         return []
 
 
+def _scrivi_fonti(fonti):
+    os.makedirs(CARTELLA, exist_ok=True)
+    with open(FILE_FONTI, "w", encoding="utf-8") as f:
+        json.dump(fonti, f, ensure_ascii=False, indent=2)
+
+
 def salva_fonte(sito, metodo):
     fonti = [f for f in carica_fonti() if f["sito"] != sito]
     fonti.append({"sito": sito, **metodo})
-    with open(FILE_FONTI, "w", encoding="utf-8") as f:
-        json.dump(fonti, f, ensure_ascii=False, indent=2)
+    _scrivi_fonti(fonti)
+
+
+def rimuovi_fonte(sito):
+    fonti = carica_fonti()
+    rimaste = [f for f in fonti if f["sito"] != sito]
+    _scrivi_fonti(rimaste)
+    return len(rimaste) < len(fonti)
 
 
 def cerca_in_fonte(fonte, termine, massimo=50):

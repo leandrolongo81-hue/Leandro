@@ -224,6 +224,16 @@ dialog::backdrop { background: rgb(0 0 0 / .45); }
 .sheet .row { display: flex; gap: 8px; justify-content: flex-end; flex-wrap: wrap; }
 .sheet .secondary { background: var(--sunk); color: var(--ink); }
 
+.mine { display: grid; gap: 10px; border-top: 1px solid var(--line); padding-top: 14px; }
+.mine h3 { margin: 0; font-size: 17px; }
+.mine p { margin: 0; color: var(--muted); font-size: 13px; }
+.mine .field input { height: 46px; font-size: 15px; font-family: var(--f-body); }
+.mine .go { height: 46px; font-size: 15px; padding: 0 16px; }
+.esito { display: grid; gap: 6px; font-size: 14px; background: var(--sunk); border-radius: 12px; padding: 12px; }
+.esito ul { margin: 0; padding-left: 18px; color: var(--muted); display: grid; gap: 4px; overflow-wrap: anywhere; }
+.metodo, .fonte { display: flex; gap: 8px; align-items: center; justify-content: space-between; flex-wrap: wrap; }
+.metodo code, .fonte code { font-family: var(--f-mono); font-size: 12px; color: var(--muted); overflow-wrap: anywhere; min-width: 0; flex: 1 1 200px; }
+
 footer .wrap { padding-block: 34px 40px; color: var(--muted); font-size: 13px; display: grid; gap: 8px; }
 footer p { margin: 0; max-width: 64ch; }
 
@@ -285,6 +295,16 @@ footer p { margin: 0; max-width: 64ch; }
     <label for="massimo">Risultati per fonte
       <input id="massimo" type="number" min="10" max="200" step="10" inputmode="numeric">
     </label>
+    <section class="mine" id="fonti-tue" hidden>
+      <h3>Fonti tue</h3>
+      <p>Scrivi l'indirizzo di un sito: il programma guarda se offre una ricerca pubblica standard e, se sì, puoi aggiungerlo. Rispetta le regole del sito (robots.txt) e non aggira login o protezioni. Dei risultati non verifica i diritti.</p>
+      <div class="field">
+        <input id="sito" type="url" inputmode="url" placeholder="https://esempio.org" autocomplete="off" aria-label="Indirizzo del sito">
+        <button class="go" type="button" id="analizza">Analizza</button>
+      </div>
+      <div id="esito" class="esito" hidden aria-live="polite"></div>
+      <div id="elenco-fonti" class="esito"></div>
+    </section>
     <div class="row">
       <button class="go secondary" value="annulla" type="submit">Annulla</button>
       <button class="go" value="salva" type="submit" id="salva">Salva</button>
@@ -503,12 +523,33 @@ const FONTI = [
   { id: "tmdb", nome: "Dove vederlo (TMDB)" },
 ];
 
+/* ---------------------------------------------------------------- funzioni dell'app per PC */
+const PC = window.CS_DESKTOP || null;
+async function api(percorso, dati = {}) {
+  const r = await fetch(percorso, { method: "POST", headers: { "Content-Type": "application/json", "X-CS-Token": PC.token }, body: JSON.stringify(dati) });
+  if (!r.ok) throw new Error("HTTP " + r.status);
+  const j = await r.json();
+  if (j.errore) { const e = new Error(j.errore); e.messaggio = j.errore; throw e; }
+  return j;
+}
+async function fontiTueCerca(t, c, max) {
+  const { esiti } = await api("/api/cerca", { termine: t + (c ? " " + c : ""), max });
+  const out = [];
+  for (const e of esiti) for (const [titolo, link] of e.risultati || [])
+    out.push({ fonte: e.sito, cat: "FONTE TUA", dir: "diritti non verificati: controlla prima di scaricare",
+      titolo: titolo || link, anno: annoDi(titolo), fornitore: e.nome, link, video: [] });
+  const errori = esiti.filter(e => e.errore).length;
+  return { risultati: out, nota: esiti.length ? `${esiti.length} siti · ${out.length} risultati` + (errori ? ` · ${errori} non rispondono` : "") : "nessuna fonte aggiunta" };
+}
+if (PC) FONTI.splice(FONTI.length - 1, 0, { id: "tue", nome: "Fonti tue", fn: fontiTueCerca });
+
 /* ---------------------------------------------------------------- stato e disegno */
 const GRUPPI = [
   ["LIBERO", "Liberi", "Pubblico dominio verificato: si possono guardare e scaricare."],
   ["DA VERIFICARE", "Da verificare", "Marcati pubblico dominio, ma l'anno manca o è successivo al 1963. Possono essere liberi: controlla prima di scaricare."],
   ["IN ARCHIVIO", "Negli archivi ufficiali", "Protetti, ma visibili gratis sul sito dell'archivio che li conserva."],
 ];
+if (PC) GRUPPI.push(["FONTE TUA", "Dalle fonti tue", "Risultati dei siti che hai aggiunto. Il programma non ne verifica i diritti: controlla tu prima di scaricare."]);
 let S = { termine: "", risultati: [], streaming: null, streamingErr: null, filtro: "tutti", stato: {}, esempio: false, mostra: {}, aperti: {} };
 let corsa = 0;
 
@@ -559,7 +600,7 @@ function scheda(r) {
   return el("article", { class: "card" },
     el("div", { class: "top" }, r.anno ? el("span", { class: "year", text: r.anno }) : null,
       el("h3", {}, link(r.link, r.titolo))),
-    el("div", { class: "meta" }, el("span", { class: "pill", "data-c": r.cat, text: r.cat === "LIBERO" ? "Libero" : r.cat === "DA VERIFICARE" ? "Da verificare" : "In archivio" }),
+    el("div", { class: "meta" }, el("span", { class: "pill", "data-c": r.cat, text: { "LIBERO": "Libero", "DA VERIFICARE": "Da verificare", "IN ARCHIVIO": "In archivio", "FONTE TUA": "Fonte tua" }[r.cat] }),
       el("span", { text: r.fonte + (r.fornitore ? " · " + r.fornitore : "") }), el("span", { text: r.dir })),
     r.video.length || r.fonte === "Internet Archive" && r.cat === "LIBERO" ? azioni : null, files);
 }
@@ -637,7 +678,7 @@ async function eseguiFonte(f, mia) {
   try {
     const { risultati, nota } = await f.fn(S.termine, S.contesto, S.max);
     if (!vale()) return;
-    S.risultati = S.risultati.filter(r => r.fonte !== risultati[0]?.fonte).concat(risultati);
+    S.risultati = S.risultati.filter(r => r._f !== f.id).concat(risultati.map(r => ({ ...r, _f: f.id })));
     S.stato[f.id] = { s: "ok", t: nota };
   } catch (e) {
     if (!vale()) return;
@@ -653,7 +694,6 @@ async function cerca(termine, contesto, esempio = false) {
   const max = Math.max(10, Math.min(200, +leggi("cs-max", "100") || 100));
   S = { termine, risultati: [], streaming: null, streamingErr: null, filtro: "tutti", stato: {}, esempio, mostra: {}, aperti: {} };
   if (!esempio) { scrivi("cs-ultima", JSON.stringify([termine, contesto])); }
-  $("#cerca").disabled = true;
   for (const f of FONTI) S.stato[f.id] = { s: "load", t: "…" };
   disegna();
   S.contesto = contesto; S.max = max; S.corsa = mia;
@@ -664,7 +704,6 @@ async function cerca(termine, contesto, esempio = false) {
     disegna();
   })());
   await Promise.all(lavori);
-  if (mia === corsa) $("#cerca").disabled = false;
 }
 
 /* ---------------------------------------------------------------- interfaccia */
@@ -681,9 +720,45 @@ const dlg = $("#impostazioni");
 function apriImpostazioni() {
   $("#tmdb").value = leggi("cs-tmdb", ""); $("#europeana").value = leggi("cs-europeana", "");
   $("#massimo").value = leggi("cs-max", "100");
+  if (PC) api("/api/fonti").then(j => disegnaFontiTue(j.fonti)).catch(() => {});
   dlg.showModal();
 }
 $("#apri-impostazioni").addEventListener("click", apriImpostazioni);
+
+function disegnaFontiTue(fonti) {
+  const box = $("#elenco-fonti");
+  box.replaceChildren(el("strong", { text: fonti.length ? "Fonti aggiunte" : "Nessuna fonte aggiunta finora." }),
+    ...fonti.map(f => el("div", { class: "fonte" }, el("span", { text: f.sito }), el("code", { text: f.modello }),
+      el("button", { class: "act", type: "button", onclick: async () => {
+        try { disegnaFontiTue((await api("/api/rimuovi", { sito: f.sito })).fonti); } catch {}
+      } }, "Rimuovi"))));
+}
+async function analizzaSito() {
+  const url = $("#sito").value.trim(), out = $("#esito");
+  if (!url) return;
+  out.hidden = false; out.replaceChildren(el("span", { text: "Analizzo il sito…" }));
+  $("#analizza").disabled = true;
+  try {
+    const e = await api("/api/analizza", { url });
+    const parti = [el("strong", { text: `${e.sito}${e.titolo ? " · " + e.titolo : ""}` })];
+    for (const m of e.metodi || []) parti.push(el("div", { class: "metodo" }, el("span", { text: m.nome || m.tipo }), el("code", { text: m.modello }),
+      el("button", { class: "act", type: "button", onclick: async (ev) => {
+        try { disegnaFontiTue((await api("/api/aggiungi", { sito: e.sito, metodo: m })).fonti); ev.target.textContent = "Aggiunta"; ev.target.disabled = true; }
+        catch (err) { ev.target.textContent = "Non aggiunta"; }
+      } }, "Aggiungi")));
+    if (e.note?.length) parti.push(el("ul", {}, e.note.map(n => el("li", { text: n }))));
+    out.replaceChildren(...parti);
+  } catch (err) {
+    out.replaceChildren(el("span", { text: err.messaggio || "Analisi non riuscita. Controlla l'indirizzo e riprova." }));
+  }
+  $("#analizza").disabled = false;
+}
+if (PC) {
+  $("#fonti-tue").hidden = false;
+  $("#analizza").addEventListener("click", analizzaSito);
+  $("#sito").addEventListener("keydown", (e) => { if (e.key === "Enter") { e.preventDefault(); analizzaSito(); } });
+  dlg.addEventListener("close", () => { $("#esito").hidden = true; $("#sito").value = ""; });
+}
 dlg.addEventListener("close", () => {
   if (dlg.returnValue !== "salva") return;
   scrivi("cs-tmdb", $("#tmdb").value.trim()); scrivi("cs-europeana", $("#europeana").value.trim());
