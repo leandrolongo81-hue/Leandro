@@ -87,20 +87,21 @@ Su iPhone si apre con Safari. Con Condividi → "Aggiungi alla schermata Home" d
 
 L'analisi di siti a scelta resta solo nel programma per computer, perché dal browser i siti non lo consentono (regole CORS).
 
-## Programma per PC (Windows e Mac)
+## Applicazione per Windows e Mac
 
-`app.py` apre la stessa interfaccia della versione per iPhone nel browser del computer, e aggiunge le funzioni che dal browser non si possono fare: nelle impostazioni c'è la sezione **Fonti tue**, per analizzare un sito a scelta e aggiungerlo alle ricerche.
+`gui.py` è un'applicazione vera, con una sua finestra, che non usa il browser:
+- cerca in tutti gli archivi insieme e mostra lo stato di ogni fonte (se una non risponde, un clic la riprova);
+- ordina i risultati in schede: Liberi, Da verificare, Archivi ufficiali, Fonti tue, Dove vederlo, Cerca a mano, Download;
+- per un video libero mostra i file disponibili e li **riproduce nel lettore integrato** (doppio clic o «Guarda»);
+- **scarica** i file nella cartella Download/Cercaserie con barra di avanzamento, e per Internet Archive anche il file .torrent dell'intera raccolta;
+- dal menu Cercaserie: **Impostazioni** (token TMDB facoltativo, chiave Europeana, risultati per fonte) e **Fonti tue** (analisi di siti a scelta).
 
-**Senza installare nulla.** A ogni modifica GitHub crea i pacchetti pronti e li pubblica nella pagina delle Release, con link di download diretti, senza bisogno di accedere a GitHub:
-1. Dal computer apri **https://github.com/leandrolongo81-hue/Leandro/releases/latest**
-2. Alla voce **Assets** scarica `Cercaserie-Windows.zip` oppure `Cercaserie-Mac.zip`.
-3. Estrai lo zip e avvia `Cercaserie`. Si apre una piccola finestra di testo e poi il browser. Per uscire chiudi la finestra.
+Il browser si apre solo se lo chiedi tu, con «Apri la pagina nel browser», o per i video su YouTube.
 
-I pacchetti non sono firmati, quindi al primo avvio il sistema chiede conferma:
-- **Windows**: compare "Windows ha protetto il PC"; scegli "Ulteriori informazioni" e poi "Esegui comunque".
-- **Mac**: fai clic destro sul file e scegli "Apri", poi conferma. Se il Mac lo blocca ancora, vai in Impostazioni di Sistema → Privacy e sicurezza e scegli "Apri comunque".
+**Scaricarla.** Dal computer apri **https://github.com/leandrolongo81-hue/Leandro/releases/latest** e alla voce **Assets** scarica `Cercaserie-Windows.zip` o `Cercaserie-Mac.zip`, senza bisogno di accedere a GitHub.
+- **Windows**: estrai lo zip, apri la cartella `Cercaserie` e avvia `Cercaserie.exe`. Al primo avvio, su "Windows ha protetto il PC" scegli "Ulteriori informazioni" e poi "Esegui comunque".
+- **Mac** (processore Apple, M1 o successivi): estrai lo zip, sposta `Cercaserie` in Applicazioni, fai clic destro e scegli "Apri". Se il Mac la blocca, vai in Impostazioni di Sistema → Privacy e sicurezza e scegli "Apri comunque".
 
-**Con Python installato**: `python3 cercaserie/app.py`.
+**Con Python installato**: `pip install PySide6` e poi `python3 cercaserie/gui.py`.
 
-Il programma risponde solo dal tuo computer (indirizzo 127.0.0.1) e accetta comandi solo dalla sua pagina. Le fonti aggiunte sono salvate nella cartella `.cercaserie` della tua cartella utente, e valgono anche per il programma da riga di comando.
-
+Le fonti aggiunte sono salvate nella cartella `.cercaserie` della tua cartella utente, e valgono anche per il programma da riga di comando. `app.py` è la versione precedente, che usa il browser; resta solo per chi la preferisce.

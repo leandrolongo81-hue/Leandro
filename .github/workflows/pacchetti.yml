@@ -1,5 +1,5 @@
-# Crea i pacchetti di Cercaserie per Windows e Mac a ogni modifica del
-# programma e li pubblica come Release, con link di download diretti
+# Crea l'applicazione Cercaserie per Windows e Mac a ogni modifica del
+# programma e la pubblica come Release, con link di download diretti
 # (non serve essere collegati a GitHub).
 name: Pacchetti Cercaserie
 
@@ -7,7 +7,7 @@ on:
   push:
     paths:
       - "cercaserie/**"
-      - "docs/**"
+      - "docs/icona.png"
       - ".github/workflows/pacchetti.yml"
   workflow_dispatch:
 
@@ -30,32 +30,30 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Installa PyInstaller
-        run: python -m pip install pyinstaller==6.11.1 pillow==11.0.0
-      - name: Crea il pacchetto
+      - name: Installa le librerie
+        run: python -m pip install pyinstaller==6.11.1 pillow==11.0.0 PySide6==6.8.1
+      - name: Crea l'applicazione
         run: >
-          pyinstaller --noconfirm --onefile --name Cercaserie
+          pyinstaller --noconfirm --windowed --onedir --name Cercaserie
           --icon docs/icona.png
-          --add-data "docs/index.html:web"
-          --add-data "docs/icona.png:web"
-          cercaserie/app.py
-      - name: Prova che il pacchetto si avvii
-        shell: bash
+          cercaserie/gui.py
+      - name: Prova d'avvio (Windows)
+        if: runner.os == 'Windows'
+        shell: pwsh
         run: |
-          ./dist/Cercaserie --no-browser &
-          for i in $(seq 1 30); do
-            if curl -sf http://127.0.0.1:47821/ | grep -q CS_DESKTOP; then echo "avviato"; exit 0; fi
-            sleep 2
-          done
-          echo "il pacchetto non risponde"; exit 1
-      # lo zip si crea qui, così il programma per Mac resta avviabile
+          $p = Start-Process -FilePath dist/Cercaserie/Cercaserie.exe -ArgumentList "--self-test" -Wait -PassThru
+          if ($p.ExitCode -ne 0) { Write-Error "l'applicazione non si avvia ($($p.ExitCode))"; exit 1 }
+          Write-Output "avvio ok"
+      - name: Prova d'avvio (Mac)
+        if: runner.os == 'macOS'
+        run: dist/Cercaserie.app/Contents/MacOS/Cercaserie --self-test
       - name: Comprimi (Windows)
         if: runner.os == 'Windows'
         shell: pwsh
-        run: Compress-Archive -Path dist/Cercaserie.exe -DestinationPath ${{ matrix.nome }}.zip
+        run: Compress-Archive -Path dist/Cercaserie -DestinationPath ${{ matrix.nome }}.zip
       - name: Comprimi (Mac)
         if: runner.os == 'macOS'
-        run: ditto -c -k --keepParent dist/Cercaserie ${{ matrix.nome }}.zip
+        run: ditto -c -k --keepParent dist/Cercaserie.app ${{ matrix.nome }}.zip
       - uses: actions/upload-artifact@v4
         with:
           name: ${{ matrix.nome }}
@@ -79,4 +77,4 @@ jobs:
           gh release create "cercaserie-${{ github.run_number }}" pacchetti/*.zip \
             --repo "${{ github.repository }}" --target "${{ github.sha }}" --latest \
             --title "Cercaserie ${{ github.run_number }}" \
-            --notes "Scarica Cercaserie-Windows.zip (Windows) o Cercaserie-Mac.zip (Mac), estrai e avvia Cercaserie. Al primo avvio il sistema chiede conferma perché il programma non è firmato: su Windows scegli «Ulteriori informazioni» e poi «Esegui comunque»; su Mac fai clic destro sul file e scegli «Apri»."
+            --notes "Applicazione per Windows e Mac. Scarica Cercaserie-Windows.zip o Cercaserie-Mac.zip ed estrai lo zip. Windows: apri la cartella Cercaserie e avvia Cercaserie.exe. Mac: sposta Cercaserie nella cartella Applicazioni e aprila. Al primo avvio il sistema chiede conferma perché l'applicazione non è firmata: su Windows scegli «Ulteriori informazioni» e poi «Esegui comunque»; su Mac fai clic destro sull'app e scegli «Apri». La versione per Mac funziona sui Mac con processore Apple (M1 o successivi)."

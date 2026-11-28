@@ -39,6 +39,7 @@ import urllib.request
 
 UA = "cercaserie/1.0 (personal research script; python-urllib)"
 EUROPEANA_KEY = os.environ.get("EUROPEANA_KEY", "api2demo")  # chiave demo pubblica
+TMDB_TOKEN = os.environ.get("TMDB_TOKEN", "")  # l'app per PC lo imposta dalle impostazioni
 VIDEO_EXT = (".mp4", ".ogv", ".webm", ".mkv", ".avi", ".mpeg", ".mpg", ".m4v")
 
 
@@ -342,7 +343,7 @@ def tmdb(percorso, **params):
     # fuori da questo ambiente si può passare con la variabile TMDB_TOKEN
     url = "https://api.themoviedb.org/3/" + percorso + "?" + urllib.parse.urlencode(params)
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/json",
-                                               "Authorization": "Bearer " + os.environ.get("TMDB_TOKEN", "proxy-injected")})
+                                               "Authorization": "Bearer " + (TMDB_TOKEN or "proxy-injected")})
     with urllib.request.urlopen(req, timeout=60) as r:
         return json.load(r)
 
