@@ -91,9 +91,9 @@ L'analisi di siti a scelta resta solo nel programma per computer, perché dal br
 
 `app.py` apre la stessa interfaccia della versione per iPhone nel browser del computer, e aggiunge le funzioni che dal browser non si possono fare: nelle impostazioni c'è la sezione **Fonti tue**, per analizzare un sito a scelta e aggiungerlo alle ricerche.
 
-**Senza installare nulla.** A ogni modifica GitHub crea i pacchetti pronti:
-1. Nel repository apri la scheda **Actions** e poi l'ultima esecuzione di "Pacchetti Cercaserie".
-2. In fondo, alla voce **Artifacts**, scarica `Cercaserie-Windows` o `Cercaserie-Mac`. Serve essere collegati a GitHub.
+**Senza installare nulla.** A ogni modifica GitHub crea i pacchetti pronti e li pubblica nella pagina delle Release, con link di download diretti, senza bisogno di accedere a GitHub:
+1. Dal computer apri **https://github.com/leandrolongo81-hue/Leandro/releases/latest**
+2. Alla voce **Assets** scarica `Cercaserie-Windows.zip` oppure `Cercaserie-Mac.zip`.
 3. Estrai lo zip e avvia `Cercaserie`. Si apre una piccola finestra di testo e poi il browser. Per uscire chiudi la finestra.
 
 I pacchetti non sono firmati, quindi al primo avvio il sistema chiede conferma:

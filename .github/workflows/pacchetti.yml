@@ -1,6 +1,6 @@
 # Crea i pacchetti di Cercaserie per Windows e Mac a ogni modifica del
-# programma. I file si scaricano dalla pagina dell'esecuzione, sezione
-# "Artifacts" (serve essere collegati a GitHub).
+# programma e li pubblica come Release, con link di download diretti
+# (non serve essere collegati a GitHub).
 name: Pacchetti Cercaserie
 
 on:
@@ -48,8 +48,35 @@ jobs:
             sleep 2
           done
           echo "il pacchetto non risponde"; exit 1
+      # lo zip si crea qui, così il programma per Mac resta avviabile
+      - name: Comprimi (Windows)
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: Compress-Archive -Path dist/Cercaserie.exe -DestinationPath ${{ matrix.nome }}.zip
+      - name: Comprimi (Mac)
+        if: runner.os == 'macOS'
+        run: ditto -c -k --keepParent dist/Cercaserie ${{ matrix.nome }}.zip
       - uses: actions/upload-artifact@v4
         with:
           name: ${{ matrix.nome }}
-          path: dist/Cercaserie*
-          retention-days: 90
+          path: ${{ matrix.nome }}.zip
+          retention-days: 30
+
+  pubblica:
+    needs: pacchetto
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          path: pacchetti
+          merge-multiple: true
+      - name: Pubblica la Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "cercaserie-${{ github.run_number }}" pacchetti/*.zip \
+            --repo "${{ github.repository }}" --target "${{ github.sha }}" --latest \
+            --title "Cercaserie ${{ github.run_number }}" \
+            --notes "Scarica Cercaserie-Windows.zip (Windows) o Cercaserie-Mac.zip (Mac), estrai e avvia Cercaserie. Al primo avvio il sistema chiede conferma perché il programma non è firmato: su Windows scegli «Ulteriori informazioni» e poi «Esegui comunque»; su Mac fai clic destro sul file e scegli «Apri»."
