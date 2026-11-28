@@ -76,3 +76,13 @@ La soglia del 1964 vale per il diritto statunitense: le opere 1964–1977 hanno 
 ## Chiave Europeana
 
 Di default usa la chiave dimostrativa pubblica `api2demo`. Per un uso intenso conviene registrarne una gratuita su europeana.eu e impostarla con `EUROPEANA_KEY=...`.
+
+## Versione per iPhone e browser
+
+In `docs/index.html` c'è la stessa ricerca come pagina web, pensata per il telefono. Interroga direttamente dal browser Internet Archive, Europeana, Commons, Wikidata, Library of Congress e TMDB.
+
+Si pubblica con GitHub Pages: nel repository vai in Settings → Pages, scegli "Deploy from a branch", poi il branch e la cartella `/docs`. L'indirizzo sarà `https://leandrolongo81-hue.github.io/Leandro/`.
+
+Su iPhone si apre con Safari. Con Condividi → "Aggiungi alla schermata Home" diventa un'icona come un'app. Il token TMDB si inserisce nelle impostazioni della pagina e resta salvato solo su quel dispositivo.
+
+L'analisi di siti a scelta resta solo nel programma per computer, perché dal browser i siti non lo consentono (regole CORS).

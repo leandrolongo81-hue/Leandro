@@ -1,0 +1,706 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cercaserie</title>
+<meta name="description" content="Cerca serie TV, film e video d'epoca negli archivi pubblici. Solo fonti legali.">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Cercaserie">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="theme-color" content="#F2F3F6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0E1117" media="(prefers-color-scheme: dark)">
+<link rel="apple-touch-icon" href="icona.png">
+<link rel="icon" href="icona.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: una colonna da telefono, larga al massimo 760px; intestazione con la
+   striscia delle barre colore del monoscopio, schede risultato con etichetta diritti. */
+:root {
+  --bg: #F2F3F6;
+  --surface: #FFFFFF;
+  --sunk: #E7E9EE;
+  --ink: #131720;
+  --muted: #586172;
+  --line: #D7DBE3;
+  --accent: #2443D6;
+  --accent-ink: #FFFFFF;
+  --ok: #187547;      --ok-bg: #E2F3EA;
+  --warn: #9A5A06;    --warn-bg: #FBEFD9;
+  --arch: #0B6F7C;    --arch-bg: #DDF0F2;
+  --mine: #6E3AAE;    --mine-bg: #EEE5F8;
+  --bad: #B4232F;
+  --f-display: "Archivo", "Helvetica Neue", Arial, sans-serif;
+  --f-body: "Archivo", -apple-system, "Segoe UI", Roboto, sans-serif;
+  --f-mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
+  --r: 14px;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0E1117; --surface: #161A22; --sunk: #1D222C; --ink: #E7EAF0; --muted: #98A1B2; --line: #2A303C;
+    --accent: #7D95FF; --accent-ink: #0E1117;
+    --ok: #4FC48D; --ok-bg: #12291F; --warn: #E3A345; --warn-bg: #2E2312;
+    --arch: #4BB8C6; --arch-bg: #0F2A2E; --mine: #B98FF2; --mine-bg: #251A35; --bad: #FF7A84;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0E1117; --surface: #161A22; --sunk: #1D222C; --ink: #E7EAF0; --muted: #98A1B2; --line: #2A303C;
+  --accent: #7D95FF; --accent-ink: #0E1117;
+  --ok: #4FC48D; --ok-bg: #12291F; --warn: #E3A345; --warn-bg: #2E2312;
+  --arch: #4BB8C6; --arch-bg: #0F2A2E; --mine: #B98FF2; --mine-bg: #251A35; --bad: #FF7A84;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--bg); color: var(--ink);
+  font: 400 16px/1.5 var(--f-body); font-variation-settings: "wdth" 100;
+  padding-top: env(safe-area-inset-top, 0px); padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+a { color: var(--accent); text-underline-offset: 2px; }
+button, input { font: inherit; color: inherit; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 6px; }
+.wrap {
+  max-width: 760px; margin: 0 auto;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+
+/* --- intestazione */
+.bars { display: grid; grid-template-columns: repeat(7, 1fr); height: 6px; }
+.bars i:nth-child(1){background:#C0C0C0} .bars i:nth-child(2){background:#C0C000}
+.bars i:nth-child(3){background:#00C0C0} .bars i:nth-child(4){background:#00C000}
+.bars i:nth-child(5){background:#C000C0} .bars i:nth-child(6){background:#C00000}
+.bars i:nth-child(7){background:#0000C0}
+header .wrap { padding-block: 22px 6px; display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
+h1 {
+  margin: 0; font-family: var(--f-display); font-weight: 800; font-size: clamp(34px, 9vw, 52px);
+  line-height: .95; letter-spacing: -.02em; font-variation-settings: "wdth" 125;
+}
+.tag { margin: 6px 0 0; color: var(--muted); font-size: 15px; text-wrap: balance; }
+.icon-btn {
+  flex: none; width: 44px; height: 44px; border-radius: 12px; border: 1px solid var(--line);
+  background: var(--surface); display: grid; place-items: center; cursor: pointer;
+}
+.icon-btn svg { width: 22px; height: 22px; stroke: var(--ink); fill: none; stroke-width: 1.8; }
+
+/* --- ricerca */
+form.search { display: grid; gap: 10px; padding-block: 14px 4px; }
+.field { display: flex; gap: 8px; }
+.field input {
+  flex: 1; min-width: 0; height: 52px; padding: 0 16px; border-radius: var(--r);
+  border: 1.5px solid var(--line); background: var(--surface); font-size: 17px;
+}
+.field input:focus { border-color: var(--accent); outline: none; }
+.go {
+  flex: none; height: 52px; padding: 0 20px; border: 0; border-radius: var(--r);
+  background: var(--accent); color: var(--accent-ink); font-weight: 700; font-size: 17px; cursor: pointer;
+}
+.go:disabled { opacity: .55; }
+.ctx summary { cursor: pointer; color: var(--muted); font-size: 14px; list-style: none; }
+.ctx summary::-webkit-details-marker { display: none; }
+.ctx summary::before { content: "+ "; font-family: var(--f-mono); }
+.ctx[open] summary::before { content: "– "; }
+.ctx input {
+  width: 100%; margin-top: 8px; height: 46px; padding: 0 14px; border-radius: 12px;
+  border: 1.5px solid var(--line); background: var(--surface);
+}
+.ctx p { margin: 6px 0 0; font-size: 13px; color: var(--muted); }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; padding-block: 8px 0; }
+.chip {
+  border: 1px solid var(--line); background: var(--surface); border-radius: 999px;
+  padding: 6px 12px; font-size: 14px; cursor: pointer;
+}
+
+/* --- stato delle fonti */
+.sources { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 6px; padding-block: 16px 4px; }
+.src {
+  display: grid; grid-template-columns: 8px minmax(0, 1fr); column-gap: 8px; align-items: center;
+  padding: 8px 10px; border-radius: 10px; background: var(--sunk); min-width: 0;
+}
+.src b { font-weight: 600; font-size: 13px; line-height: 1.3; }
+.src span { grid-column: 2; font-family: var(--f-mono); font-size: 11.5px; line-height: 1.35; color: var(--muted); overflow-wrap: anywhere; }
+.dot { width: 8px; height: 8px; border-radius: 50%; background: var(--muted); }
+.src[data-s="load"] .dot { animation: pulse 1s infinite ease-in-out; }
+.src[data-s="ok"] .dot { background: var(--ok); }
+.src[data-s="err"] .dot { background: var(--bad); }
+.src[data-s="off"] { opacity: .6; }
+button.src { border: 0; text-align: left; cursor: pointer; font: inherit; color: inherit; }
+@keyframes pulse { 50% { opacity: .2; } }
+
+/* --- filtri */
+.tabs {
+  position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--bg);
+  display: flex; gap: 6px; overflow-x: auto; padding-block: 12px; scrollbar-width: none;
+}
+.tabs::-webkit-scrollbar { display: none; }
+.tab {
+  flex: none; border: 1px solid var(--line); background: var(--surface); border-radius: 999px;
+  padding: 7px 13px; font-size: 14px; cursor: pointer; display: flex; gap: 6px; align-items: center;
+}
+.tab em { font-style: normal; font-family: var(--f-mono); font-size: 12px; color: var(--muted); }
+.tab[aria-pressed="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+.tab[aria-pressed="true"] em { color: var(--bg); opacity: .75; }
+body::before {
+  content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px);
+  z-index: 10; background: var(--bg);
+}
+
+/* --- risultati */
+.group h2 {
+  margin: 22px 0 4px; font-family: var(--f-display); font-variation-settings: "wdth" 112;
+  font-size: 20px; font-weight: 750; letter-spacing: -.01em; display: flex; align-items: baseline; gap: 8px;
+}
+.group h2 em { font-style: normal; font-family: var(--f-mono); font-size: 13px; color: var(--muted); font-weight: 400; }
+.group > p { margin: 0 0 10px; color: var(--muted); font-size: 14px; max-width: 62ch; }
+.list { display: grid; gap: 8px; }
+.card {
+  background: var(--surface); border: 1px solid var(--line); border-radius: var(--r);
+  padding: 13px 14px; display: grid; gap: 6px; min-width: 0;
+}
+.card .top { display: flex; gap: 10px; align-items: flex-start; }
+.year {
+  flex: none; font-family: var(--f-mono); font-size: 12px; padding: 2px 6px; border-radius: 6px;
+  background: var(--sunk); color: var(--muted); margin-top: 2px; font-variant-numeric: tabular-nums;
+}
+.card h3 { margin: 0; font-size: 16px; font-weight: 600; line-height: 1.3; overflow-wrap: anywhere; min-width: 0; }
+.card h3 a { color: var(--ink); text-decoration: none; }
+.card h3 a:hover { text-decoration: underline; }
+.meta { display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: center; font-size: 13px; color: var(--muted); }
+.pill { font-size: 12px; font-weight: 600; padding: 2px 8px; border-radius: 999px; }
+.pill[data-c="LIBERO"] { color: var(--ok); background: var(--ok-bg); }
+.pill[data-c="DA VERIFICARE"] { color: var(--warn); background: var(--warn-bg); }
+.pill[data-c="IN ARCHIVIO"] { color: var(--arch); background: var(--arch-bg); }
+.pill[data-c="FONTE TUA"] { color: var(--mine); background: var(--mine-bg); }
+.actions { display: flex; flex-wrap: wrap; gap: 8px; padding-top: 2px; }
+.act {
+  font-size: 14px; padding: 6px 11px; border-radius: 9px; border: 1px solid var(--line);
+  background: var(--bg); color: var(--ink); text-decoration: none; cursor: pointer;
+}
+.files { display: grid; gap: 4px; padding: 8px 10px; background: var(--sunk); border-radius: 10px; font-size: 14px; }
+.files a { overflow-wrap: anywhere; }
+.more { margin-top: 8px; width: 100%; padding: 10px; border-radius: 12px; border: 1px dashed var(--line); background: none; color: var(--muted); cursor: pointer; }
+
+/* --- dove vederlo */
+.watch .card .offers { display: grid; gap: 6px; }
+.offer { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; font-size: 14px; }
+.offer > span:first-child { color: var(--muted); min-width: 9.5em; }
+.prov { display: inline-flex; align-items: center; gap: 6px; padding: 3px 8px 3px 3px; border-radius: 8px; background: var(--sunk); }
+.prov img { width: 22px; height: 22px; border-radius: 5px; }
+.note {
+  background: var(--sunk); border-radius: var(--r); padding: 14px; font-size: 14px; color: var(--muted);
+  display: grid; gap: 8px;
+}
+.note strong { color: var(--ink); }
+.empty { color: var(--muted); font-size: 15px; padding: 10px 2px; }
+.manual { display: grid; gap: 6px; }
+.manual a {
+  display: flex; justify-content: space-between; gap: 10px; padding: 12px 14px; border-radius: 12px;
+  background: var(--surface); border: 1px solid var(--line); color: var(--ink); text-decoration: none; font-size: 15px;
+}
+.manual a span { color: var(--muted); font-size: 13px; text-align: right; }
+
+/* --- impostazioni */
+dialog {
+  border: 0; padding: 0; border-radius: 20px; background: var(--surface); color: var(--ink);
+  width: min(560px, calc(100vw - 24px)); max-height: calc(100dvh - 40px);
+}
+dialog::backdrop { background: rgb(0 0 0 / .45); }
+.sheet { padding: 20px; display: grid; gap: 14px; }
+.sheet h2 { margin: 0; font-family: var(--f-display); font-variation-settings: "wdth" 112; font-size: 22px; }
+.sheet label { display: grid; gap: 6px; font-weight: 600; font-size: 15px; }
+.sheet label small { font-weight: 400; color: var(--muted); font-size: 13px; }
+.sheet input {
+  height: 46px; padding: 0 12px; border-radius: 12px; border: 1.5px solid var(--line);
+  background: var(--bg); font-family: var(--f-mono); font-size: 14px; min-width: 0; width: 100%;
+}
+.sheet .row { display: flex; gap: 8px; justify-content: flex-end; flex-wrap: wrap; }
+.sheet .secondary { background: var(--sunk); color: var(--ink); }
+
+footer .wrap { padding-block: 34px 40px; color: var(--muted); font-size: 13px; display: grid; gap: 8px; }
+footer p { margin: 0; max-width: 64ch; }
+
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+</style>
+</head>
+<body>
+<div class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<header>
+  <div class="wrap">
+    <div>
+      <h1>Cercaserie</h1>
+      <p class="tag">Serie TV, film e video d'epoca negli archivi pubblici. Solo fonti legali.</p>
+    </div>
+    <button class="icon-btn" id="apri-impostazioni" type="button" aria-label="Impostazioni">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg>
+    </button>
+  </div>
+</header>
+
+<main class="wrap">
+  <form class="search" id="form" role="search">
+    <div class="field">
+      <input id="termine" type="search" name="termine" placeholder="Titolo, attore o argomento" autocomplete="off" enterkeyhint="search" aria-label="Cosa cerchi">
+      <button class="go" id="cerca" type="submit">Cerca</button>
+    </div>
+    <details class="ctx" id="ctx-box">
+      <summary>Affina con un'altra parola</summary>
+      <input id="contesto" type="text" placeholder="es. sitcom, oppure il nome di un attore" autocomplete="off" aria-label="Parola di contesto">
+      <p>Utile per i titoli brevi o fatti di numeri, come «227» o «24».</p>
+    </details>
+    <div class="chips" id="esempi" aria-label="Esempi"></div>
+  </form>
+
+  <div class="sources" id="fonti" aria-live="polite"></div>
+  <nav class="tabs" id="tabs" aria-label="Filtra i risultati"></nav>
+  <div id="risultati"></div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><strong>Come vengono classificati i video.</strong> «Libero» vuol dire pubblico dominio verificato: su Internet Archive marcato pubblico dominio e anteriore al 1964, su Commons e Wikidata verificato dalla comunità. «Da verificare» vuol dire marcato pubblico dominio ma con anno incerto. «In archivio» sono video protetti che l'archivio ufficiale mostra gratis sul proprio sito.</p>
+    <p>I caricamenti senza licenza o con una licenza dichiarata da chi carica vengono esclusi, perché spesso sono copie non autorizzate. Il criterio è prudente e non è una consulenza legale.</p>
+    <p>Dati di disponibilità in Italia forniti da JustWatch tramite TMDB.</p>
+  </div>
+</footer>
+
+<dialog id="impostazioni">
+  <form class="sheet" method="dialog" id="form-impostazioni">
+    <h2>Impostazioni</h2>
+    <label for="tmdb">Token TMDB
+      <small>Serve per sapere dove vedere legalmente in Italia le serie protette. Si usa l'«API Read Access Token» lungo della pagina API del tuo account su themoviedb.org. Resta salvato solo su questo dispositivo.</small>
+      <input id="tmdb" type="password" autocomplete="off" spellcheck="false" placeholder="eyJ…">
+    </label>
+    <label for="europeana">Chiave Europeana
+      <small>Facoltativa. Senza, si usa la chiave dimostrativa pubblica.</small>
+      <input id="europeana" type="text" autocomplete="off" spellcheck="false" placeholder="api2demo">
+    </label>
+    <label for="massimo">Risultati per fonte
+      <input id="massimo" type="number" min="10" max="200" step="10" inputmode="numeric">
+    </label>
+    <div class="row">
+      <button class="go secondary" value="annulla" type="submit">Annulla</button>
+      <button class="go" value="salva" type="submit" id="salva">Salva</button>
+    </div>
+  </form>
+</dialog>
+
+<script>
+"use strict";
+/* ---------------------------------------------------------------- utilità */
+const $ = (s) => document.querySelector(s);
+function el(tag, attrs, ...kids) {
+  const n = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs || {})) {
+    if (v == null || v === false) continue;
+    if (k === "text") n.textContent = v;
+    else if (k.startsWith("on")) n.addEventListener(k.slice(2), v);
+    else n.setAttribute(k, v);
+  }
+  for (const k of kids.flat()) if (k != null) n.append(k.nodeType ? k : document.createTextNode(String(k)));
+  return n;
+}
+function sicuro(u) {
+  try { const x = new URL(u); return /^https?:$/.test(x.protocol) ? x.href : null; } catch { return null; }
+}
+function link(href, testo, attrs = {}) {
+  const h = sicuro(href);
+  return h ? el("a", { href: h, target: "_blank", rel: "noopener noreferrer", ...attrs, text: testo })
+           : el("span", { text: testo });
+}
+const leggi = (k, d) => { try { return localStorage.getItem(k) ?? d; } catch { return d; } };
+const scrivi = (k, v) => { try { v ? localStorage.setItem(k, v) : localStorage.removeItem(k); } catch {} };
+const first = (v) => Array.isArray(v) ? v[0] : v;
+const parole = (t) => (t || "").toLowerCase().match(/[\p{L}\p{N}]+/gu)?.filter(w => w.length > 2 || /^\d+$/.test(w)) || [];
+const qs = (o) => new URLSearchParams(o).toString();
+
+async function getJSON(url, opts = {}, tentativi = 3) {
+  for (let n = 0; ; n++) {
+    const r = await fetch(url, opts);
+    if (r.ok) return r.json();
+    if (![429, 503].includes(r.status) || n >= tentativi - 1) {
+      const e = new Error(`HTTP ${r.status}`); e.status = r.status; throw e;
+    }
+    await new Promise(ok => setTimeout(ok, Math.min(30, 3 * 2 ** n) * 1000));
+  }
+}
+
+/* ---------------------------------------------------------------- diritti */
+function classifica(url) {
+  const u = (url || "").toLowerCase();
+  if (!u) return [null, "nessuna licenza dichiarata"];
+  if (u.includes("publicdomain") || u.includes("/pdm") || u.includes("/noc-") || u.includes("cc0")) return ["LIBERO", "pubblico dominio"];
+  if (u.includes("creativecommons.org/licenses")) {
+    const m = u.match(/licenses\/([a-z-]+)\//); return ["LIBERO", "Creative Commons " + (m ? m[1].toUpperCase() : "")];
+  }
+  if (u.includes("rightsstatements.org")) {
+    if (u.includes("inc-edu")) return ["IN ARCHIVIO", "protetto, visione per uso educativo"];
+    if (u.includes("inc")) return ["IN ARCHIVIO", "protetto, visione sul sito dell'archivio"];
+    return ["IN ARCHIVIO", "diritti da verificare sul sito dell'archivio"];
+  }
+  return ["IN ARCHIVIO", "diritti indicati dall'archivio"];
+}
+const CURATE = new Set(["prelinger", "ephemera", "educationalfilms", "library_of_congress",
+  "usfederalgovernmentfilms", "nasa", "fedflix", "pbs"]);
+function annoDi(...valori) {
+  for (const v of valori) { const m = String(v || "").match(/\b(1[89]\d\d|20[0-2]\d)\b/); if (m) return m[1]; }
+  return "";
+}
+
+/* ---------------------------------------------------------------- fonti */
+async function iaCerca(t, c, max) {
+  const f = (x) => { x = x.replace(/"/g, ""); return `(title:("${x}") OR subject:("${x}") OR description:("${x}") OR creator:("${x}"))`; };
+  let q = `mediatype:movies AND ${f(t)}` + (c ? ` AND ${f(c)}` : "");
+  const p = new URLSearchParams({ q, rows: max, output: "json", "sort[]": "downloads desc" });
+  for (const k of ["identifier", "title", "year", "date", "downloads", "licenseurl", "collection"]) p.append("fl[]", k);
+  const d = (await getJSON("https://archive.org/advancedsearch.php?" + p)).response;
+  const out = []; let esclusi = 0;
+  for (const x of d.docs) {
+    let [cat, dir] = classifica(x.licenseurl);
+    const coll = [].concat(x.collection || []);
+    const curata = coll.some(c => CURATE.has(c));
+    const titolo = String(first(x.title) || x.identifier);
+    const anno = annoDi(first(x.year), first(x.date), titolo);
+    if (!cat || (dir.startsWith("Creative") && !curata)) { esclusi++; continue; }
+    if (dir === "pubblico dominio" && !curata && !(anno && +anno < 1964)) {
+      cat = "DA VERIFICARE"; dir = `marcato pubblico dominio, anno ${anno || "sconosciuto"}: da controllare`;
+    }
+    out.push({ fonte: "Internet Archive", cat, dir, titolo, anno, id: x.identifier,
+      link: "https://archive.org/details/" + encodeURIComponent(x.identifier), video: [] });
+  }
+  return { risultati: out, nota: `${d.numFound} trovati · ${esclusi} esclusi` };
+}
+
+async function euCerca(t, c, max) {
+  const key = leggi("cs-europeana", "") || "api2demo";
+  const query = `"${t}"` + (c ? ` AND "${c}"` : "");
+  const d = await getJSON("https://api.europeana.eu/record/v2/search.json?" +
+    qs({ wskey: key, query, rows: Math.min(max, 100), qf: "TYPE:VIDEO", profile: "rich" }));
+  const out = (d.items || []).map(i => {
+    const [cat, dir] = classifica(first(i.rights));
+    return { fonte: "Europeana", cat: cat || "IN ARCHIVIO", dir, titolo: (i.title || ["(senza titolo)"])[0],
+      anno: first(i.year) || "", fornitore: first(i.dataProvider) || "",
+      link: first(i.edmIsShownAt) || String(i.guid || "").split("?")[0], video: [] };
+  });
+  return { risultati: out, nota: `${d.totalResults || 0} trovati` };
+}
+
+async function commonsCerca(t, c, max) {
+  const d = await getJSON("https://commons.wikimedia.org/w/api.php?" + qs({
+    action: "query", format: "json", origin: "*", generator: "search",
+    gsrsearch: `"${t}" ` + (c ? `"${c}" ` : "") + "filetype:video", gsrnamespace: 6,
+    gsrlimit: Math.min(max, 50), prop: "imageinfo", iiprop: "url|extmetadata",
+    iiextmetadatafilter: "LicenseShortName|DateTimeOriginal" }));
+  const pw = parole(t);
+  const pagine = Object.values(d.query?.pages || {}).sort((a, b) => (a.index || 0) - (b.index || 0));
+  const out = [];
+  for (const p of pagine) {
+    if (!pw.every(w => p.title.toLowerCase().includes(w))) continue;
+    const ii = (p.imageinfo || [{}])[0], meta = ii.extmetadata || {};
+    const lic = meta.LicenseShortName?.value || "";
+    const titolo = p.title.replace(/^File:/, "").replace(/\.\w+$/, "");
+    const libero = /^(public domain|pd|cc)/i.test(lic);
+    out.push({ fonte: "Wikimedia Commons", cat: libero ? "LIBERO" : "DA VERIFICARE", dir: lic || "licenza non indicata",
+      titolo, anno: annoDi(meta.DateTimeOriginal?.value, titolo), link: ii.descriptionurl,
+      video: ii.url ? [[p.title.slice(5), ii.url]] : [] });
+  }
+  return { risultati: out, nota: `${pagine.length} trovati · ${out.length} pertinenti` };
+}
+
+async function locCerca(t, c, max) {
+  const pw = parole(t);
+  const nelTitolo = (r) => pw.every(w => (r.title || "").toLowerCase().includes(w));
+  const base = "https://www.loc.gov/film-and-videos/?" + qs({ q: t + (c ? " " + c : ""), fo: "json", c: Math.min(max, 100) });
+  const [online, tutti] = await Promise.all([getJSON(base + "&fa=online-format:video"), getJSON(base)]);
+  const out = (online.results || []).filter(nelTitolo).map(r => ({
+    fonte: "Library of Congress", cat: "IN ARCHIVIO", dir: r.rights_advisory || "visibile sul sito della Library of Congress",
+    titolo: r.title || "", anno: String(r.date || "").slice(0, 4),
+    link: (r.url || "").startsWith("//") ? "https:" + r.url : r.url, video: [] }));
+  const cat = (tutti.results || []).filter(r => nelTitolo(r) && !(r.online_format || []).includes("video")).length;
+  return { risultati: out, nota: `${out.length} online · ${cat} solo in sede` };
+}
+
+async function sparql(q) {
+  return (await getJSON("https://query.wikidata.org/sparql?" + qs({ query: q, format: "json" }))).results.bindings;
+}
+async function wdCerca(t, c, max) {
+  const varianti = new Set([t, t.toLowerCase(), t.replace(/\b\p{L}/gu, m => m.toUpperCase())]);
+  const labels = [...varianti].flatMap(v => ["en", "it"].map(l => `"${v.replace(/["\\]/g, "")}"@${l}`)).join(" ");
+  const hits = await sparql(`SELECT DISTINCT ?hit WHERE { VALUES ?lab { ${labels} } ?hit rdfs:label ?lab. } LIMIT 200`);
+  const ids = hits.map(h => "wd:" + h.hit.value.split("/").pop()).join(" ");
+  if (!ids) return { risultati: [], nota: "0 opere" };
+  const corpo = ` ?item wdt:P6216 wd:Q19652.
+    OPTIONAL { ?item wdt:P10 ?commons. } OPTIONAL { ?item wdt:P724 ?ia. }
+    OPTIONAL { ?item wdt:P1651 ?yt. } OPTIONAL { ?item wdt:P577 ?data. } } LIMIT 3000`;
+  const [a, b] = await Promise.all([
+    sparql(`SELECT ?item ?commons ?ia ?yt ?data WHERE { VALUES ?item { ${ids} }` + corpo),
+    sparql(`SELECT ?item ?commons ?ia ?yt ?data WHERE { VALUES ?hit { ${ids} } VALUES ?p { wdt:P179 wdt:P161 wdt:P57 } ?item ?p ?hit.` + corpo)]);
+  const opere = new Map();
+  for (const x of [...a, ...b]) {
+    const o = opere.get(x.item.value) || {}; opere.set(x.item.value, o);
+    for (const k of ["commons", "ia", "yt", "data"]) if (x[k] && !o[k]) o[k] = x[k].value;
+  }
+  const righe = [...opere].filter(([, o]) => o.commons || o.ia || o.yt).slice(0, max);
+  const titoli = {};
+  if (righe.length) {
+    const items = righe.map(([k]) => "wd:" + k.split("/").pop()).join(" ");
+    for (const x of await sparql(`SELECT ?item ?lab WHERE { VALUES ?item { ${items} } ?item rdfs:label ?lab. FILTER(LANG(?lab) IN ("it","en")) }`))
+      if (x.lab["xml:lang"] === "it" || !titoli[x.item.value]) titoli[x.item.value] = x.lab.value;
+  }
+  const out = righe.map(([k, o]) => {
+    const video = [];
+    if (o.commons) { const n = decodeURIComponent(o.commons.split("/").pop()); video.push(["Commons: " + n, "https://commons.wikimedia.org/wiki/File:" + encodeURIComponent(n.replace(/ /g, "_"))]); }
+    if (o.ia) video.push(["Internet Archive: " + o.ia, "https://archive.org/details/" + encodeURIComponent(o.ia)]);
+    if (o.yt) video.push(["YouTube", "https://www.youtube.com/watch?v=" + encodeURIComponent(o.yt)]);
+    return { fonte: "Wikidata", cat: "LIBERO", dir: "pubblico dominio verificato su Wikidata",
+      titolo: titoli[k] || k.split("/").pop(), anno: (o.data || "").slice(0, 4),
+      link: k.replace("http://www.wikidata.org/entity/", "https://www.wikidata.org/wiki/"), video };
+  });
+  return { risultati: out, nota: `${out.length} opere` };
+}
+
+const OFFERTE = [["free", "Gratis"], ["ads", "Gratis con pubblicità"], ["flatrate", "In abbonamento"], ["rent", "A noleggio"], ["buy", "In acquisto"]];
+async function tmdbCerca(t) {
+  const tok = leggi("cs-tmdb", "");
+  if (!tok) { const e = new Error("token mancante"); e.manca = true; throw e; }
+  const h = { headers: { Authorization: "Bearer " + tok, Accept: "application/json" } };
+  const api = (p, o = {}) => getJSON(`https://api.themoviedb.org/3/${p}?` + qs(o), h);
+  const out = [];
+  for (const [tipo, nome, data] of [["tv", "name", "first_air_date"], ["movie", "title", "release_date"]]) {
+    const r = await api(`search/${tipo}`, { query: t, language: "it-IT" });
+    for (const x of (r.results || []).slice(0, 3)) {
+      const prov = (await api(`${tipo}/${x.id}/watch/providers`)).results?.IT || {};
+      out.push({ tipo: tipo === "tv" ? "serie TV" : "film", titolo: x[nome] || "",
+        originale: x.original_name || x.original_title || "", anno: (x[data] || "").slice(0, 4),
+        pop: x.popularity || 0, link: prov.link || `https://www.themoviedb.org/${tipo}/${x.id}`,
+        offerte: OFFERTE.filter(([k]) => prov[k]?.length).map(([k, et]) => [et, prov[k]]) });
+    }
+  }
+  return out.sort((a, b) => b.pop - a.pop);
+}
+
+async function iaFile(id) {
+  const m = await getJSON("https://archive.org/metadata/" + encodeURIComponent(id));
+  const ext = /\.(mp4|ogv|webm|mkv|avi|mpe?g|m4v)$/i;
+  let nomi = (m.files || []).filter(f => ext.test(f.name) && f.source === "original").map(f => f.name);
+  if (!nomi.length) nomi = (m.files || []).filter(f => ext.test(f.name)).map(f => f.name);
+  return nomi.sort().slice(0, 40).map(n => [n, `https://archive.org/download/${encodeURIComponent(id)}/${n.split("/").map(encodeURIComponent).join("/")}`]);
+}
+
+const FONTI = [
+  { id: "ia", nome: "Internet Archive", fn: iaCerca },
+  { id: "eu", nome: "Europeana", fn: euCerca },
+  { id: "cm", nome: "Commons", fn: commonsCerca },
+  { id: "wd", nome: "Wikidata", fn: wdCerca },
+  { id: "loc", nome: "Library of Congress", fn: locCerca },
+  { id: "tmdb", nome: "Dove vederlo (TMDB)" },
+];
+
+/* ---------------------------------------------------------------- stato e disegno */
+const GRUPPI = [
+  ["LIBERO", "Liberi", "Pubblico dominio verificato: si possono guardare e scaricare."],
+  ["DA VERIFICARE", "Da verificare", "Marcati pubblico dominio, ma l'anno manca o è successivo al 1963. Possono essere liberi: controlla prima di scaricare."],
+  ["IN ARCHIVIO", "Negli archivi ufficiali", "Protetti, ma visibili gratis sul sito dell'archivio che li conserva."],
+];
+let S = { termine: "", risultati: [], streaming: null, streamingErr: null, filtro: "tutti", stato: {}, esempio: false, mostra: {}, aperti: {} };
+let corsa = 0;
+
+function disegnaFonti() {
+  const box = $("#fonti"); box.replaceChildren();
+  for (const f of FONTI) {
+    const st = S.stato[f.id] || { s: "off", t: "" };
+    const riprova = st.s === "err" && f.fn;
+    box.append(el(riprova ? "button" : "div", { class: "src", "data-s": st.s, type: riprova ? "button" : null,
+        "aria-label": riprova ? `${f.nome}: ${st.t}. Tocca per riprovare` : null,
+        onclick: riprova ? () => eseguiFonte(f, ++corsaFonte[f.id]) : null },
+      el("i", { class: "dot", "aria-hidden": "true" }), el("b", { text: f.nome }),
+      el("span", { text: riprova ? st.t + " · tocca per riprovare" : st.t })));
+  }
+}
+
+function disegnaTabs() {
+  const n = (c) => S.risultati.filter(r => r.cat === c).length;
+  const voci = [["tutti", "Tutti", S.risultati.length], ...GRUPPI.map(([c, nome]) => [c, nome, n(c)]),
+    ["dove", "Dove vederlo", S.streaming ? S.streaming.length : "–"], ["mano", "Da cercare a mano", ""]];
+  $("#tabs").replaceChildren(...voci.map(([k, nome, num]) =>
+    el("button", { class: "tab", type: "button", "aria-pressed": String(S.filtro === k),
+      onclick: () => { S.filtro = k; disegna(); } }, nome, num !== "" ? el("em", { text: num }) : null)));
+}
+
+function scheda(r) {
+  const azioni = el("div", { class: "actions" });
+  const files = el("div", { class: "files", hidden: true });
+  const mostraFile = (lista) => {
+    files.replaceChildren(...(lista.length ? lista.map(([n, u]) => link(u, n)) : [el("span", { text: "Nessun file video trovato." })]),
+      link(`https://archive.org/download/${encodeURIComponent(r.id)}/${encodeURIComponent(r.id)}_archive.torrent`, "Scarica tutto via torrent"));
+    files.hidden = false;
+  };
+  for (const [n, u] of r.video) azioni.append(link(u, /YouTube/.test(n) ? "Guarda su YouTube" : n.startsWith("Commons") ? "Video su Commons" : n.startsWith("Internet") ? "Su Internet Archive" : "Apri il video", { class: "act" }));
+  if (r.fonte === "Internet Archive" && r.cat === "LIBERO") {
+    azioni.append(el("button", { class: "act", type: "button", onclick: async (ev) => {
+      const b = ev.currentTarget;
+      if (!files.hidden) { files.hidden = true; delete S.aperti[r.id]; b.textContent = "File video"; return; }
+      b.textContent = "Carico…"; b.disabled = true;
+      try {
+        const lista = await iaFile(r.id);
+        S.aperti[r.id] = lista; mostraFile(lista); b.textContent = "Nascondi file";
+      } catch { b.textContent = "Riprova"; }
+      b.disabled = false;
+    } }, S.aperti[r.id] ? "Nascondi file" : "File video"));
+    if (S.aperti[r.id]) mostraFile(S.aperti[r.id]);
+  }
+  return el("article", { class: "card" },
+    el("div", { class: "top" }, r.anno ? el("span", { class: "year", text: r.anno }) : null,
+      el("h3", {}, link(r.link, r.titolo))),
+    el("div", { class: "meta" }, el("span", { class: "pill", "data-c": r.cat, text: r.cat === "LIBERO" ? "Libero" : r.cat === "DA VERIFICARE" ? "Da verificare" : "In archivio" }),
+      el("span", { text: r.fonte + (r.fornitore ? " · " + r.fornitore : "") }), el("span", { text: r.dir })),
+    r.video.length || r.fonte === "Internet Archive" && r.cat === "LIBERO" ? azioni : null, files);
+}
+
+function gruppo(cat, nome, desc) {
+  const lista = S.risultati.filter(r => r.cat === cat);
+  if (!lista.length && S.filtro === "tutti") return null;
+  const quanti = S.mostra[cat] || 20;
+  const box = el("section", { class: "group" }, el("h2", {}, nome, el("em", { text: lista.length })), el("p", { text: desc }));
+  if (!lista.length) { box.append(el("p", { class: "empty", text: "Nessun risultato in questa categoria." })); return box; }
+  box.append(el("div", { class: "list" }, lista.slice(0, quanti).map(scheda)));
+  if (lista.length > quanti) box.append(el("button", { class: "more", type: "button",
+    onclick: () => { S.mostra[cat] = quanti + 30; disegna(); } }, `Mostra altri ${Math.min(30, lista.length - quanti)}`));
+  return box;
+}
+
+function sezioneDove() {
+  const box = el("section", { class: "group watch" }, el("h2", {}, "Dove vederlo legalmente in Italia"),
+    el("p", { text: "Per i titoli protetti: piattaforme italiane con la serie o il film. Dati di JustWatch tramite TMDB." }));
+  if (S.streamingErr) {
+    box.append(el("div", { class: "note" }, S.streamingErr.manca
+      ? [el("strong", { text: "Serve il token TMDB." }), el("span", { text: "È gratuito: crea un account su themoviedb.org e copia l'«API Read Access Token» dalla pagina API del tuo account. Poi incollalo nelle impostazioni." }),
+         el("button", { class: "act", type: "button", onclick: apriImpostazioni }, "Apri le impostazioni")]
+      : [el("strong", { text: "TMDB non ha risposto." }), el("span", { text: S.streamingErr.status === 401 ? "Il token non è valido. Controlla di aver copiato l'«API Read Access Token» lungo, non la «API Key» corta." : "Riprova tra poco." })]));
+    return box;
+  }
+  if (!S.streaming) { box.append(el("p", { class: "empty", text: "In attesa della ricerca." })); return box; }
+  if (!S.streaming.length) { box.append(el("p", { class: "empty", text: "Nessun titolo corrispondente su TMDB." })); return box; }
+  box.append(el("div", { class: "list" }, S.streaming.map(t => el("article", { class: "card" },
+    el("div", { class: "top" }, t.anno ? el("span", { class: "year", text: t.anno }) : null, el("h3", {}, link(t.link, t.titolo))),
+    el("div", { class: "meta" }, el("span", { text: t.tipo + (t.originale && t.originale !== t.titolo ? ` · titolo originale: ${t.originale}` : "") })),
+    el("div", { class: "offers" }, t.offerte.length ? t.offerte.map(([et, prov]) => el("div", { class: "offer" }, el("span", { text: et }),
+      prov.map(p => el("span", { class: "prov" }, p.logo_path ? el("img", { src: "https://image.tmdb.org/t/p/w92" + p.logo_path, alt: "", loading: "lazy" }) : null, el("span", { text: p.provider_name })))))
+      : el("span", { class: "empty", text: "Al momento non risulta su nessuna piattaforma italiana." }))))));
+  return box;
+}
+
+function sezioneMano() {
+  const q = encodeURIComponent(S.termine), qd = encodeURIComponent(S.termine + " dvd");
+  const voci = [
+    ["DVD e Blu-ray su Amazon.it", "nuovi", `https://www.amazon.it/s?k=${qd}`],
+    ["DVD e Blu-ray su eBay.it", "anche usati ed edizioni estere", `https://www.ebay.it/sch/i.html?_nkw=${qd}`],
+    ["JustWatch Italia", "dove vederlo in streaming", `https://www.justwatch.com/it/cerca?q=${q}`],
+    ["RaiPlay", "comprese le Teche Rai", "https://www.raiplay.it/"],
+    ["INA Madelen", "archivio della TV francese, a pagamento", "https://madelen.ina.fr/"],
+    ["BFI Player", "archivio britannico, solo dal Regno Unito", "https://player.bfi.org.uk/"],
+  ];
+  return el("section", { class: "group" }, el("h2", {}, "Da cercare a mano"),
+    el("p", { text: "Siti senza un accesso automatico: i link aprono già la ricerca dove possibile." }),
+    el("div", { class: "manual" }, voci.map(([n, d, u]) => { const a = link(u, n); a.append(el("span", { text: d })); return a; })));
+}
+
+function disegna() {
+  disegnaFonti(); disegnaTabs();
+  const out = $("#risultati"); out.replaceChildren();
+  if (!S.termine) return;
+  if (S.esempio) out.append(el("div", { class: "note", style: "margin-top:14px" },
+    el("span", {}, el("strong", { text: "Ricerca di esempio: " }), `ecco cosa trova per «${S.termine}». Scrivi in alto cosa ti interessa.`)));
+  const f = S.filtro;
+  if (f === "tutti" || GRUPPI.some(([c]) => c === f)) {
+    const blocchi = GRUPPI.filter(([c]) => f === "tutti" || f === c).map(g => gruppo(...g)).filter(Boolean);
+    const inCorso = Object.values(S.stato).some(s => s.s === "load");
+    if (!blocchi.length) out.append(el("p", { class: "empty", style: "padding-top:16px", text: inCorso ? "Cerco negli archivi…" : "Nessun video trovato negli archivi. Guarda «Dove vederlo» e «Da cercare a mano»." }));
+    out.append(...blocchi);
+  }
+  if (f === "tutti" || f === "dove") out.append(sezioneDove());
+  if (f === "tutti" || f === "mano") out.append(sezioneMano());
+}
+
+const corsaFonte = Object.fromEntries(FONTI.map(f => [f.id, 0]));
+async function eseguiFonte(f, mia) {
+  const ricerca = S.corsa;
+  S.stato[f.id] = { s: "load", t: "…" }; disegnaFonti();
+  const vale = () => ricerca === corsa && mia === corsaFonte[f.id];
+  try {
+    const { risultati, nota } = await f.fn(S.termine, S.contesto, S.max);
+    if (!vale()) return;
+    S.risultati = S.risultati.filter(r => r.fonte !== risultati[0]?.fonte).concat(risultati);
+    S.stato[f.id] = { s: "ok", t: nota };
+  } catch (e) {
+    if (!vale()) return;
+    S.stato[f.id] = { s: "err", t: e.status === 429 ? "troppe richieste" : "non risponde" };
+  }
+  disegna();
+}
+
+async function cerca(termine, contesto, esempio = false) {
+  termine = termine.trim(); contesto = (contesto || "").trim();
+  if (!termine) return;
+  const mia = ++corsa;
+  const max = Math.max(10, Math.min(200, +leggi("cs-max", "100") || 100));
+  S = { termine, risultati: [], streaming: null, streamingErr: null, filtro: "tutti", stato: {}, esempio, mostra: {}, aperti: {} };
+  if (!esempio) { scrivi("cs-ultima", JSON.stringify([termine, contesto])); }
+  $("#cerca").disabled = true;
+  for (const f of FONTI) S.stato[f.id] = { s: "load", t: "…" };
+  disegna();
+  S.contesto = contesto; S.max = max; S.corsa = mia;
+  const lavori = FONTI.filter(f => f.fn).map(f => eseguiFonte(f, ++corsaFonte[f.id]));
+  lavori.push((async () => {
+    try { const s = await tmdbCerca(termine); if (mia !== corsa) return; S.streaming = s; S.stato.tmdb = { s: "ok", t: `${s.length} titoli` }; }
+    catch (e) { if (mia !== corsa) return; S.streamingErr = e; S.stato.tmdb = { s: e.manca ? "off" : "err", t: e.manca ? "serve il token" : e.status === 401 ? "token non valido" : "non risponde" }; }
+    disegna();
+  })());
+  await Promise.all(lavori);
+  if (mia === corsa) $("#cerca").disabled = false;
+}
+
+/* ---------------------------------------------------------------- interfaccia */
+const ESEMPI = [["Charlie Chaplin"], ["Bonanza"], ["The Lone Ranger"], ["Dick Van Dyke"], ["sceneggiato"], ["Buster Keaton"]];
+$("#esempi").append(...ESEMPI.map(([t]) => el("button", { class: "chip", type: "button",
+  onclick: () => { $("#termine").value = t; $("#contesto").value = ""; cerca(t, ""); } }, t)));
+
+$("#form").addEventListener("submit", (e) => {
+  e.preventDefault(); $("#termine").blur();
+  cerca($("#termine").value, $("#contesto").value);
+});
+
+const dlg = $("#impostazioni");
+function apriImpostazioni() {
+  $("#tmdb").value = leggi("cs-tmdb", ""); $("#europeana").value = leggi("cs-europeana", "");
+  $("#massimo").value = leggi("cs-max", "100");
+  dlg.showModal();
+}
+$("#apri-impostazioni").addEventListener("click", apriImpostazioni);
+dlg.addEventListener("close", () => {
+  if (dlg.returnValue !== "salva") return;
+  scrivi("cs-tmdb", $("#tmdb").value.trim()); scrivi("cs-europeana", $("#europeana").value.trim());
+  scrivi("cs-max", $("#massimo").value);
+  if (S.termine) cerca(S.termine, $("#contesto").value, S.esempio);
+});
+
+// all'apertura: l'ultima ricerca fatta su questo dispositivo, altrimenti un esempio
+(() => {
+  let ultima = null;
+  try { ultima = JSON.parse(leggi("cs-ultima", "null")); } catch {}
+  if (ultima && ultima[0]) {
+    $("#termine").value = ultima[0]; $("#contesto").value = ultima[1] || "";
+    if (ultima[1]) $("#ctx-box").open = true;
+    cerca(ultima[0], ultima[1]);
+  } else cerca("Charlie Chaplin", "", true);
+})();
+</script>
+</body>
+</html>
