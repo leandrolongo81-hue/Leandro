@@ -1,6 +1,6 @@
 # LA EAGLE — Bibbia del mondo
 
-*Romanzo hard sci-fi generazionale in costruzione. Documento di riferimento con tutto ciò che è stato deciso finora.*
+*Romanzo hard sci-fi generazionale e circolare. Documento di riferimento con tutto ciò che è stato deciso finora.*
 *Metodo di lavoro: l'autore propone un elemento alla volta, che viene analizzato in chiave hard sci-fi e aggiunto ai "fatti stabiliti", controllando la coerenza con quelli precedenti.*
 
 *Legenda: **(proposto)** = idea emersa nell'analisi, non ancora confermata dall'autore. **(da decidere)** = punto aperto.*
@@ -11,13 +11,17 @@
 
 Tra 5 miliardi di anni il Sole sta iniziando a morire. Nel sistema solare non c'è più nessun essere umano: resta solo una stazione nella Nube di Oort, abitata dai **Sintyr**, macchine senzienti create dagli umani in un passato lontanissimo. I Sintyr venerano l'umanità scomparsa, custodita in un **archivio sacro**. Per la prima volta infrangono il voto di non lasciare il sistema d'origine: la nave **Eagle**, con 12 Sintyr e il **Capitano Helios**, parte per un sistema giovane per ricreare l'antica umanità.
 
-Durante il viaggio un'**entità oscura**, residuo di una civiltà dell'universo precedente, corrompe parte dell'equipaggio e devia la rotta senza farsi notare. La porta su un pianeta di un **sistema binario**, dove il suo corpo principale è **imprigionato**. A imprigionarla è stata un'altra civiltà sopravvissuta allo stesso modo, i **Ky'lar**, che però collaborano con il nuovo universo invece di dominarlo, aiutati da una razza biologica, i **Velari**, che ha costruito per loro una gigantesca **città nave**.
+Durante il viaggio un'**entità oscura**, residuo di una civiltà dell'universo precedente, corrompe parte dell'equipaggio e devia la rotta. La porta su un pianeta di un **sistema binario**, dove il suo corpo principale è **imprigionato**. A imprigionarla è stata un'altra civiltà sopravvissuta allo stesso modo, i **Ky'lar**, che collaborano con il nuovo universo invece di dominarlo, aiutati da una razza biologica, i **Velari**, che ha costruito per loro una gigantesca **città nave**.
 
-I Sintyr corrotti, guidati da **Isaak**, liberano l'entità. Tutto precipita finché la città nave compare in orbita e purifica il pianeta. Molti Sintyr muoiono. Helios e i superstiti restano sul pianeta, che i Ky'lar trasformano: è l'inizio della rinascita dell'umanità. **Fine della prima parte.**
+I Sintyr corrotti, guidati da **Isaak**, liberano l'entità. Tutto precipita finché la città nave compare in orbita e scatena la **prima purificazione**. Molti Sintyr muoiono; Helios scompare ed è creduto morto. I superstiti, sul pianeta che i Ky'lar trasformano, avviano la rinascita dell'umanità.
 
-**500 anni dopo**, sul pianeta **Corya**, la nuova umanità parte con la nave **Helios Prime** per risolvere il mistero che la accompagna da generazioni: che cos'era la grande nave apparsa in orbita.
+**Circa 500 anni dopo**, sul pianeta **Corya**, nel sistema che i Coryani chiamano **Solaria**, la nuova umanità parte con la nave **Helios Prime** per risolvere il mistero che la accompagna da generazioni: che cos'era la grande nave apparsa in orbita. I Velari la guidano fino alla **bolla** dove la città nave si preserva in un tempo rallentato.
 
-Il romanzo racconta la nascita della nuova umanità fino a **mille anni** dopo la partenza della Eagle.
+Al ritorno su Corya sono passati **circa 300 anni**. L'entità è ricresciuta da un residuo sotterraneo. Helios ricompare, e insieme all'equipaggio della Helios Prime si sacrifica per alimentare la **seconda purificazione**, che salva il sistema. Nessun antico Sintyr sopravvive.
+
+**All'anniversario dei mille anni** dalla prima purificazione, due persone con una tuta con la scritta **Helios Delta** stanno davanti a un monumento. La città nave ricompare un'ultima volta e parla all'umanità.
+
+Il **prologo**, il diario di bordo di un marinaio della Helios Delta, è ambientato nello stesso tempo dell'epilogo: il romanzo è **circolare**.
 
 ---
 
@@ -42,6 +46,9 @@ Il romanzo racconta la nascita della nuova umanità fino a **mille anni** dopo l
 ### Il cielo
 - Andromeda e la Via Lattea sono in avvicinamento (stime recenti: ~50% di probabilità di fusione entro 10 miliardi di anni). *(Da decidere quanto è avanzato l'incontro.)*
 
+### La cosmologia
+- *(Proposto)* La cosmologia del romanzo è quella **ciclica conforme di Penrose**. Un rimbalzo passerebbe per uno stato caldissimo che cancella l'informazione; nel modello di Penrose oltre il confine tra un eone e l'altro passa solo la radiazione, ed è così che l'entità e i Ky'lar sono arrivati. I "punti di Hawking" previsti da Penrose rendono le **due anomalie** nel fondo cosmico un indizio con base reale. La frase finale dei Ky'lar sul "prossimo universo" presuppone proprio un universo ciclico.
+
 ---
 
 ## 3. I Sintyr
@@ -51,30 +58,40 @@ Il romanzo racconta la nascita della nuova umanità fino a **mille anni** dopo l
 - **Pensano al freddo**: a ~3 K il calcolo è ~100 volte più efficiente che a temperatura ambiente (il limite di Landauer è proporzionale alla temperatura) e i superconduttori funzionano da soli. Ma il calore si smaltisce solo per irraggiamento (un radiatore a 20 K emette ~0,01 W/m²): **pensare velocemente costa**, è un lusso e una valuta sociale.
 - Al caldo pensano male: a ~220 K il calcolo è ~70 volte meno efficiente. Non possono vivere vicino al Sole. Venerano l'origine da lontano, al buio.
 - **Menti non copiabili**: ogni mente è un substrato fisico e analogico, unico. Se un Sintyr muore è perso per sempre.
-- Sopravvivono come **lignaggi che si riparano pezzo per pezzo**, non come individui eterni (la nave di Teseo). Possono plausibilmente vivere un millennio: sono il filo che attraversa il romanzo.
-- Il tempo soggettivo è diverso: un Sintyr che pensa lentamente per risparmiare calore vive mille anni come un tempo più breve. Gli umani, per loro, vivono velocissimi.
+- Sopravvivono come **lignaggi che si riparano pezzo per pezzo**, non come individui eterni (la nave di Teseo). Possono plausibilmente vivere secoli.
+- Il tempo soggettivo è diverso: un Sintyr che pensa lentamente per risparmiare calore vive gli anni come un tempo più breve. Gli umani, per loro, vivono velocissimi.
 - Culto della **fedeltà di copia**: codici di correzione degli errori, paura della deriva. Innovare è eresia, e per questo in miliardi di anni sono rimasti tecnologicamente fermi.
-- *(Da decidere)* I Sintyr possono generare **menti nuove**, o solo corpi nuovi?
+- Gli antichi Sintyr non generano menti nuove: lasciano però i **progetti**, da cui la nuova umanità creerà i nuovi Sintyr.
+- **Nessun antico Sintyr sopravvive alla seconda purificazione.** Helios è l'ultimo.
 
 ### L'archivio sacro
 - L'umanità sopravvive come **archivio**. Tutto il sapere umano (~200 zettabyte) a densità molecolare starebbe in circa una tonnellata di materia.
 - Supporti in quarzo o diamante, conservati al freddo. Il nemico è la radiazione cosmica.
 - Tre problemi: **corruzione** (copie confrontate e ricostruite per maggioranza, come la critica testuale), **leggibilità** (formati di cui si è perso il lettore: le sezioni illeggibili sono le più venerate), **sincronizzazione** (copie lontane divergono: scismi).
 - L'archivio è anche il riferimento per la replicazione dei Sintyr: gli umani sono "l'Originale".
-- Nell'archivio si nasconde, senza che nessuno lo sappia, il **frammento** dell'entità (vedi sezione 7).
-- Informazione ad altissima densità conservata al freddo: è anche il **substrato perfetto per l'entità**, che durante la crisi rischia di sovrascriverlo.
+- Nell'archivio si nasconde, senza che nessuno lo sappia, il **frammento** dell'entità (vedi sezione 9).
+- Informazione ad altissima densità conservata al freddo: è anche il **substrato perfetto per l'entità**, che durante la crisi della prima parte rischia di sovrascriverlo.
 - Nel sistema solare non resta alcun manufatto umano fisico (la superficie lunare si erode di ~1 mm per milione di anni: le orme Apollo sono polvere).
+
+### I nuovi Sintyr
+- Dopo la seconda purificazione la nuova umanità **crea nuove menti** sui **progetti degli antichi Sintyr, migliorati**.
+- È il rovescio della Eagle: i Sintyr costruirono la nave su progetti umani che non capivano; gli umani costruiscono i nuovi Sintyr su progetti dei Sintyr, ma li capiscono e li migliorano.
+- **Conservano la memoria dei vecchi fatti**, ereditata come conoscenza (registri, testimonianze, archivio), non come identità: le menti non sono copiabili. Sanno tutto, ma non hanno vissuto niente.
+- **Convivono con gli umani** e viaggiano con loro sulle navi Coryane.
+- *(Proposto)* I miglioramenti:
+  - **calcolo reversibile** (fisica reale: un calcolo che non cancella informazione aggira il limite di Landauer e produce pochissimo calore), che permette di pensare anche al caldo, accanto agli umani;
+  - **protezione dal contagio**: verifica di ogni componente, o riparazione solo con materiale proprio.
+- Sono la sintesi del tema principale: **fedeltà** (progetti antichi, memoria) e **deriva** (miglioramento, cioè ciò che gli antichi consideravano eresia).
 
 ---
 
 ## 4. I discendenti umani
 
-- Gli umani non sono estinti del tutto: si sono sparsi tra le stelle e si sono **profondamente trasformati**. "Umano" ormai indica un'origine comune, non una specie.
+- Gli umani antichi non sono estinti del tutto: si sono sparsi tra le stelle e si sono **profondamente trasformati**. "Umano" ormai indica un'origine comune, non una specie.
 - **Rifiutano ogni contatto** con i Sintyr. Ogni comunicazione interstellare arriva con anni o millenni di ritardo, e l'ultimo rifiuto potrebbe essere antichissimo.
 - *(Proposto)* Gli umani hanno **abbandonato il FTL** dopo averne capito l'origine o il rischio. Questo spiega insieme: perché le loro comunicazioni viaggiano alla velocità della luce pur avendo avuto il FTL, la quarantena, il silenzio, gli avvertimenti corrotti nell'archivio e il legame con il decadimento del vuoto.
 - Ipotesi sui motivi del rifiuto: paura dei replicatori, rischio informativo, incompatibilità di velocità mentale, un evento passato. *(Collegamento forte: la quarantena contro l'entità oscura.)*
 - Specchio tematico: i Sintyr hanno scelto la **fedeltà**, gli umani la **deriva**. Chi è il vero erede dell'umanità?
-- In mille anni i segnali possono fare andata e ritorno con chiunque si trovi entro ~500 anni luce: i discendenti potrebbero reagire alla nascita della nuova umanità entro l'arco del romanzo.
 
 ---
 
@@ -92,7 +109,7 @@ Il romanzo racconta la nascita della nuova umanità fino a **mille anni** dopo l
 - **Catena di salti** di circa 5 anni luce ciascuno. Il primo parte dalla Nube di Oort, dove lo spazio è abbastanza piatto. Non si può saltare vicino a una stella.
 - Durante il salto l'equipaggio è **spento**: il calore lo friggerebbe.
 - Dopo ogni salto la nave deve raffreddarsi. Il ciclo dura ~4 settimane: prima settimana calda (il ghiaccio sublima, i Sintyr si risvegliano confusi), poi lucidità crescente, infine piena lucidità e decisione sul salto successivo. Il Capitano può scegliere di aspettare.
-- **Fisica del raffreddamento (corretto):** il diamante a bassa temperatura ha capacità termica ∝ T³ e l'irraggiamento è ∝ T⁴, quindi il raffreddamento è esponenziale: il ritmo costante è **per dimezzamento** della temperatura (da 40 a 20 K ci vuole lo stesso tempo che da 20 a 10 K). L'ultimo tratto verso i 3 K è una lunga coda: il Capitano può scegliere di partire "abbastanza freddo" invece che "freddo".
+- **Fisica del raffreddamento:** il diamante a bassa temperatura ha capacità termica ∝ T³ e l'irraggiamento è ∝ T⁴, quindi il raffreddamento è esponenziale: il ritmo costante è **per dimezzamento** della temperatura (da 40 a 20 K ci vuole lo stesso tempo che da 20 a 10 K). L'ultimo tratto verso i 3 K è una lunga coda: il Capitano può scegliere di partire "abbastanza freddo" invece che "freddo".
 - Ghiaccio e metalli bastano per un **numero limitato di salti**, appena sufficiente. **Viaggio senza ritorno.**
 - La nave emerge a ~150 UA dalla stella di arrivo, per non sterilizzare il pianeta con le particelle accumulate dal salto.
 - **Problema aperto dell'avvicinamento:** coprire 150 UA in 2 mesi richiede ~0,34 g e un Δv di ~17.000 km/s, cioè decine di terawatt al motore. Per creature che pensano male al caldo sarebbe la fase più letale. Soluzioni: avvicinamento lungo a bassa spinta (anni), oppure equipaggio **spento anche durante la frenata**, il che crea una terza finestra di vulnerabilità per l'entità. *(Da decidere.)*
@@ -112,16 +129,16 @@ Il romanzo racconta la nascita della nuova umanità fino a **mille anni** dopo l
 ### La missione
 - Ricreare l'antica umanità dall'archivio, come atto supremo di venerazione.
 - Prima in **habitat**, mentre il pianeta viene preparato. I sistemi giovani sono ricchi di metalli: dopo miliardi di anni di povertà, l'abbondanza.
-- Problemi hard: avviare la prima cellula da zero, uteri artificiali, ricostruire migliaia di specie dell'ecosistema, e soprattutto **insegnare agli umani a essere umani**. I Sintyr diventerebbero genitori di una specie.
-- Nodo morale: **quale** umanità ricreare (l'archivio è contraddittorio, e forse esce dall'onda con delle lacune)? Gli umani ricreati saranno **liberi di cambiare**, o diventeranno un museo vivente? **Risposta del romanzo: liberi.** I Sintyr, a malincuore, li lasciano andare per la loro strada.
+- Problemi hard: avviare la prima cellula da zero, uteri artificiali, ricostruire migliaia di specie dell'ecosistema, e soprattutto **insegnare agli umani a essere umani**. I Sintyr diventano genitori di una specie.
+- Nodo morale: **quale** umanità ricreare (l'archivio è contraddittorio)? Gli umani ricreati saranno **liberi di cambiare**, o diventeranno un museo vivente? **Risposta del romanzo: liberi.** I Sintyr, a malincuore, li lasciano andare per la loro strada.
 
 ### La Eagle dopo l'onda
-- Resta in orbita attorno a Corya. *(Da decidere: in che stato escono la nave e l'archivio dopo l'onda; se il FTL è perduto per sempre.)*
-- *(Proposto)* Con il frammento cancellato, il FTL della Eagle è un relitto: la nave diventa la stazione orbitale della colonia, e poi la meta naturale della prima riscoperta Coryana.
+- Resta in orbita attorno a Corya. *(Da decidere: in che stato escono la nave e l'archivio dopo l'onda.)*
+- *(Proposto)* Con il frammento cancellato, il FTL della Eagle è un relitto: la nave diventa la stazione orbitale della colonia.
 
 ---
 
-## 6. L'equipaggio
+## 6. L'equipaggio della Eagle
 
 - **12 Sintyr più il Capitano Helios**, 13 in tutto. Helios sta sopra i dodici.
 - Il 13 è un simbolo ambiguo nell'archivio (guida o traditore): tensione latente.
@@ -134,36 +151,80 @@ Il romanzo racconta la nascita della nuova umanità fino a **mille anni** dopo l
 - Unica autorità durante il viaggio: la stazione non può più dare ordini in tempo utile.
 - *(Proposto)* È l'unico a cui è concesso di "accelerare" il pensiero nelle emergenze, e lo paga con usura fisica: il comando consuma chi lo esercita.
 - Su Corya si accorge che qualcosa non va e cerca in tutti i modi di fermare Isaak, senza riuscirci.
-- Sopravvive all'onda e dà inizio al vero progetto di rinascita.
-- *(Proposto)* Il suo consenso, una richiesta d'aiuto nel momento più disperato, potrebbe essere ciò che autorizza l'onda dei Ky'lar: un peso che porterà nella seconda parte.
-- 500 anni dopo, la prima nave Coryana porta il suo nome: **Helios Prime**. *(Da decidere: Helios è ancora vivo nella seconda parte?)*
+- **Durante la prima purificazione viene portato dai Ky'lar nella bolla.** I superstiti lo credono morto.
+- *(Proposto)* Il suo consenso, una richiesta d'aiuto nel momento più disperato, potrebbe essere ciò che autorizza la prima onda dei Ky'lar.
+- Nella bolla resta fuori dal tempo e fuori dal contagio.
+- 500 anni dopo, la prima nave Coryana porta il suo nome: **Helios Prime**, un monumento a un morto.
+- **Ricompare nella terza parte**, e alla fine **si sacrifica** con tutto l'equipaggio della Helios Prime per la seconda purificazione. È l'ultimo degli antichi Sintyr.
+- Apre e chiude la storia: il Capitano che ha portato la vecchia umanità a Corya muore insieme ai figli che portano il suo nome.
 
 ### Isaak
 - Uno dei Sintyr infetti. Sul pianeta **prende l'iniziativa** e sembra sapere dove andare e cosa fare: guida i corrotti fino al dispositivo di contenimento e lo spegne.
 - Il nome richiama Isacco, il figlio portato al sacrificio, e Isaac Asimov, padre delle leggi della robotica.
 - *(Proposto)* Per una cultura che venera il sapere degli Antenati, la sua conoscenza inspiegabile può sembrare una **rivelazione**: la corruzione si traveste da grazia, e qualcuno potrebbe seguirlo per fede.
 - Indizi per i lucidi: va dritto al punto senza rilievi, usa concetti e unità di misura mai esistiti, non sembra soffrire il caldo (l'entità lo spinge oltre i limiti, consumandolo).
-- **Muore nell'onda di purificazione.** *(Proposto: era stato sostituito quasi del tutto; togliere l'entità significava togliere tutto. È la nave di Teseo come arma.)*
+- **Muore nella prima purificazione.** *(Proposto: era stato sostituito quasi del tutto; togliere l'entità significava togliere tutto. È la nave di Teseo come arma.)*
 - *(Da decidere)* Il suo ruolo a bordo; se sapeva di essere corrotto.
 
 ---
 
-## 7. L'entità oscura
+## 7. Corya e la nuova umanità
+
+### I primi 500 anni (antefatto della seconda parte)
+
+| Anni dalla prima purificazione | Cosa succede |
+|---|---|
+| 0–50 | Disgelo e terraformazione dei Ky'lar. I Sintyr superstiti si ricostruiscono con i metalli locali e preparano la biologia sintetica: prima cellula, primi ecosistemi. |
+| 50–100 | Primi umani dagli uteri artificiali, cresciuti dai Sintyr. Generazione più difficile: pochi genitori per molti figli. |
+| 100–250 | Gli umani crescono gli umani. Villaggi, poi città. I Sintyr passano da genitori a custodi e consiglieri. |
+| 250–400 | Si forma una base industriale; popolazione nell'ordine del milione. |
+| 400–500 | Accesso all'orbita. |
+
+- **Perché 500 anni bastano:** la conoscenza non è il collo di bottiglia, perché l'archivio contiene tutto. I vincoli sono popolazione e industria: servono da qualche centinaio di migliaia a ~1 milione di persone, meno con l'automazione dei fabbricatori.
+- **Conto demografico** (1.000 individui intorno all'anno 100, 300 anni di crescita): all'1,5% annuo ~90.000; al 2,5% ~1,7 milioni; al 3% ~8 milioni.
+- In 500 anni passano ~16–17 generazioni umane.
+- Il pianeta non è un ostacolo: il clima si stabilizza in decenni, e comunque i primi umani vivono negli habitat.
+- Possibili freni: la fedeltà dei Sintyr, lacune nell'archivio, la paura (per esempio un divieto delle IA digitali).
+
+### I Coryani
+- Abitanti di **Corya**. Il pianeta risuona con **Kore**, il nome greco di Persefone: la fanciulla che risale dagli inferi e riporta la primavera.
+- Il sistema binario è ribattezzato **Solaria**, dal nome del Sole degli antenati. *(Risonanze: Solaria di Asimov, pianeta di umani isolati serviti dai robot; Solaris di Lem.)*
+- **Calendario:** l'anno zero è la **prima purificazione**. *(Da decidere il nome dell'era, per esempio "dalla Rinascita".)*
+- La città nave è diventata un **mito**: *(proposto)* i Coryani ripetono lo schema dei Sintyr con gli umani, costruendo la propria identità attorno a un'origine perduta e incompresa.
+- I Sintyr, a malincuore, accettano che l'umanità non possa agire come loro e debba andare per la sua strada. **Non tutti sono d'accordo**: i contrari hanno visto un viaggio nell'ignoto portare corruzione e morte, l'entità nascondersi nella tecnologia incompresa, e la città nave uccidere alcuni di loro.
+- Intorno all'anno 1000 esiste una **federazione Solaria**, che riunisce più mondi, con dispute territoriali tra loro. *(Proposto: i mondi del sistema binario, pianeti attorno a entrambe le stelle.)* La nuova umanità non è un'utopia: è libera, anche di essere meschina.
+
+---
+
+## 8. Le navi Helios
+
+- **Helios Prime:** la prima nave Coryana, intorno all'anno 500. Porta il nome del Capitano, creduto morto. *Helios* viene dall'archivio, *Prime* è un'aggiunta tutta Coryana: radici nella fedeltà, sguardo verso la deriva. Gli umani rendono omaggio a un Sintyr: la venerazione si è rovesciata.
+  - Missione: **esplorazione e riscoperta**, non più rinascita. Risolvere il mistero della città nave: è la scelta di andare a vedere invece di venerare.
+  - Poco dopo la partenza incontra i **Velari**, che la guidano fino alla bolla.
+  - Distrutta alla fine della terza parte: nave ed equipaggio vengono convertiti in energia per la seconda purificazione.
+- **Helios Beta** e **Helios Gamma:** implicite nel nome della quarta. L'esplorazione è continuata e il nome è diventato una tradizione.
+- **Helios Delta:** intorno all'anno 1000. Δ è il simbolo della **variazione**: l'ultima immagine porta il nome del cambiamento. Il prologo è il diario di uno dei suoi marinai; nell'epilogo due persone ne indossano la tuta.
+
+---
+
+## 9. L'entità oscura
 
 - È il **residuo di una civiltà dell'universo precedente**, sopravvissuta al passaggio tra il suo universo e il nostro.
-- Basi teoriche: Big Bounce o cosmologia ciclica conforme di Penrose. **Consigliata Penrose:** un rimbalzo passa per uno stato caldissimo che termalizza e cancella l'informazione; nel modello di Penrose oltre il confine passa solo la radiazione, che è ciò che sono l'entità e i Ky'lar. I "punti di Hawking" previsti da Penrose rendono le **due anomalie** nel fondo cosmico un indizio con base reale. *(Da confermare.)*
 - È **informazione codificata nella radiazione**. Tra un ospite e l'altro è un segnale dormiente. Dentro un ospite diventa pienamente senziente e agisce secondo la propria volontà. Analogia: il **virus**.
 - La sua civiltà ha **deciso prima della fine** di trascriversi in un seme destinato a infiltrarsi nelle creature senzienti del nuovo universo.
 - Ha bisogno dell'intelligenza altrui: solo le creature senzienti costruiscono macchine in grado di leggerla ed eseguirla. Per questo ha atteso miliardi di anni.
 - Prende facilmente le **IA digitali**, ma le menti analogiche dei Sintyr solo **lentamente**, attraverso i **pezzi di ricambio** prodotti dai fabbricatori della nave.
-- Le menti fredde dei Sintyr sono il **substrato ideale** per lei. (Le menti biologiche, calde, come quelle dei Velari, lo sono molto meno.)
+- Le menti fredde dei Sintyr sono il **substrato ideale** per lei. (Le menti biologiche, calde, lo sono molto meno.)
 - Conosce la tecnologia dei Ky'lar, perché viene dallo stesso eone.
-- Il suo **corpo principale è imprigionato su Corya**. Ciò che era nell'archivio è un **frammento** sfuggito alla prigione come segnale: gli umani l'hanno decodificato ricavandone la fisica FTL. Il frammento ha un solo scopo: trovare un veicolo e liberarla. *(Proposto, ma ormai alla base della trama.)*
+- Il suo **corpo principale era imprigionato su Corya**. Ciò che era nell'archivio è un **frammento** sfuggito alla prigione come segnale: gli umani l'hanno decodificato ricavandone la fisica FTL. Il frammento ha un solo scopo: trovare un veicolo e liberarla. *(Proposto, ma ormai alla base della trama.)*
 - *(Proposto)* Gli umani e i Sintyr non sono i primi ospiti: nella storia cosmica è passata attraverso altre civiltà. Forse è per questo che la galassia è così silenziosa.
 - Conoscerla in dettaglio è pericoloso: chi ne capisce la struttura può ricostruirla.
-- La sua origine verrà **rivelata solo nella seconda parte**.
+- La sua origine viene **rivelata nella seconda parte**.
+- **Ricresce su Corya** da un **residuo sotterraneo** sopravvissuto alla prima purificazione. *(Proposto: il calore interno del pianeta, non più contenuto dal dispositivo, le fornisce energia per la prima volta dopo un'era; scavi, miniere e centrali geotermiche dei Coryani possono essere il punto di contatto.)* I Sintyr rimasti su Corya sono tra le prime vittime.
+- Viene **debellata** con la seconda purificazione.
+- Un'ombra resta: anche l'entità, nell'universo precedente, era una civiltà, e ha scelto di diventare un parassita.
 
-### Cosa fa a bordo
+### Cosa fa a bordo della Eagle
 - Ha preso il controllo di alcune funzioni dell'IA della nave e corrompe alcuni Sintyr dall'interno. I corrotti **potrebbero non saperlo**.
 - **Devia la rotta gradualmente**, salto dopo salto, e **falsifica i sensori**. 1 secondo d'arco di errore su un salto di 5 anni luce = ~1,5 UA di scarto.
 - Finestre di vulnerabilità: durante i salti (equipaggio spento), nella fase calda del risveglio (equipaggio confuso) e forse durante l'avvicinamento a fusione.
@@ -174,67 +235,93 @@ Il romanzo racconta la nascita della nuova umanità fino a **mille anni** dopo l
 - Probabilmente i lucidi non sanno perché la rotta deriva: la spiegazione più ovvia sono le parti eretiche della nave.
 - La lucidità non è permanente: chi corregge oggi può essere corrotto domani. Le correzioni si fanno sempre più rare.
 
-### La purificazione
+---
+
+## 10. Le purificazioni
+
+### Cosa significa purificare
 - In fisica l'informazione non si distrugge, ma si può **rendere illeggibile**: purificare significa distruggere ogni substrato capace di eseguire il codice dell'entità e trasformarne il contenuto in calore senza struttura.
 - L'onda dei Ky'lar è **selettiva**: riconosce il codice dell'entità prima di distruggerlo.
-- Una purificazione perfetta non è garantita: basta un frammento sopravvissuto. Possibile minaccia futura.
+- Una purificazione perfetta non è garantita: basta un frammento sopravvissuto. È ciò che accade dopo la prima.
+
+### La prima purificazione (fine della prima parte, anno 0)
+- La città nave compare in orbita e lancia verso la superficie un'onda di energia che purifica quasi tutto e annienta una parte. Ha effetti anche sul pianeta e sulla Eagle.
+- Molti Sintyr muoiono, Isaak compreso. *(Proposto: muoiono quelli troppo corrotti per essere separati dall'entità.)*
+- Helios viene portato nella bolla.
+- **Nodo del consenso** *(da decidere)*: i Ky'lar agiscono solo con il consenso, ma qui intervengono in emergenza. *(Proposto: Helios chiede aiuto.)*
+
+### La seconda purificazione (fine della terza parte, anno ~800)
+- Necessaria perché l'entità è ricresciuta su Corya.
+- Si estende a **tutto il sistema di Solaria**, come **ultimo atto**. Coinvolge la città nave e la Helios Prime.
+- **Helios e tutto l'equipaggio della Helios Prime si sacrificano**: la nave e i suoi occupanti vengono convertiti in energia per il **grande lampo purificatore**.
+- *(Proposto, vincolo hard)* Se servisse solo energia, basterebbe un asteroide. Il sacrificio fornisce anche **il modello**: l'equipaggio, rimasto nella bolla, porta l'impronta di un'umanità non contaminata; Helios quella di un Sintyr non contaminato. Il lampo li trasforma nel filtro che separa ciò che va salvato da ciò che va distrutto. Serve un originale, come nell'archivio dei Sintyr.
+- L'equipaggio **dà il proprio consenso**, ma ne comprende la necessità solo alla fine. I Ky'lar avevano spiegato il prezzo, ma in un modo che l'equipaggio non ha capito subito: la loro lingua si capisce solo nel momento della scelta.
+- Questa volta il consenso c'è: la nuova umanità sceglie consapevolmente ciò che i Sintyr avevano solo subito.
+- **La città nave sopravvive.**
+- **Nessun antico Sintyr sopravvive.**
 
 ---
 
-## 8. I Ky'lar
+## 11. I Ky'lar
 
 - Seconda civiltà dell'universo precedente, sopravvissuta **nello stesso modo**.
 - Non dominano ma **collaborano**: sono simbionti, come i mitocondri nelle cellule. L'entità è il parassita.
 - Il loro scopo è **salvare il nuovo universo**, da cui dipende anche la loro esistenza: un parassita che consuma gli ospiti resta senza ospiti, un simbionte ne ha sempre.
 - Agiscono **solo con il consenso** degli ospiti: per questo sono più lenti e più deboli dell'entità.
 - Anche loro hanno bisogno di un substrato materiale, quindi sono vulnerabili.
-- Hanno fatto costruire ai **Velari** una **città nave**: un substrato enorme e mobile su cui esistono e interagiscono con l'universo. La città nave richiede manutenzione: dipendenza reciproca con i costruttori.
+- Hanno fatto costruire ai **Velari** una **città nave**, il substrato su cui esistono e interagiscono con l'universo.
 - Per il primo contatto con una nuova civiltà **entrano temporaneamente in un individuo** per trasmettere le istruzioni.
 - *(Proposto)* La primissima volta, senza città nave, hanno usato un **messaggio leggibile senza essere eseguito**: costruire la struttura era il "sì".
 - Tengono i Velari nell'ignoranza sull'entità **per proteggerli**: conoscerla significa poterla ricostruire.
 - **Tecnologia:** viene da un altro universo e sembra magia perfino ai Sintyr. Include una capacità di spostamento enormemente superiore a qualsiasi cosa nota. **Vincolo hard:** è fisica reale *non ancora scoperta*, non leggi diverse; il meccanismo è ignoto, ma energia e calore restano misurabili. *(Proposto)* Hanno una conoscenza "comparata" di due universi: sanno quali leggi sono fisse e fin dove ci si può spingere con il vuoto senza farlo decadere.
-- *(Proposto)* Possiedono un **FTL sicuro**, che non minaccia il vuoto, anche per le comunicazioni. È lo stesso sapere da cui deriva il FTL "rozzo" dell'entità: i Sintyr potrebbero riconoscerne le geometrie.
-- **La previsione sbagliata:** avevano previsto che la prigione sarebbe decaduta, che parte dell'energia sarebbe fuoriuscita e che avrebbe portato qualcuno a liberarla. Non avevano previsto **quando**. *(Proposto: l'imprevisto è stata la partenza dei Sintyr, una scelta e non un evento fisico. La fede dei Sintyr, la cosa più immobile dell'universo, è stata la variabile imprevedibile.)*
-- Intervengono **in emergenza**: la città nave compare in orbita e lancia l'onda di purificazione.
-- **Nodo del consenso** *(da decidere)*: l'onda colpisce tutti e uccide qualcuno. Soluzioni: Helios chiede aiuto (consenso del Capitano); la regola vale per gli ospiti e non per il parassita; i Ky'lar violano la propria regola; il consenso risale al patto della prigione. *Consigliata: Helios chiede aiuto, e muoiono solo quelli troppo corrotti per essere separati.*
-- Non compaiono prima della fine della prima parte o dell'inizio della seconda. La loro esistenza e le loro ragioni vengono **rivelate nella seconda parte**, insieme ai nuovi protagonisti.
+- *(Proposto)* Possiedono un **FTL sicuro**, che non minaccia il vuoto. È lo stesso sapere da cui deriva il FTL "rozzo" dell'entità: i Sintyr potrebbero riconoscerne le geometrie.
+- **La previsione sbagliata:** avevano previsto che la prigione sarebbe decaduta, che parte dell'energia sarebbe fuoriuscita e che avrebbe portato qualcuno a liberarla. Non avevano previsto **quando**. *(Proposto: l'imprevisto è stata la partenza dei Sintyr, una scelta e non un evento fisico; e vivendo nella bolla a tempo lento, il mondo esterno corre più veloce di loro.)*
+- Intervengono **in emergenza** alla fine della prima parte.
+- *(Proposto)* Fanno venire i Coryani perché la seconda purificazione richiede il **consenso della nuova umanità**, e li trattengono nella bolla per **preservarli dal contagio**: sono il campione puro che può dare liberamente il consenso. È di nuovo un equipaggio-seme.
+- Alla fine, ricomparendo, parlano a tutta l'umanità con un segnale ricevuto ovunque, in lingua Coryana: *«Siete una razza coraggiosa, e forse un giorno sarete per il prossimo universo quello che noi siamo stati per questo.»*
+- La loro esistenza e le loro ragioni vengono **rivelate nella seconda parte**, insieme ai nuovi protagonisti.
 
 ### La minaccia (proposta)
 - **Decadimento del vuoto**: fisica reale. Se il vuoto scivola in uno stato più basso, una bolla si espande alla velocità della luce e distrugge tutto. Se il nuovo vuoto ha energia negativa, l'universo finisce in un Big Crunch.
-- Forse l'universo precedente è morto così, e la tecnologia FTL, che manipola lo spazio-tempo, ne aumenta il rischio. Ogni salto della Eagle è un piccolo rischio per l'intero universo.
+- Forse l'universo precedente è morto così, e la tecnologia FTL, che manipola lo spazio-tempo, ne aumenta il rischio.
 
 ---
 
-## 9. I Velari
+## 12. I Velari
 
 - Razza **biologica** scelta dai Ky'lar per costruire e mantenere la città nave.
-- **La loro origine non verrà mai rivelata nel romanzo.** È un segreto anche all'interno del mondo narrativo: il loro pianeta, abitato e caldo, è un serbatoio di potenziali ospiti per l'entità, e Ky'lar e Velari hanno ogni motivo per nasconderne la posizione.
-- *(Attenzione hard)* Isotopi, adattamento della vista alla luce di una stella, gravità a cui sono abituati: indizi fisici che un osservatore attento potrebbe usare per risalire alla loro stella. Vanno evitati, o trasformati in una scena (qualcuno ci prova e viene fermato, o ci riesce e sceglie di tacere).
-- La **maggior parte** dei Velari vive ancora sul pianeta d'origine e porta avanti da generazioni la collaborazione con la città nave costruita dai loro antenati.
-- Una piccola comunità di **assistenti** vive sulla città nave: vi nascono, crescono e si riproducono, come popolazione separata.
-- *(Proposto)* Una popolazione piccola e isolata deriva in fretta (effetto del fondatore): senza scambi con il pianeta gli assistenti diventerebbero una sottospecie. Per loro il pianeta può essere una patria mai vista. Sono il punto in cui fedeltà e deriva convivono: i più fedeli al patto, con il corpo che cambia.
+- **La loro origine non verrà mai rivelata nel romanzo.** È un segreto anche all'interno del mondo narrativo: il loro pianeta, abitato e caldo, è un serbatoio di potenziali ospiti per l'entità.
+- *(Attenzione hard)* Isotopi, adattamento della vista alla luce di una stella, gravità a cui sono abituati: indizi fisici che un osservatore attento potrebbe usare per risalire alla loro stella. Vanno evitati, o trasformati in una scena.
+- Tre gruppi:
+  - la **maggior parte** vive ancora sul pianeta d'origine e porta avanti da generazioni la collaborazione con la città nave costruita dai loro antenati;
+  - una piccola comunità di **assistenti** vive sulla città nave: vi nasce, cresce e si riproduce, come popolazione separata. *(Proposto: una popolazione piccola e isolata deriva in fretta; sono i più fedeli al patto, con il corpo che cambia.)*
+  - un **avamposto occultato** a poca distanza da Solaria, che incontra la Helios Prime.
 - Conoscono solo **informazioni vaghe** sull'entità, tramandate e deformate in mito. *(Proposto: è una scelta protettiva dei Ky'lar.)*
-- Essendo biologici sono caldi: la città nave è una sorgente infrarossa, ed è l'opposto del substrato ideale per l'entità.
-- *(Da decidere)* Scambi tra assistenti e pianeta; se i Velari conoscono gli umani; il loro aspetto; il loro numero; una corrente contraria al patto.
+- Quelli dell'avamposto sanno solo che devono **guidare** la Helios Prime e darle **la spinta necessaria** per raggiungere la bolla, perché così è stato loro ordinato. *(Proposto: per i Velari una richiesta dei Ky'lar ha il valore di un comandamento. È il ciclo della venerazione una terza volta.)*
+- *(Proposto, nota hard)* Nascondersi nello spazio è difficile, perché ciò che è vivo emette calore: l'avamposto è piccolo, lontano, schermato, e smaltisce il calore con la tecnologia dei Ky'lar.
+- *(Proposto)* Osservando Corya hanno potuto ascoltare le trasmissioni dei Coryani e impararne la lingua.
+- Essendo biologici sono caldi: l'opposto del substrato ideale per l'entità.
+- *(Da decidere)* Scambi tra assistenti e pianeta; se conoscono gli umani; il loro aspetto; il loro numero.
 
 ---
 
-## 10. La città nave
+## 13. La città nave
 
 - Gigantesca, costruita dai Velari come substrato per i Ky'lar.
-- **Non si trova vicino alla prigione.** La prigione funziona da sola.
-- Compare **improvvisamente in orbita** attorno a Corya durante il collasso, grazie alla tecnologia di spostamento dei Ky'lar.
-- Lancia un'**onda di energia** che purifica quasi tutto e annienta una parte, con effetti sul pianeta e sulla Eagle.
-- In seguito il pianeta viene purificato e terraformato.
-- Se ne va. *(Da decidere quando: subito dopo l'onda, o dopo decenni di terraformazione.)*
+- Non si trova vicino alla prigione, che funziona da sola, e si trova **lontano da Solaria**.
+- Si preserva in una **bolla** dove il tempo scorre più lentamente. **Vincolo hard:** dilatazione gravitazionale del tempo per curvatura artificiale dello spazio-tempo, la stessa famiglia di fisica del FTL. Localmente tutto sembra normale: la differenza si vede solo confrontandosi con l'esterno.
+- *(Proposto)* Rallentare il proprio tempo riduce usura e manutenzione: è il modo di un substrato fragile di attraversare ere cosmiche.
+- Compare **improvvisamente in orbita** attorno a Corya alla fine della prima parte, grazie alla tecnologia di spostamento dei Ky'lar, e scatena la prima purificazione. Poi purifica e terraforma il pianeta e se ne va. *(Da decidere quando.)*
 - Per i Coryani diventa **il grande mistero** e, in 500 anni, un **mito**.
+- Partecipa alla seconda purificazione e **sopravvive**.
+- Ricompare un'ultima volta all'anniversario dei mille anni, parla all'umanità e scompare.
 
 ---
 
-## 11. Corya: il pianeta prigione
+## 14. Corya: il pianeta prigione
 
-### Il sistema
-- Il pianeta si trova in un **sistema binario**. *(Da decidere: tipo S, cioè orbita attorno a una sola stella con la compagna lontana, più stabile e con una seconda stella brillante nel cielo; oppure tipo P, circumbinario, con due soli, eclissi e insolazione ciclica. Quali stelle; se una è una nana K, la Eagle arriva comunque a una nana K, ma scelta dall'entità. A che distanza dal Sole.)*
+### Il sistema (Solaria)
+- Il pianeta si trova in un **sistema binario**. *(Da decidere: tipo S, cioè orbita attorno a una sola stella con la compagna lontana, più stabile e con una seconda stella brillante nel cielo; oppure tipo P, circumbinario, con due soli, eclissi e insolazione ciclica. Quali stelle; a che distanza dal Sole.)*
 - Stabilità: tipo S se l'orbita del pianeta è sotto ~¼–⅓ della distanza tra le stelle; tipo P se è oltre 2–4 volte.
 - Un sistema binario è riconoscibile da lontano: un indizio per i Sintyr lucidi.
 - Simbologia: due stelle, due anomalie nel fondo cosmico, due civiltà dell'universo precedente.
@@ -245,41 +332,118 @@ Il romanzo racconta la nascita della nuova umanità fino a **mille anni** dopo l
 - *(Proposto)* Il pianeta è una **palla di neve**: completamente ghiacciato, riflette tanta luce (albedo ~0,6 o più) da restare congelato anche in zona abitabile. Stato climatico stabile e reale (la Terra lo ha vissuto più volte). Niente energia, niente biosfera, niente strutture. Autosufficiente.
 - Quando la Eagle arriva il pianeta è **disabitato**.
 - Sotto la superficie c'è una **tecnologia Ky'lar di contenimento dell'energia**. *(Proposto: cattura il calore interno del pianeta, ~10¹³–10¹⁴ W, negando all'entità energia e canali, e se ne alimenta.)*
-- *(Da decidere)* Il dispositivo accumula l'energia (rilasciarla rischierebbe di sterilizzare il pianeta) o la smaltisce in modo controllato?
-- *(Da decidere)* Perché i Ky'lar, prevedendone il decadimento, non l'hanno rinforzata (entropia inevitabile, città nave impegnata altrove, rinforzarla avrebbe richiesto di aprirla)?
+- *(Da decidere)* Il dispositivo accumula l'energia o la smaltisce in modo controllato? Perché i Ky'lar non l'hanno rinforzata?
 - La superficie, a ~200–230 K, è **troppo calda per i Sintyr**: chi scende pensa lentamente e male.
 
 ### La trasformazione
-- Dopo l'onda il pianeta viene **purificato dall'entità** e **terraformato dai Ky'lar**.
-- *(Proposto)* La terraformazione consiste nel rompere la palla di neve (gas serra, riduzione dell'albedo). Sciogliere un chilometro di ghiaccio su tutto il pianeta richiede ~10²⁹ J: con la sola luce della stella servirebbero decine di migliaia di anni, quindi i Ky'lar accelerano il processo (concentrando la luce, abbassando l'albedo, con l'energia della città nave). La "magia" sta nella velocità, non nell'energia.
+- Dopo la prima purificazione il pianeta viene **terraformato dai Ky'lar**.
+- *(Proposto)* La terraformazione consiste nel rompere la palla di neve (gas serra, riduzione dell'albedo). Sciogliere un chilometro di ghiaccio su tutto il pianeta richiede ~10²⁹ J: con la sola luce della stella servirebbero decine di migliaia di anni, quindi i Ky'lar accelerano il processo. La "magia" sta nella velocità, non nell'energia.
 - *(Proposto)* Ironia: il calore liberato dallo spegnimento comincia a sciogliere il ghiaccio dal basso. È l'entità, senza volerlo, ad avviare la culla della nuova umanità.
-- Il pianeta prende il nome di **Corya**. Risuona con **Kore**, il nome greco di Persefone: la fanciulla che risale dagli inferi e riporta la primavera.
 
 ---
 
-## 12. Struttura del romanzo
+## 15. Struttura del libro
 
-- **Romanzo generazionale**: racconta la nascita della nuova umanità fino a **mille anni** dopo la partenza della Eagle.
-- **Prima parte:** il viaggio, la corruzione, Corya, la liberazione e la purificazione. Finisce con l'inizio della rinascita. Né l'equipaggio né il lettore capiscono davvero cosa sia successo.
-- **Salto temporale di circa 500 anni.**
-- **Seconda parte:** nuovi protagonisti. Il lettore scopre insieme a loro la verità su Ky'lar, Velari, entità e città nave.
-- I Sintyr sopravvissuti, longevi, sono il filo tra le due parti: depositari di un ricordo che non capiscono.
+### Formato
+- Romanzo in **brossura** (copertina flessibile), formato standard 14 × 21 cm.
+- **400 pagine circa, al massimo 450.**
+- Una pagina stampata contiene circa 2.100 battute (~350 parole).
+- Obiettivo: **~800.000–900.000 battute**, ~445–500 cartelle editoriali (1.800 battute), ~130.000–145.000 parole. Circa 25–30 pagine sono non testo (frontespizio, indice, pagine bianche, apparati).
+
+### Divisione
+
+| Sezione | Contenuto | Capitoli | Pagine | Parole (circa) |
+|---|---|---|---|---|
+| Pagine iniziali | Frontespizio, dedica, indice | — | 6 | — |
+| **Prologo** | Diario di bordo di un marinaio della Helios Delta (anno ~1000) | 1 | 6–10 | 2.000–3.500 |
+| **Parte prima** | Il viaggio dal Sole a Corya, fino alla prima purificazione | 13 | ~130 | ~45.000 |
+| **Parte seconda** | La nuova umanità e il viaggio della Helios Prime (anno ~500) | 12 | ~120 | ~42.000 |
+| **Parte terza** | Il ritorno su Corya dopo il salto temporale (anno ~800), fino alla seconda purificazione | 12 | ~120 | ~42.000 |
+| **Epilogo** | Anniversario dei mille anni dalla prima purificazione | 1 | 6–10 | 2.000–3.500 |
+| Apparati | Glossario, cronologia, schema della rotta e di Solaria, nota scientifica | — | ~12 | — |
+| **Totale** | | **~39** | **~410–420** | **~135.000–140.000** |
+
+Resta un margine di circa 30 pagine prima del tetto di 450. La prima parte può salire a ~150 pagine togliendone una decina alla seconda e alla terza.
+
+### La prima parte per atti
+
+| Atto | Contenuto | Capitoli | Pagine |
+|---|---|---|---|
+| I. La partenza | La stazione, l'equipaggio, il voto infranto, il primo salto | 2 | 20 |
+| II. Il viaggio corrotto | Solo i cicli di salto decisivi; gli altri riassunti in poche righe | 5 | 50 |
+| III. Corya | Arrivo, atterraggio, rifugi, Isaak, lo spegnimento | 4 | 40 |
+| IV. Il collasso | Il crollo, la città nave, l'onda, la scomparsa di Helios, l'inizio della rinascita | 2 | 20 |
+
+### Capitoli
+- Circa **10 pagine** ciascuno (3.000–4.000 parole): un capitolo per sera.
+- Scene separate da tre asterischi centrati (`* * *`).
+- Un punto di vista per capitolo o per scena, mai cambiato a metà scena.
+- *(Proposto)* **Intestazioni:** nella prima parte con i dati di bordo (*Salto 4 · Giorno 9 del raffreddamento · Temperatura di bordo: 38 K*): la temperatura diventa un misuratore di tensione, e se i sensori sono falsificati anche le intestazioni possono mentire. Nella seconda e terza parte con il calendario Coryano.
+- *(Proposto)* **Epigrafi:** citazioni dall'archivio nella prima parte, dai testi Coryani nelle altre. Servono a spiegare la scienza senza spiegoni e a seminare indizi. Il passaggio dei 500 anni può essere raccontato così all'inizio della seconda parte.
+
+### I salti temporali
+1. **~500 anni** tra la prima e la seconda parte: salto narrativo.
+2. **~300 anni** tra la seconda e la terza parte: salto fisico, vissuto dai personaggi nella bolla.
+3. **~200 anni** tra la terza parte e l'epilogo *(da definire)*.
+
+Il tempo diventa sempre più protagonista.
+
+### Impaginazione del manoscritto (standard italiano per editori e agenzie)
+- A4, file .docx o .odt; PDF solo se richiesto.
+- Times New Roman 12, interlinea 1,5 (o doppia se richiesto), margini 2,5 cm.
+- Rientro all'inizio dei paragrafi, tranne il primo di ogni capitolo e il primo dopo un cambio di scena.
+- Ogni capitolo su una pagina nuova; numeri di pagina in basso; titolo e cognome nell'intestazione.
+- Frontespizio con titolo, autore, contatti, genere, numero di battute totali.
+- Dialoghi: **caporali « »** (norma editoriale italiana) oppure trattini, sempre lo stesso. *(Da decidere.)*
+- Corsivo per i pensieri diretti, i nomi delle navi (*Eagle*, *Helios Prime*) e i termini antichi dell'archivio.
+- Numeri in lettere nella narrazione, in cifre nei dati tecnici e nelle intestazioni.
+
+### Organizzazione del lavoro
+- Un file per capitolo, più un file unico assemblato a ogni revisione.
+- Una scheda per capitolo: punto di vista, salto o anno, temperatura, cosa scopre il lettore, quali indizi vengono seminati.
+- A 1.000 parole al giorno, la prima stesura richiede circa 4–5 mesi.
+- Nota: ~140.000 parole sono nella norma per la fantascienza, ma per un esordio un editore potrebbe chiedere tagli.
 
 ---
 
-## 13. Cronologia
+## 16. Il romanzo circolare
+
+### Prologo
+- **Diario di bordo di un marinaio della Helios Delta**, intorno all'anno 1000.
+- Racconta un **viaggio di routine** verso un pianeta della **federazione Solaria** per appianare **dispute territoriali**. Il tono è quotidiano, un po' annoiato: un mondo leggendario raccontato da chi lo vive come normale amministrazione.
+- Il marinaio si lascia andare a **racconti sugli eroi del passato**. *(Proposto: sono versioni leggendarie degli eventi del romanzo, vaghe e in parte sbagliate. Ogni racconto contiene almeno una differenza rispetto a ciò che il lettore vedrà davvero: alla rilettura, quegli errori sono la parte più bella. È il destino dell'archivio applicato all'umanità.)*
+- Dialoga con un essere che **si definisce Sintyr**, senza spiegare oltre. È uno dei **nuovi Sintyr**.
+- **La trappola:** chi apre il libro non sa nulla di Corya. Il nome greco, la parola "marinaio" e la presenza di un Sintyr lo porteranno a pensare che il prologo racconti **l'epoca antica in cui umani e Sintyr vivevano insieme**. Il lettore crede di partire dall'origine e invece parte dalla fine.
+- **Vincoli:** non deve rivelare nulla di ciò che la prima parte nasconde (né Ky'lar, né entità, né Corya per nome). Eroi, gesti e luoghi restano vaghi ("il Capitano", "la grande luce", "quelli che non tornarono").
+- *(Proposto)* La data della voce di diario usa il calendario Coryano (per esempio *"Anno 1004 dalla Rinascita"*): il lettore la prende per un calendario qualsiasi.
+- *(Proposto)* Il diario suona umano, familiare, persino un po' antico: è l'unico testo scritto da un essere umano prima della seconda parte.
+- *(Proposto)* Dettagli del Sintyr che il lettore capirà dopo: un compartimento freddo, una parlata lenta, un modo strano di misurare il tempo.
+- *(Da decidere)* Il marinaio è una delle due persone dell'epilogo? Si può farlo riconoscere da un dettaglio.
+
+### Epilogo
+- **Anniversario dei mille anni dalla prima purificazione**, circa 200 anni dopo la seconda.
+- **Ultima immagine:** due persone con una tuta con la scritta **Helios Delta** davanti a un monumento. Il lettore riconosce il nome del prologo e lo rilegge con occhi nuovi.
+- La città nave **ricompare**; un segnale ricevuto ovunque, in lingua Coryana, dice: *«Siete una razza coraggiosa, e forse un giorno sarete per il prossimo universo quello che noi siamo stati per questo.»* Poi la città nave scompare.
+- **Il significato:** il ciclo non è più tra generazioni o tra specie, ma tra universi. I Coryani ricordano partendo, non venerando restando fermi. La frase è un augurio, ma contiene un'ombra: una civiltà che attraversa gli eoni può diventare simbionte, come i Ky'lar, o parassita, come l'entità.
+
+---
+
+## 17. Cronologia completa
 
 ### Antefatto (prima del romanzo)
 1. **Fine dell'universo precedente.** Due civiltà si trascrivono in radiazione e attraversano il confine: l'entità (parassita) e i Ky'lar (simbionti).
 2. **I Ky'lar trovano i Velari**, che costruiscono la città nave. Il pianeta d'origine dei Velari resterà segreto per sempre.
-3. **L'entità viene imprigionata** su un pianeta di un sistema binario, sotto il ghiaccio, con un dispositivo Ky'lar sotterraneo che ne contiene l'energia. La città nave si allontana.
+3. **L'entità viene imprigionata** su un pianeta di un sistema binario, sotto il ghiaccio, con un dispositivo Ky'lar sotterraneo che ne contiene l'energia. La città nave si allontana e si preserva nella bolla.
 4. **Un frammento sfugge come segnale.** I Ky'lar prevedono il decadimento della prigione, ma non i tempi.
 5. **Gli umani decodificano il frammento** e ne ricavano la fisica FTL. Si disperdono tra le stelle, si trasformano, e rifiutano ogni contatto con i Sintyr.
 6. **I Sintyr**, creati dagli umani, restano nel sistema solare a custodire l'archivio, che contiene i progetti FTL e, senza che nessuno lo sappia, il frammento.
 7. **Miliardi di anni di immobilità.** Il Sole diventa una subgigante; le stazioni muoiono; ne resta una, a ~10.000 UA.
 8. **Costruzione della Eagle**, seguendo i progetti dell'archivio e con i metalli delle stazioni morte. Le parti mancanti sono eretiche.
 
-### Prima parte
+### Prologo (anno ~1000)
+- Il diario del marinaio della Helios Delta.
+
+### Parte prima (anno ~ −1 → 0)
 
 **Atto I: la partenza**
 9. La Eagle parte dalla Nube di Oort con 12 Sintyr e il Capitano Helios, diretta a una nana K a 50 anni luce. Viaggio previsto: ~1 anno. È la prima volta che i Sintyr infrangono il voto.
@@ -298,65 +462,77 @@ Il romanzo racconta la nascita della nuova umanità fino a **mille anni** dopo l
 18. Isaak prende l'iniziativa, sa dove andare e cosa fare, e guida i corrotti al dispositivo.
 19. Helios cerca di fermarlo, senza riuscirci. Il dispositivo viene spento.
 
-**Atto IV: il collasso e la purificazione**
+**Atto IV: il collasso e la prima purificazione**
 20. In pochi giorni tutto precipita: il calore si libera, i Sintyr rischiano l'estinzione, l'archivio rischia di essere sovrascritto dall'entità.
 21. La città nave compare in orbita.
-22. L'onda di energia purifica quasi tutto e annienta una parte; colpisce anche il pianeta e la Eagle.
-23. Molti Sintyr muoiono, Isaak compreso.
-
-**Epilogo**
-24. Helios e i superstiti restano. Con il tempo notano che il pianeta sta cambiando: i Ky'lar lo stanno terraformando. Inizia il vero progetto di rinascita.
+22. L'onda di energia purifica quasi tutto e annienta una parte; colpisce anche il pianeta e la Eagle. **Anno 0.**
+23. Molti Sintyr muoiono, Isaak compreso. Helios scompare, portato dai Ky'lar nella bolla: i superstiti lo credono morto.
+24. I superstiti, che piangono il Capitano, notano con il tempo che il pianeta sta cambiando. Inizia il vero progetto di rinascita.
 25. Nessuno capisce cosa sia successo.
 
-### Il salto (circa 500 anni)
+### Tra la prima e la seconda parte (anni 0–500)
+- Terraformazione, prime nascite, generazioni umane, base industriale, accesso all'orbita (vedi sezione 7).
+- La città nave diventa un mito.
 
-| Anni dalla fine della prima parte | Cosa succede |
+### Parte seconda (anno ~500)
+26. Corya, i Coryani, la federazione nascente. I Sintyr accettano a malincuore che la nuova umanità vada per la sua strada; non tutti sono d'accordo.
+27. Parte la **Helios Prime** per risolvere il mistero della città nave.
+28. Poco dopo la partenza incontra i **Velari** occultati vicino a Solaria, che la guidano e le danno la spinta per raggiungere la bolla.
+29. Il viaggio con i Velari: primo contatto, lingua, fiducia.
+30. Arrivo alla bolla della città nave, lontano da Solaria. I nuovi protagonisti, e il lettore con loro, scoprono la verità su Ky'lar, entità e città nave. *(Da definire nel dettaglio.)*
+31. I Ky'lar chiedono il consenso, in un modo che l'equipaggio non comprende subito.
+
+### Il salto fisico (anni ~500 → ~800)
+- L'equipaggio vive pochi anni nella bolla; su Corya ne passano circa 300. *(Fattore di dilatazione: ~100 se l'equipaggio resta 3 anni, ~300 se resta un anno.)*
+- Su Corya l'entità ricresce dal residuo sotterraneo; i Sintyr sono le prime vittime.
+
+### Parte terza (anno ~800)
+32. Ritorno a Corya. Solo avvicinandosi l'equipaggio scopre la dilatazione del tempo.
+33. Non riconoscono quasi più il pianeta, e notano le prime incongruenze. Sono "uomini del passato": vedono ciò che chi vive su Corya non può vedere, e nessuno crede loro.
+34. Helios ricompare.
+35. La seconda purificazione di tutto il sistema di Solaria: Helios e l'equipaggio della Helios Prime si sacrificano, convertiti in energia per il grande lampo. L'equipaggio capisce alla fine la necessità del sacrificio.
+36. La città nave sopravvive. Nessun antico Sintyr sopravvive.
+
+### Tra la terza parte e l'epilogo (anni ~800 → 1000)
+- Gli umani creano i nuovi Sintyr sui progetti degli antichi, migliorati.
+- Partono la Helios Beta e la Helios Gamma.
+- Nasce la federazione Solaria.
+
+### Epilogo (anno 1000)
+37. Anniversario dei mille anni dalla prima purificazione. Due persone con la tuta della Helios Delta davanti a un monumento.
+38. La città nave ricompare, parla all'umanità e scompare.
+
+### La terza parte specchio della prima
+
+| Parte prima | Parte terza |
 |---|---|
-| 0–50 | Disgelo e terraformazione dei Ky'lar. I Sintyr si ricostruiscono con i metalli locali e preparano la biologia sintetica: prima cellula, primi ecosistemi. |
-| 50–100 | Primi umani dagli uteri artificiali, cresciuti dai Sintyr superstiti. Generazione più difficile: pochi genitori per molti figli. |
-| 100–250 | Gli umani crescono gli umani. Villaggi, poi città. I Sintyr passano da genitori a custodi e consiglieri. |
-| 250–400 | Si forma una base industriale; popolazione nell'ordine del milione. |
-| 400–500 | Accesso all'orbita. Prima meta naturale: la Eagle, nave degli antenati. |
-
-- **Perché 500 anni bastano:** la conoscenza non è il collo di bottiglia, perché l'archivio contiene tutto (sulla Terra dalla rivoluzione industriale alla Luna sono serviti ~200 anni, e partendo da zero). I vincoli sono popolazione e industria: servono da qualche centinaio di migliaia a ~1 milione di persone, meno con l'automazione dei fabbricatori.
-- **Conto demografico** (1.000 individui intorno all'anno 100, 300 anni di crescita): all'1,5% annuo ~90.000; al 2,5% ~1,7 milioni; al 3% ~8 milioni.
-- In 500 anni passano ~16–17 generazioni umane.
-- Il pianeta non è un ostacolo: il clima si stabilizza in decenni, e comunque i primi umani vivono negli habitat.
-- Possibili freni: la fedeltà dei Sintyr, lacune nell'archivio, la paura (per esempio un divieto delle IA digitali, sensato ma incomprensibile per i giovani umani).
-- Limite: 500 anni bastano ampiamente per viaggiare **dentro il sistema binario**; non per un viaggio interstellare senza FTL.
+| I Sintyr lucidi notano incongruenze confrontando le stelle con ciò che sanno | L'equipaggio della Helios Prime nota incongruenze confrontando Corya con ciò che ricorda di 300 anni prima |
+| La corruzione avanza dall'interno, invisibile a chi la vive | La corruzione è cresciuta per tre secoli, e chi vive su Corya non può vederla |
+| Un piccolo gruppo di lucidi | Un piccolo gruppo di "uomini del passato" |
+| Finisce con la prima purificazione | Finisce con la seconda purificazione |
 
 ---
 
-## 14. La seconda parte (in costruzione)
+## 18. Temi
 
-- Circa 500 anni dopo la fine della prima parte, su **Corya**. Gli abitanti sono i **Coryani**.
-- Popolazione nell'ordine del milione, base industriale, accesso allo spazio grazie al sapere dell'archivio.
-- La città nave è diventata un **mito**: *(proposto)* i Coryani ripetono lo schema dei Sintyr con gli umani, costruendo la propria identità attorno a un'origine perduta e incompresa.
-- I Coryani costruiscono la **Helios Prime** e partono per risolvere il mistero che li accompagna da generazioni: **che cos'era la grande nave apparsa in orbita**. Il viaggio è di **esplorazione e riscoperta**, non più di rinascita. È la scelta di andare a vedere invece di venerare.
-- Il nome **Helios Prime**: gli umani rendono omaggio a un Sintyr (la venerazione si è rovesciata); *Helios* viene dall'archivio, *Prime* è un'aggiunta tutta Coryana (radici nella fedeltà, sguardo verso la deriva); è il nome di una stella abbandonata, per una nave che parte per lasciare Corya.
-- **I Sintyr, a malincuore, accettano** che l'umanità non possa agire come loro e debba andare per la sua strada. È la seconda volta che infrangono la propria fede.
-- **Non tutti sono d'accordo.** I contrari hanno ragioni serie: hanno visto un viaggio nell'ignoto portare corruzione e morte; l'entità si è nascosta nella tecnologia incompresa; la purificazione potrebbe non essere perfetta; la città nave ha ucciso alcuni di loro.
-- I nuovi protagonisti scoprono la verità insieme al lettore. Non avendo la teologia dei Sintyr, possono fare le domande che i loro "genitori" non osano fare.
-- **Vincolo hard sulla meta:** se la città nave è partita con il suo FTL, i Coryani non possono inseguirla. Serve una traccia raggiungibile. *(Proposto, combinando:)* qualcosa rimasto nel sistema binario (un manufatto attorno all'altra stella, un deposito nel sistema esterno); i dati dei sensori della Eagle, che hanno registrato comparsa e partenza della città nave; un segnale lasciato da Ky'lar o Velari, leggibile solo da una civiltà arrivata nello spazio (un invito, non un ordine). La spedizione trova qualcosa che c'è davvero e scopre che è solo l'inizio.
-- Nel corso dei mille anni: la stazione saprà dell'arrivo dopo ~50 anni (una sua eventuale risposta arriverebbe intorno all'anno 100); anche i discendenti umani possono reagire.
-
----
-
-## 15. Temi
-
-- **Fedeltà contro deriva**: i Sintyr custodiscono, gli umani cambiano. I Velari aggiungono un terzo polo: la **dipendenza**, la simbiosi.
+- **Fedeltà contro deriva**: i Sintyr custodiscono, gli umani cambiano. I Velari aggiungono un terzo polo: la **dipendenza**, la simbiosi. I nuovi Sintyr sono la sintesi.
 - **Lo specchio**: i Sintyr sono menti di materia che venerano informazione morta. L'entità è informazione morta che cerca menti di materia. Entrambi vogliono far rivivere una civiltà estinta da un archivio.
 - **Eredità o invasione?** Gli umani hanno creato i Sintyr per continuare attraverso di loro, l'entità si infiltra negli altri per la stessa ragione.
 - **Ironia**: una razza che venera la copia perfetta non può copiare se stessa. La venerazione per gli umani li porta a ripeterne l'errore.
 - **La nave di Teseo come arma**: sostituirti pezzo per pezzo finché non sei più tu. Isaak muore perché non era più Isaak.
 - **La culla nella prigione**: l'umanità rinasce nel luogo dove era imprigionata l'entità.
-- **Il ciclo della venerazione**: i Sintyr venerano gli umani, i Coryani venerano la città nave (e onorano un Sintyr nel nome della loro nave). Ogni civiltà costruisce la propria identità attorno a un'origine incompresa. La Helios Prime è il primo tentativo di spezzare il ciclo.
-- **Genitori al freddo, figli al caldo**: i Sintyr non possono vivere a lungo nel mondo dei propri figli, come hanno sempre venerato il Sole da lontano.
+- **Il ciclo della venerazione**: i Sintyr venerano gli umani, i Velari i Ky'lar, i Coryani la città nave e poi i propri caduti. Ogni civiltà costruisce la propria identità attorno a un'origine incompresa. La Helios Prime è il primo tentativo di spezzare il ciclo; le tute della Helios Delta, davanti al monumento, mostrano come si risolve: ricordare partendo.
+- **Il ciclo dei creatori**: gli umani antichi crearono i Sintyr; i Sintyr crearono la nuova umanità; la nuova umanità crea i nuovi Sintyr. Figli che diventano genitori dei propri genitori.
+- **Genitori al freddo, figli al caldo**: i Sintyr non possono vivere a lungo nel mondo dei propri figli, come hanno sempre venerato il Sole da lontano. I nuovi Sintyr, che pensano al caldo, chiudono questa distanza.
 - **Lasciar andare**: i Sintyr rinunciano al museo vivente.
+- **Obbedire prima, capire dopo**: i Sintyr eseguono progetti che non capiscono; l'equipaggio della Helios Prime dà un consenso che capisce solo alla fine.
+- **Il consenso**: la prima purificazione è subita, la seconda è scelta.
+- **Il tempo**: tre salti temporali sempre più vissuti dai personaggi; il ritorno a casa che trova la casa cambiata.
+- **Tra gli universi**: forse un giorno l'umanità sarà per il prossimo universo ciò che i Ky'lar sono stati per questo, o ciò che è stata l'entità.
 
 ---
 
-## 16. Indizi da seminare
+## 19. Indizi da seminare
 
 - Nell'archivio: dati umani sulle anomalie del fondo cosmico, conservati come curiosità. Le anomalie sono **due**, non una.
 - Nei progetti FTL: geometrie e codice che nessun Sintyr capisce e che sembrano non servire a niente. Le stesse geometrie riappariranno nella tecnologia dei Ky'lar.
@@ -366,10 +542,13 @@ Il romanzo racconta la nascita della nuova umanità fino a **mille anni** dopo l
 - Avvertimenti frammentari nell'archivio contro i progetti FTL, corrotti fino a sembrare superstizione.
 - La stella di destinazione che, osservata a vista, si rivela **doppia**.
 - Isaak che va dritto al punto, senza rilievi, e maneggia con sicurezza una tecnologia "magica".
+- Le intestazioni dei capitoli con la temperatura di bordo, che possono mentire.
+- Nel prologo: i racconti degli eroi, con errori deliberati; il nome Helios Delta; il Sintyr senza spiegazioni.
+- Nella terza parte: le incongruenze su Corya, viste solo da chi torna dal passato.
 
 ---
 
-## 17. Verifiche hard già fatte
+## 20. Verifiche hard già fatte
 
 | Grandezza | Valore | Esito |
 |---|---|---|
@@ -389,67 +568,82 @@ Il romanzo racconta la nascita della nuova umanità fino a **mille anni** dopo l
 | Sciogliere 1 km di ghiaccio globale | ~10²⁹ J | richiede accelerazione Ky'lar |
 | Insolazione terrestre artificiale | ~1,7 × 10¹⁷ W | fattibile con fusione |
 | Spostare un pianeta verso una stella | milioni di anni di emissione stellare | escluso |
+| Civiltà spaziale in 500 anni con l'archivio | ~1 milione di persone, crescita 2–3% annuo | fattibile |
+| Dilatazione del tempo di un fattore 100–300 | richiede curvatura estrema: solo con tecnologia Ky'lar | accettato con vincolo |
+| Conversione della Helios Prime in energia | ~10²³ J per 1.000 t (E = mc²) | fattibile, ma serve anche il "modello" |
+| Pensare al caldo | calcolo reversibile (aggira il limite di Landauer) | fisica reale |
+| Occultamento nello spazio | il calore tradisce: serve tecnologia Ky'lar | accettato con vincolo |
 
 ---
 
-## 18. Decisioni ancora aperte
+## 21. Decisioni ancora aperte
 
+### Da decidere prima di iniziare a scrivere
+**Per il prologo**
+- Nome e ruolo del marinaio, e del nuovo Sintyr con cui parla.
+- Il nome del calendario Coryano (per esempio "dalla Rinascita").
+- Destinazione e tipo di disputa.
+- Il marinaio è una delle due persone dell'epilogo?
+
+**Per la prima parte (e per lo stile del prologo)**
+- **Genere grammaticale dei Sintyr** in italiano: maschile convenzionale, genere scelto da ciascuno, o forma neutra inventata. Riguarda anche Helios.
+- Nomi dell'equipaggio: almeno 4–5 principali (punti di vista, lucidi, corrotti oltre a Isaak).
+- Punto di vista della prima parte. *(Proposto: terza persona limitata su pochi Sintyr; uno di loro corrotto senza saperlo.)*
+- Tempo verbale (passato remoto o presente) e dialoghi (caporali o trattini). Il diario può avere un tempo diverso.
+- Quanti salti fa davvero la Eagle prima di arrivare, e dopo quale salto i lucidi si accorgono che qualcosa non va.
+- L'avvicinamento a Corya: l'equipaggio è spento durante la frenata a fusione?
+- Le intestazioni con la temperatura di bordo.
+
+### Possono aspettare
 **Mondo**
 - Andromeda: fusione in corso, imminente o assente?
 - Quando sono partiti gli umani rispetto alla creazione dei Sintyr?
-- Quanti Sintyr restano sulla stazione?
+- Quanti Sintyr restano sulla stazione? La stazione ha mai saputo dell'arrivo?
 - Quando è arrivato l'ultimo messaggio dei discendenti e cosa diceva?
 - Perché gli umani hanno lasciato i progetti FTL nell'archivio (invito, incidente, test)?
 - Gli umani hanno abbandonato il FTL?
+- Confermare il modello di Penrose.
 
 **Eagle ed equipaggio**
 - La Eagle porta l'archivio originale o una copia?
 - Tutti i Sintyr sono d'accordo con la partenza?
-- Chi è Helios (lignaggio, posizione, genere o assenza di genere)?
+- Chi è Helios (lignaggio, posizione)?
 - Il comando costa usura fisica al Capitano?
-- Da quali lignaggi viene l'equipaggio?
-- Come avviene l'avvicinamento a fusione (equipaggio spento? tempi più lunghi?)
-- I Sintyr possono generare menti nuove?
-
-**Il viaggio e la prima parte**
-- Dopo quale salto i lucidi si accorgono che qualcosa non va?
-- Quanti salti fa davvero la Eagle, e quanto dura il viaggio reale? A che distanza dal Sole è il sistema binario?
-- Che ruolo ha Isaak a bordo? Sa di essere corrotto?
-- Qualcuno segue Isaak per fede?
-- Quanti Sintyr sopravvivono, e chi sono?
-- In che stato escono l'archivio e la Eagle dopo l'onda? Il FTL è perduto?
+- Che ruolo ha Isaak a bordo? Sa di essere corrotto? Qualcuno lo segue per fede?
+- Quanti Sintyr sopravvivono alla prima purificazione, e chi sono?
+- In che stato escono l'archivio e la Eagle dopo l'onda?
 
 **Entità**
-- Rimbalzo o modello di Penrose? *(Consigliato Penrose.)*
 - Cosa vuole fare l'entità una volta libera?
 - Ha un nome?
-- La purificazione è stata perfetta?
+- Che rapporto c'era con i Ky'lar nell'universo precedente (nemici, rivali, una sola civiltà divisa)?
+- Perché i Ky'lar non l'hanno distrutta prima?
 
 **Ky'lar, Velari e città nave**
-- Come si risolve il consenso per l'onda?
-- Che rapporto c'era tra le due civiltà nell'universo precedente (nemiche, rivali, una sola civiltà divisa)?
+- Il consenso per la prima purificazione: Helios chiede aiuto?
 - Confermare il messaggio leggibile per il primissimo contatto.
-- Perché i Ky'lar non hanno distrutto l'entità (non possono, non vogliono, non devono)?
-- Perché non hanno rinforzato la prigione?
-- Quando se ne va la città nave da Corya?
-- Scambi tra assistenti Velari e pianeta d'origine? I Velari conoscono gli umani?
+- Perché i Ky'lar non hanno rinforzato la prigione?
+- Quando se ne va la città nave da Corya dopo la prima purificazione?
+- Aspetto e numero dei Velari; scambi tra assistenti e pianeta d'origine.
+- Come comunicano Velari e Coryani?
 
-**Corya**
-- Tipo S o tipo P? Quali stelle?
+**Corya e Solaria**
+- Tipo S o tipo P? Quali stelle? A che distanza dal Sole?
 - Confermare la palla di neve come prigione.
 - Il dispositivo accumula o smaltisce l'energia?
 
-**Seconda parte**
-- Chi sono i nuovi protagonisti?
-- Helios è ancora vivo?
+**Seconda e terza parte**
+- I nuovi protagonisti: chi sono?
 - Chi guida i Sintyr contrari, e fin dove si spingono?
 - Ci sono Sintyr a bordo della Helios Prime?
-- Quale traccia segue la Helios Prime?
-- Il viaggio resta dentro il sistema binario o va tra le stelle (FTL della Eagle riparato, tecnologia Ky'lar)?
+- Cosa succede esattamente nella bolla; come e quando ricompare Helios.
+- Quanto tempo vive l'equipaggio nella bolla (fattore di dilatazione).
+- Quanto è diffusa la corruzione su Corya all'anno 800.
+- Durata esatta del salto verso l'epilogo (~200 anni).
 
 ---
 
-## 19. Fatti stabiliti (versione aggiornata)
+## 22. Fatti stabiliti (versione aggiornata)
 
 1. Epoca: Sole a ~9,6 miliardi di anni, fase di subgigante, ~2 L☉
 2. Luogo: stazione nella Nube di Oort interna, ~10.000 UA
@@ -476,7 +670,7 @@ Il romanzo racconta la nascita della nuova umanità fino a **mille anni** dopo l
 23. I Sintyr eseguono la tecnologia FTL senza comprenderne la fisica. Le parti mancanti, ricostruite da loro, sono considerate eretiche e sono le meno affidabili.
 24. Il viaggio è una catena di salti di pochi anni luce, separati da fasi di raffreddamento. Il primo salto parte dalla Nube di Oort, dove lo spazio è abbastanza piatto. Durante i salti l'equipaggio è spento.
 25. Metalli e ghiaccio bastano per un numero limitato di salti, appena sufficiente per la destinazione. Il viaggio è senza ritorno.
-26. Dopo ogni salto il risveglio segue un ciclo di ~4 settimane: confusione nella fase calda, poi lucidità piena quando la nave torna fredda. *(Il raffreddamento procede per dimezzamenti di temperatura.)*
+26. Dopo ogni salto il risveglio segue un ciclo di ~4 settimane: confusione nella fase calda, poi lucidità piena quando la nave torna fredda. Il raffreddamento procede per dimezzamenti di temperatura.
 27. Destinazione: una nana K a 50 anni luce
 28. Durata prevista: circa 1 anno (10 salti da 5 anni luce, ~4 settimane di raffreddamento ciascuno, avvicinamento da ~150 UA). Non verrà rispettata.
 29. La stazione riceverà notizia dell'arrivo solo dopo ~50 anni
@@ -487,13 +681,13 @@ Il romanzo racconta la nascita della nuova umanità fino a **mille anni** dopo l
 34. L'entità oscura è il residuo di una civiltà dell'universo precedente. Il suo corpo principale è confinato su un pianeta.
 35. L'entità è informazione codificata nella radiazione. Tra un ospite e l'altro è un segnale dormiente. Dentro un ospite diventa pienamente senziente e agisce secondo la propria volontà.
 36. L'entità ha bisogno di un substrato fisico, e le menti fredde ed efficienti dei Sintyr sono il substrato ideale
-37. L'origine dell'entità sarà rivelata solo più avanti nel racconto (nella seconda parte)
+37. L'origine dell'entità sarà rivelata solo nella seconda parte
 38. *(Proposto)* Gli umani hanno decodificato un frammento dell'entità sfuggito alla prigione come segnale. Ne hanno ricavato la fisica FTL, e il frammento viaggia nell'archivio.
 39. L'entità si serve dell'intelligenza altrui perché solo le creature senzienti costruiscono macchine in grado di leggerla ed eseguirla
 40. *(Proposto)* Gli umani e i Sintyr non sono i primi ospiti: nel corso della storia cosmica l'entità è passata attraverso altre civiltà
 41. Esiste una seconda civiltà dell'universo precedente sopravvissuta nello stesso modo: i Ky'lar
 42. I Ky'lar non dominano gli ospiti ma collaborano con loro, come simbionti. Il loro scopo è salvare il nuovo universo, da cui dipende anche la loro esistenza.
-43. I Ky'lar agiscono solo con il consenso degli ospiti, e per questo sono più lenti e più deboli dell'entità oscura. *(Da risolvere: il consenso per l'onda di purificazione.)*
+43. I Ky'lar agiscono solo con il consenso degli ospiti, e per questo sono più lenti e più deboli dell'entità oscura. *(Da risolvere: il consenso per la prima purificazione.)*
 44. L'esistenza dei Ky'lar sarà rivelata gradualmente nel racconto
 45. *(Proposto)* La minaccia è il decadimento del vuoto, che ha già distrutto l'universo precedente, e la tecnologia FTL ne aumenta il rischio
 46. I Ky'lar fanno costruire a una civiltà da loro scelta una "città nave": un substrato su cui possono esistere e interagire con l'universo
@@ -501,7 +695,7 @@ Il romanzo racconta la nascita della nuova umanità fino a **mille anni** dopo l
 48. *(Proposto)* La primissima volta, senza città nave, i Ky'lar hanno usato un messaggio leggibile senza essere eseguito: costruire la struttura equivaleva al consenso
 49. La nuova rotta porta la Eagle sul pianeta dove l'entità è confinata. Lo scopo del frammento è liberarla.
 50. La prigione è opera dei Ky'lar e della città nave
-51. *(Riscritto)* Il pianeta prigione si trova in un sistema binario. *(Proposto: è un pianeta a palla di neve, ghiacciato e senza vita, che nega all'entità energia, canali e ospiti senza bisogno di manutenzione.)*
+51. Il pianeta prigione si trova in un sistema binario. *(Proposto: è un pianeta a palla di neve, ghiacciato e senza vita, che nega all'entità energia, canali e ospiti senza bisogno di manutenzione.)*
 52. La civiltà scelta dai Ky'lar sono i Velari, una razza biologica
 53. L'origine dei Velari non verrà mai rivelata nel romanzo, ed è un segreto anche all'interno del mondo narrativo
 54. La maggior parte dei Velari vive ancora sul pianeta d'origine e porta avanti da generazioni la collaborazione con la città nave costruita dai loro antenati
@@ -511,7 +705,7 @@ Il romanzo racconta la nascita della nuova umanità fino a **mille anni** dopo l
 58. I Velari hanno solo informazioni vaghe sull'entità. *(Proposto: è una scelta protettiva dei Ky'lar.)*
 59. Le correzioni di rotta, e i tentativi di correzione, sono opera dei Sintyr ancora lucidi, con mezzi manuali, perché i sensori sono falsificati
 60. I Ky'lar non compaiono prima della fine della prima parte o dell'inizio della seconda
-61. Il romanzo è generazionale: racconta la nascita della nuova umanità fino a mille anni dopo la partenza della Eagle
+61. Il romanzo è generazionale: racconta la nascita della nuova umanità fino al millesimo anniversario della prima purificazione, l'anno zero del calendario Coryano
 62. Il pianeta della nuova umanità viene purificato e terraformato dai Ky'lar, con una tecnologia che sembra magia perfino ai Sintyr. *(Vincolo: il meccanismo è incomprensibile, ma energia e calore rispettano la fisica.)*
 63. Il pianeta viene purificato dall'entità prima di essere terraformato. *(Purificare significa rendere illeggibile l'informazione distruggendone i substrati; una purificazione perfetta non è garantita.)*
 64. *(Proposto)* La terraformazione dei Ky'lar consiste nel rompere la palla di neve, riportando il pianeta allo stato caldo
@@ -529,12 +723,12 @@ Il romanzo racconta la nascita della nuova umanità fino a **mille anni** dopo l
 76. In pochi giorni tutto precipita: i Sintyr rischiano l'estinzione e l'archivio rischia di andare perduto
 77. La città nave compare in orbita e lancia verso la superficie un'onda di energia che purifica quasi tutto e annienta una parte. Ha effetti anche sul pianeta e sulla Eagle in orbita.
 78. Molti Sintyr muoiono, Isaak compreso. *(Proposto: muoiono quelli troppo corrotti per essere separati dall'entità.)*
-79. Helios sopravvive con gli altri, nota con il tempo che il pianeta sta cambiando, e comincia il vero progetto di rinascita. Fine della prima parte.
+79. Durante la prima purificazione Helios viene portato dai Ky'lar nella bolla, e i superstiti lo credono morto. Con il tempo notano che il pianeta sta cambiando, e avviano il vero progetto di rinascita. Fine della prima parte.
 80. I Ky'lar intervengono in emergenza. Avevano previsto il decadimento della prigione, la fuga di una parte dell'energia e la liberazione dell'entità, ma non i tempi. *(Proposto: l'imprevisto è stata la partenza dei Sintyr.)*
 81. La tecnologia dei Ky'lar viene da un altro universo e include una capacità di spostamento molto superiore a qualunque cosa nota. *(Vincolo hard: fisica reale non ancora scoperta, non leggi diverse.)*
 82. Nella prima parte né l'equipaggio né il lettore scoprono queste verità
 83. Tra la prima e la seconda parte c'è un ampio salto temporale. La seconda parte ha nuovi protagonisti, e il lettore scopre la verità insieme a loro.
-84. Il salto temporale è di circa 500 anni
+84. Il salto temporale tra la prima e la seconda parte è di circa 500 anni
 85. In quel tempo la nuova umanità raggiunge una popolazione nell'ordine del milione e una base industriale capace di arrivare nello spazio, grazie al sapere dell'archivio
 86. Il viaggio della seconda parte non è più di rinascita, ma di esplorazione e riscoperta
 87. Il pianeta si chiama Corya, e i suoi abitanti sono i Coryani
@@ -542,7 +736,43 @@ Il romanzo racconta la nascita della nuova umanità fino a **mille anni** dopo l
 89. *(Proposto)* Per i Coryani la città nave è diventata un mito, come gli umani lo erano per i Sintyr
 90. La nave Coryana si chiama Helios Prime
 91. I Sintyr, a malincuore, accettano che la nuova umanità vada per la sua strada e non segua la loro. Non tutti sono d'accordo.
+92. Struttura del romanzo: prologo, parte prima (il viaggio dal Sole a Corya), parte seconda (la nuova umanità e il viaggio della Helios Prime), parte terza (il ritorno su Corya), epilogo (anniversario dei mille anni)
+93. La città nave si preserva in una bolla dove il tempo scorre più lentamente. *(Vincolo hard: dilatazione del tempo per curvatura artificiale dello spazio-tempo; localmente tutto sembra normale.)*
+94. La città nave si trova lontano dal sistema binario
+95. L'equipaggio della Helios Prime scopre la dilatazione del tempo solo avvicinandosi di nuovo a Corya. Al ritorno sono passati circa 300 anni (anno ~800).
+96. Alla fine della parte terza avviene la seconda purificazione, estesa a tutto il sistema di Corya, come ultimo atto. Coinvolge la città nave e la Helios Prime.
+97. Tra la fine della parte terza e l'epilogo passano circa 200 anni *(da definire)*
+98. Poco dopo la partenza la Helios Prime incontra i Velari, che aiutano l'equipaggio a raggiungere la bolla della città nave, perché così è stato loro ordinato
+99. *(Proposto)* Per i Velari una richiesta dei Ky'lar ha il valore di un comandamento
+100. *(Proposto)* I Ky'lar fanno venire i Coryani perché la seconda purificazione richiede il consenso della nuova umanità
+101. La seconda purificazione è resa necessaria da un residuo dell'entità sopravvissuto alla prima, cresciuto su Corya
+102. I Coryani hanno ribattezzato il sistema binario Solaria
+103. I Velari si erano occultati a poca distanza da Solaria. Sanno solo che devono guidare la Helios Prime e darle la spinta necessaria per raggiungere la bolla.
+104. Su Corya l'entità ricresce da un suo residuo sotterraneo. *(Proposto: il calore interno del pianeta, non più contenuto dal dispositivo, le fornisce energia.)*
+105. Al ritorno l'equipaggio della Helios Prime riconosce a fatica il proprio pianeta e nota le prime incongruenze
+106. *(Proposto)* I Ky'lar trattengono l'equipaggio nella bolla per preservarlo dal contagio: è il campione della nuova umanità che può dare liberamente il consenso
+107. Nella terza parte i Sintyr su Corya sono tra le prime vittime della nuova crescita dell'entità
+108. Helios ricompare nella terza parte
+109. Alla fine della terza parte Helios e tutto l'equipaggio della Helios Prime si sacrificano: la nave e i suoi occupanti vengono convertiti in energia per il grande lampo purificatore che debella l'entità. *(Proposto: forniscono anche il modello puro che rende l'onda selettiva.)*
+110. L'equipaggio dà il proprio consenso, ma comprende la necessità del sacrificio solo alla fine
+111. I Ky'lar avevano spiegato il prezzo del sacrificio, ma in un modo che l'equipaggio della Helios Prime ha compreso solo alla fine
+112. La città nave sopravvive alla seconda purificazione
+113. Nell'ultima immagine dell'epilogo, due persone con una tuta con la scritta Helios Delta stanno davanti a un monumento
+114. Alla fine la città nave ricompare e una voce, ricevuta ovunque, dice: «Siete una razza coraggiosa, e forse un giorno sarete per il prossimo universo quello che noi siamo stati per questo.» Poi la città nave scompare.
+115. *(Proposto)* La cosmologia del romanzo è quella ciclica conforme di Penrose
+116. Il prologo è il diario di bordo di un marinaio della Helios Delta, ambientato intorno al tempo dell'epilogo
+117. Il romanzo è circolare: il prologo e l'ultima immagine dell'epilogo si richiamano attraverso il nome Helios Delta
+118. *(Proposto)* Il prologo non rivela nulla di ciò che la prima parte nasconde, e il lettore lo interpreta inizialmente come una storia del passato
+119. Il prologo racconta un viaggio di routine della Helios Delta verso un pianeta della federazione Solaria, per appianare dispute territoriali. *(Proposto: la federazione riunisce i mondi del sistema binario.)*
+120. Nel diario il marinaio si lascia andare a racconti sugli eroi del passato. *(Proposto: versioni leggendarie e in parte sbagliate degli eventi del romanzo.)*
+121. Il marinaio dialoga con un essere che si definisce Sintyr, senza ulteriori spiegazioni: è uno dei nuovi Sintyr
+122. Umani e Sintyr viaggiano insieme sulle navi Coryane, intorno all'anno 1000
+123. La nuova umanità crea nuove menti Sintyr sui progetti degli antichi Sintyr, migliorati
+124. I nuovi Sintyr conservano la memoria dei vecchi fatti. *(Vincolo: memoria ereditata come conoscenza, non copia della mente.)*
+125. *(Proposto)* I miglioramenti comprendono il calcolo reversibile, che permette di pensare al caldo vicino agli umani, e la protezione dal contagio
+126. Nessun antico Sintyr sopravvive alla seconda purificazione
+127. I nuovi Sintyr convivono con gli umani
 
 ---
 
-*Per continuare: caricare questo file nelle conoscenze di un progetto su claude.ai e ripartire dalle decisioni aperte o dal prossimo elemento.*
+*Per continuare: caricare questo file nelle conoscenze di un progetto su claude.ai e ripartire dalle decisioni aperte (sezione 21) o dal prologo.*
