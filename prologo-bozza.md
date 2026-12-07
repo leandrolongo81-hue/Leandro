@@ -79,6 +79,7 @@ Skrib, chiudi.
 
 ---
 
+
 **REGISTRO VOCALE PERSONALE**
 **Nill Aldren · marinaio di seconda classe · Helios Delta**
 **Anno 1000 d.R. · Giorno 14 di navigazione · Turno di notte**
@@ -92,68 +93,74 @@ Ho riascoltato il registro dell'altro giorno. Tutte quelle storie, e nemmeno un 
 
 **[Rumore di passi nel corridoio]**
 
-Aspetta.
+Skrib, pausa.
 
-Skrib, non chiudere.
+**[Registrazione in pausa]**
 
-C'è qualcuno qui fuori. A quest'ora.
+---
 
-**[Rumore: apertura porta]**
+Erano passi lenti, regolari. Troppo regolari per essere di qualcuno dell'equipaggio alla terza ora di notte: noi, a quell'ora, strisciamo i piedi.
 
-Oh. Sei tu.
+Mi sono alzato, ho toccato il pannello e la porta si è aperta con il suo sospiro. Il corridoio era in luce notturna, quell'azzurro basso che rende tutto più lontano di quanto sia. A metà strada verso poppa c'era Talos.
 
-**VOCE NON IDENTIFICATA:** Ti ho disturbato.
+Talos è il Sintyr della Delta. Ogni nave della Federazione ne ha almeno uno, e noi abbiamo lui. Lavora alla navigazione, credo, o forse a tutto, perché con i Sintyr non si capisce mai bene cosa facciano. Di giorno lo si vede poco. Di notte va verso la cella fredda di poppa, dove la temperatura è così bassa che a noi gelerebbe il respiro in gola. Dicono che non ne abbia bisogno, che i Sintyr di oggi pensano bene anche al caldo. Quando il cuoco gliel'ha chiesto, Talos ha risposto che era «un'abitudine ereditata», e il cuoco non ha più chiesto niente.
 
-Talos. No, no. Non dormivo. Stavo... registrando.
+«Ehi» gli ho detto. «Anche tu non dormi?»
 
-**[Voce identificata: TALOS, Sintyr di bordo]**
+Si è fermato. Si è girato con calma, tutto intero, come si girano loro.
 
-Talos è il Sintyr della Delta. Ogni nave della Federazione ne ha almeno uno. Lavora alla navigazione, credo, o forse a tutto, perché con i Sintyr è sempre difficile capire cosa facciano esattamente. Di notte va verso la cella fredda di poppa, dove la temperatura è così bassa che a noi gelerebbe il respiro in gola. Dicono che non ne abbia bisogno, che i Sintyr di oggi pensano bene anche al caldo. Quando il cuoco gliel'ha chiesto, Talos ha risposto che era «un'abitudine ereditata». Il cuoco non ha più chiesto niente.
+«Io non dormo mai, Nill. Lo sai.»
 
-Hai un momento?
+«Lo so. Era per dire qualcosa.»
 
-**[Pausa: 6 secondi]**
+Mi è sembrato che ci pensasse. Con Talos sembra sempre che ci pensi.
 
-**TALOS:** Di momenti ne ho molti.
+«Allora hai detto qualcosa» ha detto alla fine.
 
-È la cosa più vicina a una battuta che gli abbia mai sentito dire.
+Mi sono messo una giacca sopra la maglia e l'ho raggiunto. Non so perché. Forse perché in cabina c'era solo la mia voce registrata, e di quella ne avevo abbastanza. Abbiamo camminato insieme verso poppa. Lui non accorciava il passo per me, e io non allungavo il mio: alla fine andavamo alla stessa velocità senza che nessuno dei due l'avesse deciso.
 
-Hai sentito quello che dicevo?
+«Stavo registrando il diario» ho detto. «Il nostromo dice che aiuta.»
 
-**TALOS:** La fine. Gli eroi senza nome.
+«E aiuta?»
 
-Tu le conosci, le storie dei Padri? Quelle vere, voglio dire. Si dice che voi ricordiate tutto, anche quello che non avete visto.
+«Non lo so ancora. Stavo parlando delle storie dei Padri. Quelle che ci raccontano da bambini. E mi sono accorto che non c'è un nome. Nemmeno uno, a parte quello del Capitano.»
 
-**[Pausa: 14 secondi]**
+Talos non ha risposto. Siamo arrivati alla cella fredda. Sulla porta c'era il pannello con la temperatura, un numero che non avevo mai visto così in basso su niente che non fosse un serbatoio. Talos ci ha appoggiato la mano e il numero ha cominciato a salire. Piano, ma saliva.
 
-**TALOS:** Le conosco. Ma non le ricordo.
+«Non devi farlo per me» ho detto.
 
-Che differenza c'è?
+«Non lo faccio per te. Lo faccio perché tu possa entrare.»
 
-**[Pausa: 9 secondi]**
+Dentro faceva comunque freddo, un freddo secco che entrava nei denti. C'era una panca sola, contro la parete. Talos è rimasto in piedi, e io mi sono seduto stringendomi nella giacca.
 
-**TALOS:** Un ricordo è qualcosa che si è vissuto. Quello che ho io è qualcosa che mi è stato affidato.
+«Tu le conosci, le storie vere?» gli ho chiesto. «Si dice che voi ricordiate tutto. Anche quello che non avete visto.»
 
-E le leggende? Le storie della nonna, le canzoni?
+Ha aspettato. Tanto. Abbastanza da farmi pensare di aver fatto una domanda sbagliata.
 
-**TALOS:** Le leggende sono copie di copie. Ogni volta che passano di mano perdono qualcosa e guadagnano qualcos'altro. Alla fine nessuno sa più quale delle due cose pesi di più.
+«Le conosco» ha detto. «Ma non le ricordo.»
 
-Allora i Padri non erano dodici.
+«Che differenza c'è?»
 
-**[Pausa: 11 secondi]**
+«Un ricordo è qualcosa che si è vissuto. Quello che ho io è qualcosa che mi è stato affidato.»
 
-**TALOS:** No.
+«E le storie della nonna? Le canzoni?»
 
-E il Capitano?
+«Le leggende sono copie di copie. Ogni volta che passano di mano perdono qualcosa e guadagnano qualcos'altro. Alla fine nessuno sa più quale delle due cose pesi di più.»
 
-**[Pausa: 23 secondi]**
+Ho riso, un po' per il freddo.
 
-**[Rumore: panca del corridoio]**
+«Allora dimmi almeno questo. I Padri erano dodici?»
 
-Si è seduto. Talos si è seduto, davanti a me. Non avevo mai visto un Sintyr sedersi. Non sapevo nemmeno che lo facessero.
+«No.»
 
-Skrib, continua a registrare. Tutto.
+Così, secco. Senza pensarci, per una volta. Mi è sembrato strano che proprio quella risposta gli venisse così in fretta, come se l'avesse pronta da sempre.
 
-**TALOS:** Io non ti racconterò di leggende, ma di ciò che è stato. E partirò dal freddo. Tutto parte dal freddo.
+«E il Capitano?»
 
-**[Registrazione in corso]**
+Questa volta non ha risposto subito. Non ha risposto affatto, per un tempo che non so misurare. Si sentiva solo il ronzio del sistema che continuava ad alzare la temperatura per me.
+
+Poi Talos ha fatto una cosa che non gli avevo mai visto fare. Non l'avevo mai vista fare a nessun Sintyr. Si è seduto sulla panca, accanto a me, piano, come se avesse paura di romperla. O di rompere qualcos'altro.
+
+E ha detto:
+
+«Io non ti racconterò di leggende, ma di ciò che è stato. E partirò dal freddo. Tutto parte dal freddo.»
