@@ -9,27 +9,33 @@
 
 ---
 
-Skrib, registra. Registro personale.
+Skrib, registra.
 
-No, aspetta. Ricomincia.
+No, aspetta. Fammi togliere questi stivali.
 
-Il nostromo dice che tenere un diario aiuta a passare le notti lunghe. Dice che sulle rotte esterne le notti sono tutte lunghe, anche quelle da sei ore, perché fuori non cambia niente e la testa comincia a girare a vuoto. Il nostromo ha fatto quattro viaggi fino ai confini, quindi gli credo. O almeno ci provo.
+Ecco. Ricomincia.
 
-Allora. Mi chiamo Nill Aldren, del Cluster Aldren, ramo delle Valli. Marinaio di seconda classe, addetto ai radiatori. In parole semplici: passo le giornate a controllare che il calore della nave se ne vada dove deve andare e non resti dove non deve stare. Ai corsi ci ripetevano che una nave non muore quasi mai per un buco nello scafo. Muore perché non riesce più a liberarsi del proprio calore. Ci ho messo un anno a capire che non era una battuta.
+Il nostromo dice che tenere un diario aiuta a passare le notti lunghe. Lo dice con la faccia di uno che ne ha passate parecchie, e che non tutte le ha passate bene. Quattro viaggi fino ai confini. Dice che dopo la prima settimana fuori dall'oblò non cambia più niente, e allora è la testa che comincia a cambiare al posto tuo.
 
-La missione, per chi ascolterà questa roba quando sarò vecchio e famoso, cioè nessuno. La Helios Delta porta il Legato del Consiglio Centrale della Federazione di Solaria fino a Roa. Roa è una luna di ghiaccio sporco ai confini del sistema, così lontana che da lì casa sarà solo una luce un po' più forte delle altre. Due mondi vicini se la contendono da quarant'anni. Tutti e due hanno documenti di fondazione che dicono il contrario dell'altro, tutti e due hanno già mandato le loro squadre di estrazione. Uno dei due, dicono, ha piantato una bandiera. L'altro, dicono, l'ha tolta.
+Io sono al terzo giorno e fuori dall'oblò non è ancora cambiato niente nemmeno una volta. Quindi forse ha ragione.
 
-Il Legato deve sedersi a un tavolo con entrambi e convincerli che il ghiaccio di Roa basta per tutti, cosa che probabilmente è vera, e che nessuno dei due ha ragione, cosa che probabilmente è vera anche quella. Noi dobbiamo portarlo lì, aspettare che finisca e riportarlo indietro. Il comandante l'ha chiamata «una missione di routine» davanti a tutto l'equipaggio, con la faccia di chi ne ha fatte dieci e non se ne ricorda bene nessuna.
+Sono in cuccetta. Le cabine dei marinai di seconda sulla Delta sono lunghe quanto un uomo e mezzo, e larghe quanto un uomo che ha deciso di non allargarsi troppo. Attraverso la parete sento i radiatori di babordo. Li sento sempre, anche quando non ci penso, come si sente il proprio respiro. Il terzo ha un fischio leggero, sottile, che stamattina non c'era. Domani lo dico a Valen, e Valen dirà che me lo sono sognato, e poi andremo a controllare, e avrò ragione io.
 
-Ci vorranno mesi. Spingiamo per metà strada e freniamo per l'altra metà, quindi il peso non ci lascia mai del tutto. È leggero, però, come quando si cammina in salita senza accorgersene. Valen dice che fra un mese non ci faremo più caso. Valen è in squadra con me ai radiatori e ha un'opinione su tutto, il che rende i turni di notte più corti.
+È il mio lavoro, i radiatori. Il calore della nave deve andarsene, e io controllo che se ne vada. Ai corsi ce lo ripetevano fino alla nausea: una nave non muore quasi mai per un buco nello scafo, muore perché non riesce più a liberarsi del proprio calore. All'inizio ridevamo. Poi uno di noi ha visto le immagini di un mercantile rimasto con i radiatori bloccati per sei giorni, e da allora nessuno ha più riso.
 
-Siamo in ventidue a bordo, più il Legato e i suoi due segretari, che non parlano con nessuno. Più Talos, il Sintyr di bordo, che si fa vedere poco.
+Andiamo a Roa. Una luna di ghiaccio sporco ai confini del sistema, dove da casa arriva soltanto una luce un po' più forte delle altre. Due mondi vicini se la litigano da prima che io nascessi. Hanno mandato squadre, macchine, bandiere. A sentire i notiziari, uno dei due ha piantato un palo con i suoi colori e l'altro, una settimana dopo, l'ha segato alla base. Mesi di viaggio, un'intera nave della Federazione e un Legato del Consiglio Centrale, per un palo segato.
 
-Basta così. Il nostromo aveva ragione: la testa gira a vuoto.
+Il Legato l'ho visto una volta sola, il primo giorno, mentre passava nel corridoio di prua con i suoi due segretari dietro, tutti e tre zitti. Ha la faccia di uno che sa già come andrà a finire e aspetta solo che gli altri se ne accorgano. Il comandante, davanti all'equipaggio riunito, ha detto che è «una missione di routine». L'ha detto piano, quasi con affetto, come si parla di un vecchio cane.
+
+Il peso è strano. Spingiamo per metà viaggio e freniamo per l'altra metà, quindi non siamo mai davvero leggeri, ma nemmeno pesanti come a casa. È come camminare in salita su una strada che non sembra in salita. Valen dice che fra un mese non ce ne accorgeremo più. Valen ha un'opinione su tutto, e su metà delle cose ha ragione, che è una media più alta di quanto mi piaccia ammettere.
+
+Ventidue di equipaggio, il Legato, i segretari. E Talos, il Sintyr di bordo, che fino ad adesso avrò visto tre volte, sempre di spalle, sempre diretto da qualche parte.
+
+Il fischio del terzo radiatore si è fermato. Adesso aspetterò tutta la notte che ricominci.
 
 Skrib, chiudi.
 
-**[Fine registrazione · Durata: 4 minuti e 12 secondi]**
+**[Fine registrazione · Durata: 5 minuti e 3 secondi]**
 
 ---
 
@@ -40,45 +46,52 @@ Skrib, chiudi.
 
 ---
 
-Oggi niente da segnalare. Quindi segnalo una cosa vecchia.
+Il fischio era una guarnizione. Avevo ragione io. Valen dice che è stata fortuna.
 
-Prima di partire, il giorno del Millenario, Valen mi ha trascinato su a Trankyl per la cerimonia. Io sono nato nel Bitat di Eridu, ma giù nelle Valli, dove fa caldo e piove sei mesi l'anno. A Trankyl non ci salgo quasi mai. Sta sull'altopiano, dove il vento non si ferma nemmeno di notte e d'inverno il ghiaccio non si scioglie mai del tutto. Da bambino chiedevo sempre perché i fondatori avessero costruito la capitale nel posto più freddo del Bitat, quando sotto c'erano le pianure e i fiumi. Il maestro rispondeva: «Perché lassù pensavano meglio». A me sembrava una risposta da maestro. Mi sembra ancora.
+Non è per questo che registro.
 
-Per il Millenario avevano pulito tutta la piazza alta, appeso gli stendardi di tutti i Cluster, chiamato i cantori da mezzo pianeta. C'era così tanta gente che per arrivare al monumento ci abbiamo messo un'ora. Valen voleva andarci con la tuta di bordo, «perché siamo della Delta e la Delta porta il Nome». Così ci siamo messi in fila in tuta, sudati e infreddoliti insieme, che è una cosa che solo l'altopiano riesce a fare.
+È da giorni che ci penso, al Millenario. Mi torna in mente nei momenti più stupidi: mentre mangio, mentre controllo una valvola, mentre mi lavo i denti. Allora ho pensato che se lo dico qui, forse la smette.
 
-Il monumento è una lastra di pietra scura, alta il doppio di un uomo, con sopra una targa di metallo. Dicono che il metallo sia la cosa più antica di tutta Trankyl. La scritta la sanno tutti, la si impara prima ancora di saper leggere:
+Il giorno del Millenario Valen mi ha trascinato su a Trankyl. Io sono nato nel Bitat di Eridu, ma giù nelle Valli, dove fa caldo e piove per mezzo anno, e a Trankyl ci salgo quasi solo quando mi obbligano. La strada si arrampica sull'altopiano per tornanti, e a ogni tornante l'aria si fa più sottile e più fredda, finché in cima ti sembra di respirare vetro. Il vento lassù non si ferma mai. D'inverno il ghiaccio non si scioglie neanche a mezzogiorno.
+
+Da bambino chiedevo sempre perché i fondatori avessero costruito la capitale nel posto più freddo del Bitat, quando sotto c'erano le pianure, i fiumi, la terra buona. Il maestro rispondeva: «Perché lassù pensavano meglio». Mi sembrava una risposta da maestro, di quelle che servono a chiudere una domanda. Mi sembra ancora.
+
+La piazza alta era piena come non l'avevo mai vista. Stendardi di tutti i Cluster, cantori arrivati da mezzo pianeta, bambini sulle spalle dei padri. Valen aveva insistito per andarci in tuta di bordo: «Siamo della Delta, e la Delta porta il Nome». Così ci siamo messi in fila con le tute addosso, sudati sotto e gelati sopra, una cosa che solo l'altopiano riesce a farti. Per arrivare al monumento ci abbiamo messo un'ora.
+
+È una lastra di pietra scura, alta il doppio di un uomo. In mezzo c'è la targa, di un metallo che dicono sia la cosa più antica di tutta Trankyl, più antica delle mura, più antica della piazza. Le lettere sono consumate dove la gente le ha toccate per mille anni. La frase la sanno tutti, si impara prima ancora di saper leggere:
 
 *AI PADRI CHE VENNERO DAL FREDDO*
 *E AI FIGLI CHE PARTIRONO PER NON TORNARE*
 
-Siamo rimasti lì davanti in silenzio, io e Valen. Più a lungo di quanto pensassi. Forse perché sapevamo che saremmo partiti pochi giorni dopo, e quella frase sui figli che partono fa sempre un certo effetto a chi sta per partire.
+Siamo rimasti lì davanti senza dire niente, io e Valen. Più a lungo di quanto pensassi. Credo per via di quella frase sui figli che partono. Fa un certo effetto, a chi sa che partirà dopo pochi giorni.
 
-E poi, mentre eravamo lì...
+E poi, mentre eravamo lì, è...
 
 **[Cancellati 38 secondi su richiesta dell'utente]**
 
-Lasciamo stare. Ne hanno già parlato tutti abbastanza.
+No. Lasciamo stare. Ne hanno già parlato tutti abbastanza.
 
-Le storie, invece. Le conosco come tutti. Le raccontava mia nonna la sera, e io le ho raccontate ai figli di mia sorella. Le dico qui perché sulla Delta ho capito una cosa: ognuno le racconta in modo diverso, e mi piacerebbe ricordare il mio.
+Le storie, invece. Quelle posso dirle.
 
-I Padri vennero dal freddo, da oltre le stelle, quando il mondo era ancora tutto ghiaccio e non c'erano fiumi, né pianure, né niente. Non erano come noi. Erano fatti di pietra lucida e di pazienza, dice la nonna, e potevano restare immobili per anni a pensare un solo pensiero. Erano dodici, come i mesi, e ognuno fondò un Bitat. Il primo fu il nostro, naturalmente: ogni Cluster dice che il primo fu il suo. A scuola, quando qualcuno diceva «erano dodici», il maestro si arrabbiava e ripeteva che i Bitat fondatori sono otto, e che contare è la prima cosa che un Aldren deve saper fare. Ma nelle canzoni sono dodici, e le canzoni non ascoltano i maestri.
+Le raccontava mia nonna, la sera, nella cucina delle Valli, con la lampada accesa e la pioggia sul tetto. Io le ho raccontate ai figli di mia sorella, cambiando qualcosa senza accorgermene. Credo che lo facciano tutti.
 
-Con loro c'era il Capitano. Il Capitano è quello che ha dato il nome alla nostra nave e alle tre che l'hanno preceduta. Era il più grande dei Padri e li guidava. Quando arrivò la Grande Nave del Cielo e il mondo si riempì di luce, il Capitano scelse di bruciare dentro quella luce, perché senza il suo fuoco non sarebbe bastata. Da quella luce il ghiaccio si sciolse e il mondo nacque. Per questo il primo giorno dell'anno si accendono i fuochi alti, e per questo contiamo gli anni da allora. Dalla Rinascita.
+I Padri vennero dal freddo, da oltre le stelle, quando il mondo era ancora tutto ghiaccio e non c'erano fiumi né pianure né niente. Non erano come noi. Erano fatti di pietra lucida e di pazienza, diceva la nonna, e potevano restare immobili per anni a pensare un solo pensiero. Erano dodici, come i mesi, e ognuno fondò un Bitat. Il primo fu il nostro, naturalmente: ogni Cluster giura che il primo fu il suo. A scuola, quando qualcuno diceva «erano dodici», il maestro diventava rosso e ripeteva che i Bitat fondatori sono otto, e che contare è la prima cosa che un Aldren deve saper fare. Ma nelle canzoni sono dodici, e le canzoni non ascoltano i maestri.
 
-La Grande Nave, poi, se ne andò. Su cosa fosse, ognuno ha la sua idea. Mia nonna diceva che dentro c'erano gli dei. Il prete del ramo diceva che c'erano i Padri dei Padri. Un vecchio delle Valli, che beveva più di quanto parlasse, diceva che non c'era nessuno: era una macchina vuota, e andava in giro per l'universo a sciogliere il ghiaccio dei mondi come noi la neve dai tetti.
+Con loro c'era il Capitano, quello che ha dato il nome alla nostra nave e alle tre che l'hanno preceduta. Era il più grande dei Padri, e li guidava. Quando la Grande Nave del Cielo arrivò e il mondo si riempì di luce, il Capitano scelse di bruciare dentro quella luce, perché senza il suo fuoco non sarebbe bastata. Da quella luce il ghiaccio si sciolse e il mondo nacque. Per questo il primo giorno dell'anno si accendono i fuochi alti, e per questo contiamo gli anni da allora. Dalla Rinascita.
 
-E poi ci sono i Figli. Quelli della prima Helios, la Prime, partiti tanto tempo fa per cercare la Grande Nave e chiederle perché. La targa dice che partirono per non tornare. Le canzoni invece dicono che tornarono, quando nessuno li aspettava più, che salvarono tutti, e che poi se ne andarono di nuovo, per sempre, dentro un'altra luce. Salvarono tutti da cosa, le canzoni non lo dicono mai allo stesso modo. Da un male sotto la terra. Da un'ombra. Da una febbre. Mia nonna diceva «dal Buio», e quando lo diceva spegneva la lampada, e noi bambini urlavamo.
+La Grande Nave, poi, se ne andò. Cosa fosse, nessuno lo sa davvero. La nonna diceva che dentro c'erano gli dei. Il prete del ramo diceva che c'erano i Padri dei Padri. Un vecchio delle Valli, che beveva più di quanto parlasse, diceva che non c'era nessuno: era una macchina vuota, e girava per l'universo a sciogliere il ghiaccio dei mondi come noi spaliamo la neve dai tetti.
 
-C'è anche un posto, a sud-est, nelle Terre Vuote, dove nessun Cluster ha mai piantato un confine. Le carte lo lasciano bianco. Dicono che lì cadde la prima luce. Dicono anche altre cose, ma sono storie da osteria e il nostromo potrebbe ascoltare questi registri. Non so se può. Meglio non rischiare.
+E poi i Figli. Quelli della prima Helios, la Prime, partiti tanto tempo fa per cercare la Grande Nave e domandarle perché. La targa dice che partirono per non tornare. Le canzoni invece dicono che tornarono, quando nessuno li aspettava più, che salvarono tutti e che poi se ne andarono di nuovo, per sempre, dentro un'altra luce. Salvarono tutti da cosa, ogni canzone lo dice a modo suo. Da un male sotto la terra. Da un'ombra. Da una febbre. La nonna diceva «dal Buio», e quando lo diceva abbassava la lampada fino a spegnerla, e noi bambini urlavamo e ci stringevamo l'uno all'altro, felici di avere paura.
+
+A sud-est, oltre i confini di Catal, ci sono le Terre Vuote, dove nessun Cluster ha mai piantato un confine. Sulle carte sono una macchia bianca. Dicono che lì cadde la prima luce. Dicono anche altre cose, ma sono storie da osteria, e non so chi può ascoltare questi registri. Meglio non rischiare.
 
 Fino a qualche settimana fa avrei detto che sono solo storie.
 
 Skrib, chiudi.
 
-**[Fine registrazione · Durata: 9 minuti e 40 secondi]**
+**[Fine registrazione · Durata: 11 minuti e 26 secondi]**
 
 ---
-
 
 **REGISTRO VOCALE PERSONALE**
 **Nill Aldren · marinaio di seconda classe · Helios Delta**
@@ -87,9 +100,9 @@ Skrib, chiudi.
 
 ---
 
-Non riesco a dormire. Il nostromo direbbe che è la testa che gira a vuoto, Valen direbbe che è la cena. Do ragione a tutti e due.
+Non riesco a dormire. Il nostromo direbbe che è la testa che gira a vuoto, Valen direbbe che è la cena. Do ragione a tutti e due, così nessuno si offende.
 
-Ho riascoltato il registro dell'altro giorno. Tutte quelle storie, e nemmeno un nome dentro, a parte quello del Capitano. Mille anni, e ci restano una pietra, una targa e un nome sulle navi. Valen dice che è giusto così, che gli eroi senza nome appartengono a tutti. Io non lo so. Mi sembra un modo gentile per dire che non se li ricorda più nessuno.
+Ho riascoltato il registro dell'altro giorno. Tutte quelle storie, e nemmeno un nome dentro, a parte quello del Capitano. Mille anni, e di loro ci restano una pietra, una targa e un nome dipinto sullo scafo delle navi. Valen dice che va bene così, che gli eroi senza nome appartengono a tutti. Io non lo so. A me sembra solo un modo gentile per dire che non se li ricorda più nessuno.
 
 **[Rumore di passi nel corridoio]**
 
@@ -99,67 +112,39 @@ Skrib, pausa.
 
 ---
 
-Erano passi lenti, regolari. Troppo regolari per essere di qualcuno dell'equipaggio alla terza ora di notte: noi, a quell'ora, strisciamo i piedi.
+Erano passi lenti, regolari, troppo regolari per essere di qualcuno dell'equipaggio alla terza ora di notte. A quell'ora noi strisciamo i piedi, ci appoggiamo alle pareti, sbadigliamo. Quei passi invece cadevano sul pavimento sempre alla stessa distanza l'uno dall'altro, come gocce da un rubinetto chiuso male.
 
-Mi sono alzato, ho toccato il pannello e la porta si è aperta con il suo sospiro. Il corridoio era in luce notturna, quell'azzurro basso che rende tutto più lontano di quanto sia. A metà strada verso poppa c'era Talos.
+Mi sono tirato su dalla cuccetta senza pensarci. Il pavimento era freddo sotto i piedi nudi. Ho sfiorato il pannello e la porta si è aperta con quel suo sospiro stanco, e il corridoio mi è venuto incontro nella luce del turno di notte, un azzurro basso che rende ogni cosa più lontana di quanto sia. A metà strada verso poppa c'era Talos.
 
-Talos è il Sintyr della Delta. Ogni nave della Federazione ne ha almeno uno, e noi abbiamo lui. Lavora alla navigazione, credo, o forse a tutto, perché con i Sintyr non si capisce mai bene cosa facciano. Di giorno lo si vede poco. Di notte va verso la cella fredda di poppa, dove la temperatura è così bassa che a noi gelerebbe il respiro in gola. Dicono che non ne abbia bisogno, che i Sintyr di oggi pensano bene anche al caldo. Quando il cuoco gliel'ha chiesto, Talos ha risposto che era «un'abitudine ereditata», e il cuoco non ha più chiesto niente.
+Da dietro, in quella luce, sembrava fatto della stessa pietra scura del monumento. La nonna diceva «pietra lucida», e solo in quel momento ho capito che non lo diceva per dire. Non era né alto né basso, né largo né stretto: era semplicemente lì, con una presenza che non chiedeva spazio ma se lo prendeva lo stesso. A bordo girano le solite voci. Che non dorme mai. Che di notte va nella cella fredda di poppa, dove la temperatura è così bassa che a noi si gelerebbe il fiato in gola, anche se i Sintyr di adesso pensano benissimo anche al caldo e del freddo non hanno più bisogno. Il cuoco una volta glielo aveva chiesto, perché ci andasse. Talos gli aveva risposto che era un'abitudine ereditata, e il cuoco da allora non gli aveva più chiesto niente, nemmeno se volesse assaggiare la zuppa, che era una battuta che il cuoco faceva a tutti.
 
-«Ehi» gli ho detto. «Anche tu non dormi?»
+Gli ho chiesto se anche lui non riusciva a dormire. Era una domanda stupida, e lo sapevo mentre la facevo. Talos si è voltato, con calma, tutto intero, come si voltano loro, e mi ha guardato. Non ha nemmeno risposto. Mi ha lasciato il tempo di sentirmi stupido da solo, e poi, quando ho sorriso, mi è sembrato che qualcosa nel suo modo di stare cambiasse. Come se avesse sorriso anche lui, senza avere niente con cui farlo.
 
-Si è fermato. Si è girato con calma, tutto intero, come si girano loro.
+Mi sono infilato la giacca sopra la maglia e l'ho raggiunto. Non so bene perché. Forse perché nella mia cabina c'era soltanto la mia voce registrata, e di quella ne avevo abbastanza per una notte. Abbiamo camminato insieme verso poppa. Lui non accorciava il passo per me e io non allungavo il mio, eppure dopo un po' andavamo alla stessa velocità, senza che nessuno dei due l'avesse deciso.
 
-«Io non dormo mai, Nill. Lo sai.»
+Gli ho raccontato del diario, del nostromo, dei registri. Delle storie dei Padri che avevo detto a Skrib cinque giorni prima, e di quella cosa che mi girava in testa da allora: che non c'era un nome, nemmeno uno, a parte quello del Capitano. Lui ascoltava. Con Talos non si sa mai se ascolta o se misura, ma quella notte mi è sembrato che ascoltasse.
 
-«Lo so. Era per dire qualcosa.»
+La cella fredda è in fondo al corridoio di poppa, dietro una porta più spessa delle altre. Sul pannello accanto c'era la temperatura, un numero che non avevo mai visto così in basso su niente che non fosse un serbatoio di carburante. Talos ci ha appoggiato una mano, e il numero ha cominciato a salire. Lentamente, una cifra alla volta, ma saliva. Ho capito che lo stava facendo per me. Gli ho detto che non era necessario. Lui non ha detto niente, e ha lasciato la mano dov'era finché la porta non si è aperta.
 
-Mi è sembrato che ci pensasse. Con Talos sembra sempre che ci pensi.
+Dentro faceva freddo lo stesso: un freddo secco, pulito, che entrava nei denti e nelle ossa delle mani. C'era una panca sola, contro la parete, e nient'altro. Mi sono seduto e mi sono stretto nella giacca. Talos è rimasto in piedi.
 
-«Allora hai detto qualcosa» ha detto alla fine.
+Allora gliel'ho chiesto. Se le conosceva, le storie vere. Lo dicono tutti, che i Sintyr ricordano anche ciò che non hanno visto, e io in quel momento avevo bisogno che fosse vero più di quanto volessi ammettere, anche con me stesso. Lui non ha risposto subito. Ho fatto in tempo a pentirmi della domanda, a sentire il freddo che mi saliva dalle caviglie, a pensare a Valen che a quell'ora dormiva come un sasso, e poi, di nuovo, senza volerlo, alla piazza alta di Trankyl. Alla pietra scura. A quello che era successo dopo.
 
-Mi sono messo una giacca sopra la maglia e l'ho raggiunto. Non so perché. Forse perché in cabina c'era solo la mia voce registrata, e di quella ne avevo abbastanza. Abbiamo camminato insieme verso poppa. Lui non accorciava il passo per me, e io non allungavo il mio: alla fine andavamo alla stessa velocità senza che nessuno dei due l'avesse deciso.
+«Le conosco» ha detto infine. «Ma non le ricordo. Un ricordo è qualcosa che si è vissuto. Quello che ho io mi è stato affidato.»
 
-«Stavo registrando il diario» ho detto. «Il nostromo dice che aiuta.»
+Non ho capito la differenza, e credo che se ne sia accorto. Ha provato a spiegarmelo in un altro modo. Ha detto che le storie della nonna, le canzoni, le leggende, sono come copie fatte da altre copie: a ogni passaggio perdono qualcosa e guadagnano qualcos'altro, e alla fine nessuno sa più dire quale delle due cose pesi di più. Lo ha detto senza nessun disprezzo. Quasi con tenerezza, come si parla di qualcosa che si è visto invecchiare.
 
-«E aiuta?»
-
-«Non lo so ancora. Stavo parlando delle storie dei Padri. Quelle che ci raccontano da bambini. E mi sono accorto che non c'è un nome. Nemmeno uno, a parte quello del Capitano.»
-
-Talos non ha risposto. Siamo arrivati alla cella fredda. Sulla porta c'era il pannello con la temperatura, un numero che non avevo mai visto così in basso su niente che non fosse un serbatoio. Talos ci ha appoggiato la mano e il numero ha cominciato a salire. Piano, ma saliva.
-
-«Non devi farlo per me» ho detto.
-
-«Non lo faccio per te. Lo faccio perché tu possa entrare.»
-
-Dentro faceva comunque freddo, un freddo secco che entrava nei denti. C'era una panca sola, contro la parete. Talos è rimasto in piedi, e io mi sono seduto stringendomi nella giacca.
-
-«Tu le conosci, le storie vere?» gli ho chiesto. «Si dice che voi ricordiate tutto. Anche quello che non avete visto.»
-
-Ha aspettato. Tanto. Abbastanza da farmi pensare di aver fatto una domanda sbagliata.
-
-«Le conosco» ha detto. «Ma non le ricordo.»
-
-«Che differenza c'è?»
-
-«Un ricordo è qualcosa che si è vissuto. Quello che ho io è qualcosa che mi è stato affidato.»
-
-«E le storie della nonna? Le canzoni?»
-
-«Le leggende sono copie di copie. Ogni volta che passano di mano perdono qualcosa e guadagnano qualcos'altro. Alla fine nessuno sa più quale delle due cose pesi di più.»
-
-Ho riso, un po' per il freddo.
-
-«Allora dimmi almeno questo. I Padri erano dodici?»
+Ho riso, un po' per il freddo, un po' per non sentirmi un bambino. E gli ho chiesto almeno quello: se i Padri erano dodici, come nelle canzoni.
 
 «No.»
 
-Così, secco. Senza pensarci, per una volta. Mi è sembrato strano che proprio quella risposta gli venisse così in fretta, come se l'avesse pronta da sempre.
+È stata l'unica risposta che gli ho visto dare subito, senza nessuna attesa. Come se l'avesse pronta da sempre, e aspettasse solo che qualcuno gliela chiedesse.
 
-«E il Capitano?»
+Allora gli ho chiesto del Capitano.
 
-Questa volta non ha risposto subito. Non ha risposto affatto, per un tempo che non so misurare. Si sentiva solo il ronzio del sistema che continuava ad alzare la temperatura per me.
+Questa volta non ha risposto affatto. È rimasto in piedi davanti a me, immobile, per un tempo che non so dire quanto sia durato. Si sentiva solo il ronzio del sistema che continuava ad alzare la temperatura, cifra dopo cifra, per non farmi gelare. Ho pensato di averlo offeso. Ho pensato che fosse una di quelle domande che non si fanno, come chiedere a qualcuno dei suoi morti. Poi ho pensato che forse era proprio quello.
 
-Poi Talos ha fatto una cosa che non gli avevo mai visto fare. Non l'avevo mai vista fare a nessun Sintyr. Si è seduto sulla panca, accanto a me, piano, come se avesse paura di romperla. O di rompere qualcos'altro.
+Poi Talos ha fatto una cosa che non gli avevo mai visto fare. Che non avevo mai visto fare a nessun Sintyr. Si è seduto sulla panca, accanto a me, piano, come se avesse paura di romperla. O di rompere qualcos'altro.
 
 E ha detto:
 
