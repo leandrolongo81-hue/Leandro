@@ -1,5 +1,7 @@
 # Armonie: ritorno ad Everwood. Personaggi e legami (capitoli 1–10)
 
+> **Il cuore della storia (parole dell'autore):** la rinascita di Ephram, la ciclicità delle cose, e la commistione tra vecchio e nuovo che a Everwood convivono incredibilmente bene.
+
 Scheda ricavata dalla rilettura dei capitoli pubblicati. Il riferimento tra parentesi indica dove compare un dato. "Dalla serie" segna ciò che il testo dà per scontato dalla serie TV originale. "Implicito" segna ciò che si intuisce ma non è detto esplicitamente.
 
 ---
