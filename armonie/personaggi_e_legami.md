@@ -2,6 +2,8 @@
 
 > **Il cuore della storia (parole dell'autore):** la rinascita di Ephram, la ciclicità delle cose, e la commistione tra vecchio e nuovo che a Everwood convivono incredibilmente bene.
 
+> **Struttura del primo arco narrativo:** trama principale Jeremy (e l'organo); Lily di contorno; finale a sorpresa Owen. Amy è riservata agli archi successivi.
+
 Scheda ricavata dalla rilettura dei capitoli pubblicati. Il riferimento tra parentesi indica dove compare un dato. "Dalla serie" segna ciò che il testo dà per scontato dalla serie TV originale. "Implicito" segna ciò che si intuisce ma non è detto esplicitamente.
 
 ---
