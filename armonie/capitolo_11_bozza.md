@@ -12,11 +12,17 @@ Era la faccia di chi scopre le cose insieme agli altri.
 
 Le luci delle case scorrevano oltre il finestrino, gialle e calde, una dopo l'altra. In una cucina una donna apparecchiava la tavola; in un salotto un televisore acceso illuminava di blu le pareti. Everwood si ritirava per la notte, come aveva sempre fatto.
 
-Gli tornò in mente suo padre. Le sere a New York, quando Andy rientrava tardi e la cena era già fredda, e lui annunciava con naturalezza decisioni prese chissà dove, con chissà chi, come se la famiglia fosse un reparto a cui comunicare i turni. Quante volte, a quindici anni, aveva desiderato urlargli: *perché non ce l'hai detto prima?*
+Gli tornò in mente suo padre. Le sere a New York, quando a tavola erano solo in tre: lui, Delia e la mamma. Andy non c'era mai. Cenava in ospedale, o fuori, chissà dove. Rientrava quando la casa era già al buio e i figli erano a letto da un pezzo.
+
+Ma Ephram, spesso, non dormiva.
+
+Sentiva le chiavi nella serratura, i passi stanchi lungo il corridoio, la porta della camera dei genitori che si chiudeva. E poi, attraverso quella porta e la sua, arrivavano le voci. A volte erano calme, basse, un parlare fitto e quieto che lui non riusciva a decifrare. Altre volte si alzavano, si facevano tese, taglienti, si rincorrevano. E allora lui si tirava il cuscino sulla testa e restava lì, al buio, con un'unica frase che gli bruciava in gola e che non aveva mai avuto il coraggio di gridare.
+
+*Smettetela. A noi non ci pensate?*
 
 Ephram strinse il volante.
 
-Ecco. Adesso era lui a tornare a casa con una decisione già presa.
+Ecco. Adesso era lui ad aver deciso tutto da solo, lasciando gli altri fuori dalla porta.
 
 ---
 
@@ -178,7 +184,7 @@ Lei rise, poi tornò seria. Il suo sguardo era di nuovo sul pianoforte.
 
 Ephram sentì la gola chiudersi. Non rispose. Non ce n'era bisogno.
 
-Delia appoggiò la testa sulla sua spalla, come faceva da bambina sul divano della casa di New York, nelle sere in cui entrambi aspettavano un padre che tardava a tornare.
+Delia appoggiò la testa sulla sua spalla, come faceva da bambina a New York, nelle notti in cui le voci oltre la porta la svegliavano e lei sgattaiolava nella camera del fratello per non restare sola.
 
 «Sono fiera di te, Ephram» disse soltanto.
 
