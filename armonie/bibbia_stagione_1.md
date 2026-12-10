@@ -45,6 +45,7 @@ La **rinascita di Ephram**, la **ciclicità delle cose** e la **commistione tra 
 - **Il concorso.** La madre gli insegnava il pianoforte e lo spingeva nei concorsi. A un concorso importante, in un teatro di Denver, Jeremy si blocca sul palco. Quella sera scoppia una brutta lite tra i genitori, e la madre rompe e se ne va per la sua carriera.
 - **Cosa prova Jeremy.** Non crede che suonando bene lei tornerebbe. Semplicemente non riesce a stare al pianoforte, perché gli ricorda l'abbandono e la crisi. Le tastiere digitali sì, il pianoforte no. Davanti alla classe (cap. 4) il palco si ripete.
 - **La madre** resta un'**assenza** per tutta la stagione.
+- **Rivelazione:** prima di Denver il lettore ha solo indizi (Neil che si chiude, il frammento di pianoforte, «Allora è andato *lì*»). La storia completa la racconta **Jeremy, al teatro**: il lettore la scopre insieme a Ephram.
 - **Il parallelo nascosto:** Neil è Andy (riporta la famiglia a Everwood, e la moglie ne soffre), Jeremy è Ephram (il ragazzo sradicato).
 - **Il tratto di Jeremy:** dice le cose importanti **di sfuggita**, sulla soglia, e se ne va senza aspettare risposta. Il gesto va variato: a voce, con un biglietto, con un messaggio. La prima volta che dice qualcosa e *resta* segna la svolta.
 - **La frase chiave:** *«È inutile che torni a suonare. Tanto un giorno mi abbandonerai anche tu, come tutte le persone che contano.»* Da qui Ephram trova la chiave per guarirlo.

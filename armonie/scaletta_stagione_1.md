@@ -31,8 +31,8 @@ Capitoli già scritti: 1–10 pubblicati; 11 «Le cose non dette» pronto (vener
 - 🏠 Breve: Delia ed Emily, la «faccenda» allo studio, come trama secondaria leggera (facoltativa).
 
 ### Cap. 15: l'Everbrew (il caffè promesso)
-- 🎹 Neil mantiene la promessa del caffè e racconta, a pezzi, della moglie: musicista di Denver, la vita a Denver, il ritorno a Everwood, la partenza di lei. **Non** il concorso né quella sera: quelli toccano a Jeremy, a Denver.
-- 🎹 Ephram riconosce in Neil suo padre, senza dirlo.
+- 🎹 Neil mantiene la promessa del caffè e parla di sé: la sua infanzia a Everwood, il padre che andava in municipio, il lavoro, la fatica di crescere un figlio da solo. Quando Ephram chiede della madre di Jeremy, Neil si chiude: «Non è qui. È una storia lunga.» Cambia discorso. **Nessun dettaglio**: Denver, il concorso e la partenza restano tutti per la scena al teatro.
+- 🎹 Ephram riconosce in Neil un padre che fatica a raggiungere il figlio, come Andy, senza dirlo.
 - 👧 Nello stesso locale Ephram vede Lily seduta con un ragazzo, e non è Jeremy. **La falsa pista crolla.** Al suo posto nasce la gelosia vera. Ephram, tra sé o a Delia: «Era meglio se avesse avuto un segreto con Jeremy.»
 
 ### Cap. 16: le canne d'organo (le serate in chiesa)
@@ -64,12 +64,12 @@ Capitoli già scritti: 1–10 pubblicati; 11 «Le cose non dette» pronto (vener
 
 ### Cap. 21: fratello
 - 👧 Ephram chiede scusa al ragazzo e a Lily. Lily lo perdona e lo chiama **«fratello»**. E gli dà un elemento su Jeremy, per esempio l'ha visto alla fermata degli autobus per Denver, o all'Everbrew a guardare gli orari.
-- 🎹 Di notte squilla il telefono: è Neil. **Jeremy è sparito.** Entra in gioco Wendell, da sceriffo. Ephram, grazie a Lily, intuisce dove è andato.
+- 🎹 Di notte squilla il telefono: è Neil. **Jeremy è sparito.** Entra in gioco Wendell, da sceriffo. Lily ha visto Jeremy alla fermata degli autobus per Denver; Neil, sconvolto, dice solo: «Denver. Allora è andato *lì*.» Senza spiegare. Partono insieme.
 
 ## Parte terza: la rinascita (capp. 22–24)
 
 ### Cap. 22: Denver (capitolo lungo)
-- 🎹 Il viaggio di notte verso Denver, la città di Ephram. Il teatro del concorso. Jeremy seduto sulle scale fuori, o dentro, al buio, davanti a un palco vuoto.
+- 🎹 Il viaggio di notte verso Denver, la città di Ephram, con Neil in macchina che non riesce a parlare. Neil li porta davanti a un teatro, ma resta in auto: «Con me non parlerà. Vai tu.» Jeremy è seduto sulle scale fuori, o dentro, al buio, davanti a un palco vuoto.
 - 🎹 Jeremy: «Tanto un giorno mi abbandonerai anche tu.» Stavolta non scappa.
 - 🎹 La confessione reciproca. Jeremy racconta Denver, il concorso, la lite, la madre. Ephram racconta New York, Andy, il pianoforte a coda venduto nella rabbia, e Owen: «Anch'io me ne sono andato.» Solo il fatto, non il perché.
 - 🎹 Forse: Jeremy appoggia le mani su un pianoforte, anche solo per una nota.
@@ -91,6 +91,6 @@ Capitoli già scritti: 1–10 pubblicati; 11 «Le cose non dette» pronto (vener
 
 ## Note
 - **Durata della stagione:** 24 capitoli. Con trame secondarie (lo studio di Delia, Harold) si può arrivare a 26-28 senza annacquare.
-- **Seme sulla madre di Jeremy:** cap. 12, piccolo; cap. 13, il frammento di pianoforte; cap. 15, il racconto di Neil; cap. 22, la verità.
+- **Seme sulla madre di Jeremy:** solo indizi, mai spiegazioni. Cap. 12, la bancarella o la domanda a Neil; cap. 13, il frammento di pianoforte; cap. 15, «Non è qui. È una storia lunga»; cap. 21, «Allora è andato *lì*». **La verità arriva tutta e solo nel cap. 22, dalla bocca di Jeremy:** il lettore la scopre insieme a Ephram.
 - **Owen:** capp. 12, 13, 16, 19, 23 e 24. Pochi tocchi, mai al centro.
 - **Ritmo:** dal 17 la tensione sale senza pause; il 21 chiude con un cliffhanger; il 22 è il capitolo più intenso.
