@@ -1,7 +1,5 @@
 # Capitolo 11: Le cose non dette
 
-*(bozza)*
-
 La strada verso casa era la stessa di sempre, ma quella sera sembrava più lunga.
 
 Ephram guidava piano, con il riscaldamento al minimo e la radio spenta. Il jazz che di solito lo accompagnava gli sarebbe sembrato fuori posto: aveva ancora nelle orecchie il brusio della sala del consiglio, il cigolio delle sedie di legno, la voce di Harold che si incrinava su un nome. *Rose.* E poi le mani che si alzavano, una dopo l'altra, come una marea lenta.
