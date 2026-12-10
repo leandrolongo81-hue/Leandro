@@ -101,7 +101,7 @@ Delia lo fissò per un attimo, poi scosse la testa con un sorriso indulgente. «
 
 Ephram stava per buttare lì un commento sul menù – «Ti rendi conto che qui fanno ancora gli stessi hamburger di vent’anni fa?» – quando dal tavolo accanto arrivò una voce che li interruppe.
 
-«Hai visto la circolare in bacheca?» disse un uomo, con tono pratico. «Tra quattro giorni è stato convocato un consiglio cittadino.»
+«Hai visto la circolare in bacheca?» disse un uomo, con tono pratico. «Venerdì è stato convocato un consiglio cittadino.»
 
 Il suo vicino annuì. «Già, l’ho letta anch’io… e mi è arrivata pure la notifica sull’app del comune. Scommetto che parleranno della viabilità sulla strada per Denver, e magari della nuova tassa sui rifiuti.»
 

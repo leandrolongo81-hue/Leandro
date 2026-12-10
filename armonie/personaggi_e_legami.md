@@ -149,10 +149,11 @@ Scheda ricavata dalla rilettura dei capitoli pubblicati. Il riferimento tra pare
 ---
 
 ## 10. Cronologia interna (per tenerla coerente)
-- **Giorno 1, sera:** arrivo al Sam's, incontro con Lily (cap. 1).
-- **Giorno 2:** primo giorno di scuola, Jeremy, il litigio con Lily a pranzo, la cena (capp. 2–3).
-- **Giorno 3:** «sorellastra», sala professori, laboratorio di pianoforte (Jeremy), improvvisazione (Lily); la sera Lily lo raggiunge in cucina (capp. 4–5).
-- **Giorno 4 (giorno libero di Ephram):** il poliziotto, Wendell, casa Carter, lo studio di Delia, il pranzo al Sam's (si parla del consiglio «tra quattro giorni»), l'Everbrew, la sera in famiglia (capp. 5–9).
+- **Domenica sera:** arrivo al Sam's, incontro con Lily (cap. 1).
+- **Lunedì:** primo giorno di scuola, Jeremy, il litigio con Lily a pranzo, la cena (capp. 2–3).
+- **Martedì:** «sorellastra», sala professori, laboratorio di pianoforte (Jeremy), improvvisazione (Lily); la sera Lily lo raggiunge in cucina (capp. 4–5).
+- **Mercoledì (giorno libero di Ephram):** il poliziotto, Wendell, casa Carter, lo studio di Delia, il pranzo al Sam's (si parla del consiglio di venerdì), l'Everbrew, la sera in famiglia (capp. 5–9).
 - **Giovedì:** lezione con Jeremy (il «campione»), incontro con la sindaca (cap. 9).
-- **Venerdì alle 16:** consiglio cittadino, l'organo approvato, Harold, il nome di Amy (cap. 10).
-- *Da notare:* se il giorno 4 è un lunedì (il consiglio è «tra quattro giorni», venerdì), i giorni 2 e 3 cadrebbero nel fine settimana. Per i prossimi capitoli conviene fissare una data di inizio della scuola.
+- **Venerdì alle 16:** consiglio cittadino, l'organo approvato, Harold, il nome di Amy; la sera in famiglia, il messaggio a Owen (capp. 10–11).
+- **Sabato:** il mercato (cap. 12).
+- *Nota:* la cronologia torna grazie alla correzione del cap. 7, dove «Tra quattro giorni» è diventato «Venerdì».
