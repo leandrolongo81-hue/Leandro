@@ -108,5 +108,8 @@ Dopo la battuta di Delia non è chiaro chi annuisca; si capisce che è Ephram.
 
 ---
 
-## Da verificare con la serie
-- **I capelli di Delia:** nel cap. 2 è «bionda». Nella serie mi risulta che Delia abbia i capelli scuri, ma verifica tu. Se è così, si corregge «la sua chioma bionda» in «la sua chioma scura»; in quel caso Finn, biondo, prenderebbe da un'altra parte della famiglia, e resta tutto coerente con la correzione n. 1.
+## Confermato con la serie
+- **I capelli di Delia** (confermato dall'autore: nella serie Delia ha i capelli scuri). Da aggiungere al **Gruppo 1**:
+  - **Cap. 2. Ora:** «la sua chioma bionda che ondeggiava a ogni passo»
+  - **Proposta:** «la sua chioma scura che ondeggiava a ogni passo»
+- **Finn biondo** (capp. 1, 2 e 11) con due genitori scuri può restare: succede spesso che i bambini nascano biondi e si scuriscano crescendo. Nessuna correzione necessaria.
