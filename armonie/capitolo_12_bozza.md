@@ -86,9 +86,9 @@ Chloe, intanto, aveva preso il controllo della spedizione. Tirava lo zio da un b
 
 Lily camminava qualche passo più indietro, le mani in tasca e le cuffie sulle orecchie. Si guardava intorno senza guardare davvero niente.
 
-O forse no. Ephram notò che ogni tanto alzava gli occhi verso il lato est della piazza, quello che dava sulla strada per il quartiere nuovo. Poi riabbassava lo sguardo sul telefono.
+O forse no. Ephram notò che ogni tanto controllava il telefono, scriveva qualcosa, aspettava. Poi alzava gli occhi sulla folla, come se cercasse qualcuno.
 
-Fu proprio da quel lato che li vide arrivare.
+Fu in quel momento che li vide arrivare, dal fondo della piazza.
 
 ---
 
@@ -200,7 +200,7 @@ Al carretto dell'Everbrew c'era una piccola fila. Neil insistette per pagare, Ep
 
 Ephram stava girando lo zucchero nel bicchiere di cartone quando sentì una presenza accanto a sé. Si voltò.
 
-Jeremy era tornato. Stava a mezzo metro da lui, il cappuccio ancora alzato e una cuffia abbassata sul collo, il corpo già mezzo girato verso il lato est della piazza, come chi si ferma solo il tempo necessario. Non lo guardava: guardava un punto indefinito oltre la sua spalla.
+Jeremy era tornato. Stava a mezzo metro da lui, il cappuccio ancora alzato e una cuffia abbassata sul collo, il corpo già mezzo girato verso le bancarelle, come chi si ferma solo il tempo necessario. Non lo guardava: guardava un punto indefinito oltre la sua spalla.
 
 Neil era al bancone, voltato di schiena, intento a contare le monete.
 
@@ -226,7 +226,7 @@ Tornarono verso casa a mezzogiorno passato, carichi di sacchetti, ciambelle e un
 
 Lily camminava di nuovo qualche passo dietro gli altri, con il telefono in mano. A un certo punto Ephram la vide sorridere allo schermo, un sorriso piccolo e veloce, di quelli che a sedici anni si nascondono subito. Poi scrisse qualcosa e infilò il telefono in tasca.
 
-Ephram guardò la strada davanti a sé. A est, oltre i tetti, si intravedevano le case nuove del quartiere, con i portici tutti uguali.
+Ephram guardò la strada davanti a sé. Gli tornarono in mente le case nuove del quartiere, con i portici tutti uguali, e la strada che portava al vecchio campo da baseball.
 
 *Di vista*, pensò.
 
