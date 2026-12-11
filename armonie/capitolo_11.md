@@ -154,7 +154,7 @@ Delia sorrise dentro la tazza di tè che si era appena versata. Ephram decise ch
 
 Più tardi, quando Finn e Chloe furono finalmente a letto, dopo il gelato del venerdì e tre bicchieri d'acqua richiesti a turno, Ben salì a fare la doccia e la casa si quietò.
 
-Ephram trovò Delia in salotto. Era seduta sul bracciolo del divano, con le gambe raccolte e la tazza tra le mani, e guardava il pianoforte nell'angolo. Era ancora coperto dal telo grigio, come lo aveva trovato la prima sera: una sagoma muta in mezzo alla stanza, che tutti avevano imparato a non vedere.
+Ephram trovò Delia in salotto. Era seduta sul bracciolo del divano, con le gambe raccolte e la tazza tra le mani, e guardava il pianoforte addossato alla parete. Era ancora coperto dal telo grigio, come lo aveva trovato la prima sera: una sagoma muta nell'angolo della stanza, che tutti avevano imparato a non vedere.
 
 Si sedette accanto a lei. Per un po' rimasero in silenzio, ed era un silenzio buono, di quelli che tra fratelli non hanno bisogno di essere riempiti.
 
