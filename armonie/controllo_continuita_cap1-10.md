@@ -112,4 +112,4 @@ Dopo la battuta di Delia non è chiaro chi annuisca; si capisce che è Ephram.
 - **I capelli di Delia** (confermato dall'autore: nella serie Delia ha i capelli scuri). Da aggiungere al **Gruppo 1**:
   - **Cap. 2. Ora:** «la sua chioma bionda che ondeggiava a ogni passo»
   - **Proposta:** «la sua chioma scura che ondeggiava a ogni passo»
-- **Finn biondo** (capp. 1, 2 e 11) con due genitori scuri può restare: succede spesso che i bambini nascano biondi e si scuriscano crescendo. Nessuna correzione necessaria.
+- **Finn biondo** (capp. 1 e 11) con due genitori scuri può restare: succede spesso che i bambini nascano biondi e si scuriscano crescendo. Nessuna correzione necessaria.
