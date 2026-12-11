@@ -46,6 +46,10 @@ Legenda di affidabilità:
 - Una tradizione locale fa di Vilius un **centurione** (un veterano a cui furono assegnate le terre). Non è documentata, ma è perfettamente plausibile, perché i congedi con terra erano prassi. [locale / leggenda]
 - **La "diga romana"**: è il resto più noto. Si vede ancora sulla cresta della **Serra**, lungo la strada che prende il nome dalla **sorgente** che la alimentava. Raccoglieva le acque e le portava alla residenza romana. L'età e la funzione **non sono confermate da studi archeologici**. [locale]
 - **La residenza romana**: le fonti locali parlano di una proprietà di circa **50 ettari**, cioè una villa rustica con il suo fondo. La residenza sarebbe stata nell'area dell'attuale **via Corsica**, dove poi sorse il castello normanno (trasformato in palazzo nel Settecento). [locale]
+- **Il nome Vigliano**: i nomi di luogo in *-ano* del Sud Italia derivano spesso da *fundus* + nome di famiglia del proprietario: *fundus Vil(l)ianus* vuol dire "il podere di Vil(l)ius". Il nome stesso fa quindi pensare a una proprietà romana di un Vil(l)ius. Non dice però che fosse un centurione. La *gens Villia* è attestata a Roma (*lex Villia annalis*, 180 a.C.). [contesto, linguistica dei toponimi]
+- **Mura messapiche**: secondo il sito del comune, una cinta di forma trapezoidale (datata dalla pagina "1000 a.C.") ha tratti superstiti lungo l'attuale **via Salomi**, nella zona della **stazione ferroviaria**. Proseguiva verso l'altro insediamento antico di **Specchiarosa**. La stessa pagina cita strutture megalitiche tipo trulli tra due specchie. Nota: in genere le mura messapiche si datano al IV-III secolo a.C.; la data di 1000 a.C. si riferisce forse alle prime fasi dell'abitato. [locale, attribuito dall'utente al sindaco archeologo]
+- **Palazzo baronale**: la catalogazione ministeriale (ICCD) descrive il paese come cresciuto attorno a due poli, la chiesa Matrice e il Palazzo Baronale, collegati da via San Carlo. Feudo dei De Luca nel primo Trecento. Secondo il comune, il palazzo sorge sul castello normanno, che a sua volta sorgeva sulla residenza romana. [solido per il palazzo, locale per la villa]
+- **Testimonianza dell'utente (abitante di San Donato)**: la leggenda del centurione Vilius che riceve le terre a fine carriera è data in paese per certa. Della diga in via Fontana l'utente non ha mai visto resti visibili. Il collegamento tra via Fontana e la sorgente della diga è un'ipotesi.
 - **San Cesario di Lecce**, poco distante: è stato trovato un **tesoretto di monete imperiali**. La tradizione lega il nome a un "Castrum Caesaris" e a veterani. [locale]
 - **Centuriazione**: il *Liber coloniarum* attribuisce al territorio di Lupiae divisioni agrarie in lotti di **200 iugeri**, di età graccana. Le ricognizioni hanno trovato una **fitta rete di piccoli insediamenti rurali** e tracce di divisioni dei campi. Non è certo che l'assegnazione abbia seguito davvero la griglia. [solido]
 - **Ville rustiche**: nel Salento sono più rare che nel resto della Puglia, ma le scoperte recenti ne stanno aumentando il numero. Uno studio di riferimento è Mastronuzzi e Melissano, *Thiasos* 10.1, 2021. [solido]
@@ -91,6 +95,7 @@ Legenda di affidabilità:
 - Testi completi (siti non raggiungibili da questa sessione): pagina storica del Comune di San Donato di Lecce, voce "Lecce" dell'Enciclopedia dell'Arte Antica (Treccani), schede CartApulia su Lupiae e Rudiae, Wikipedia "Galugnano" e "Via Traiana Calabra".
 - Lo studio di Mastronuzzi e Melissano (*Thiasos* 2021) sugli insediamenti rurali del Salento romano.
 - Eventuali scavi o relazioni della Soprintendenza su San Donato e Galugnano.
+- Domande per il sindaco (archeologo): ci sono scavi o rilievi della diga e della villa? Dove sono i resti della diga? Su cosa si basano i 50 ettari? Le mura di via Salomi sono state scavate e datate?
 
 ## Fonti consultate
 
@@ -110,3 +115,5 @@ Legenda di affidabilità:
 - Conquista e Brindisi: https://www.worldhistory.org/Brundisium/ ; https://en.wikipedia.org/wiki/Messapians
 - Sant'Oronzo: https://en.wikipedia.org/wiki/Orontius_of_Lecce ; https://www.fondoambiente.it/luoghi/s-oronzo-fuori-le-mura
 - Valle della Cupa: https://fondoambiente.it/luoghi/valle-della-cupa-san-pietro-in-lama
+- Palazzo baronale (ICCD): https://sigecweb.beniculturali.it/sigec/item/print/ICCD15415720
+- Stazione di San Donato: https://it.wikipedia.org/wiki/Stazione_di_San_Donato_di_Lecce
