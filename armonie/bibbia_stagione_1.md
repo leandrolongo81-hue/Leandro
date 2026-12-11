@@ -115,6 +115,11 @@ Jeremy sparisce. Ephram intuisce dove è andato: il **teatro del concorso**. Lì
 
 ---
 
+## 12-bis. Attenzioni di continuità
+- **Il quartiere nuovo:** nel cap. 5 è «non troppo lontano» ma anche «lontano da casa e dal centro». Non fissare mai distanze o direzioni precise rispetto alla piazza o a casa Brown.
+- **La prima settimana:** domenica sera l'arrivo, lunedì il primo giorno di scuola, mercoledì il giorno libero, venerdì il consiglio (vedi la cronologia in `personaggi_e_legami.md`).
+- **Prima di consegnare ogni capitolo nuovo** va fatto un controllo di coerenza con i capitoli 1–11.
+
 ## 13. Da decidere
 - Il **nome del ragazzo di Lily**, e se è legato a qualcuno che Ephram conosce (per esempio il nipote di Wendell, figlio della preside).
 - Il **nome della madre di Jeremy**.
