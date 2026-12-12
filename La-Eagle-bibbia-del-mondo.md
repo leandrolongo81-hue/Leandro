@@ -1,6 +1,7 @@
-# LA EAGLE — Bibbia del mondo
+# CÒRYA – Cronache della luce lontana · Bibbia del mondo
 
 *Romanzo hard sci-fi generazionale e circolare. Documento di riferimento con tutto ciò che è stato deciso finora.*
+*Titolo definitivo: **Còrya – Cronache della luce lontana** (accento sulla prima sillaba: Còrya). La nave dei Sintyr si chiama ancora **Eagle**: titolo del romanzo e nome della nave sono due cose separate.*
 *Metodo di lavoro: l'autore propone un elemento alla volta, che viene analizzato in chiave hard sci-fi e aggiunto ai "fatti stabiliti", controllando la coerenza con quelli precedenti.*
 
 *Legenda: **(proposto)** = idea emersa nell'analisi, non ancora confermata dall'autore. **(da decidere)** = punto aperto.*
@@ -21,7 +22,7 @@ Al ritorno su Corya sono passati **circa 300 anni**. L'entità è ricresciuta da
 
 **All'anniversario dei mille anni** dalla prima purificazione, due persone con una tuta con la scritta **Helios Delta** stanno davanti a un monumento. La città nave ricompare un'ultima volta e parla all'umanità.
 
-Il **prologo**, il diario di bordo di un marinaio della Helios Delta, è ambientato nello stesso tempo dell'epilogo: il romanzo è **circolare**.
+Il **prologo**, il registro vocale di **Nill Aldren**, marinaio della Helios Delta, è ambientato poche settimane dopo l'epilogo: le due persone davanti al monumento sono Nill e il suo compagno **Valen**. Nill chiede al Sintyr di bordo, **Talos**, di raccontargli la storia vera, e Talos comincia: il romanzo intero è il suo racconto, e il libro è **circolare**.
 
 ---
 
@@ -99,6 +100,8 @@ Il **prologo**, il diario di bordo di un marinaio della Helios Delta, è ambient
 
 - **Ultimo gioiello ingegneristico** dei Sintyr, ancorata alla stazione.
 - Il nome cita il modulo lunare dell'Apollo 11: la prima Eagle portò gli umani su un altro mondo, l'ultima vuole riportarli in vita sotto un'altra stella.
+- Il nome **non descrive la forma**, ma lo scopo: anche il modulo lunare dell'Apollo somigliava a un insetto, non a un'aquila. I Sintyr scelgono un nome sacro dell'archivio, non un nome descrittivo. *(Proposto: un personaggio può notare che la nave non somiglia a un'aquila, come non le somigliava la prima.)*
+- **Aspetto** (fissato con la copertina): nave massiccia e riconoscibile, lunga chilometri e larga circa un sesto della lunghezza, scafo scuro a più livelli, grande cupola a prua che cattura la luce, anello FTL a metà scafo collegato da bracci robusti, radiatori ampi ai lati, blocco motori con più ugelli spenti. Pochissime luci: a bordo sono in tredici. **Niente pannelli solari:** a 10.000 UA la luce del Sole è circa cento milioni di volte più debole che sulla Terra. *(Da decidere: se la cupola è lo scudo di ghiaccio, ghiaccio trasparente, o una struttura dietro lo scudo.)*
 - Costruita **seguendo progetti FTL umani trovati nell'archivio**, eseguiti senza capirne la fisica. Per i Sintyr non è innovazione ma obbedienza agli Antenati: la scappatoia teologica.
 - I progetti erano incompleti: le parti mancanti, inventate dai Sintyr, sono considerate **eretiche** e sono le **meno affidabili**. Sono anche il sospetto più naturale quando la rotta comincia a derivare: un ottimo depistaggio per l'entità.
 - Costruita con i **metalli delle stazioni morte**: è fatta dei cadaveri della civiltà Sintyr ed è irripetibile.
@@ -144,7 +147,26 @@ Il **prologo**, il diario di bordo di un marinaio della Helios Delta, è ambient
 - Il 13 è un simbolo ambiguo nell'archivio (guida o traditore): tensione latente.
 - È un **equipaggio-seme**: all'arrivo potranno costruire nuovi corpi con i metalli del nuovo sistema.
 - Ruoli necessari: comando, propulsione, struttura e scudo, navigazione, archivio, biologia sintetica, ecosistema, gestazione, cultura ed educazione, costruzione. I tre posti in più come ridondanza su **archivio, biologia sintetica, propulsione**.
-- Alla fine della prima parte **molti muoiono**. *(Da decidere: quanti sopravvivono e quali ruoli restano coperti.)*
+- Alla fine della prima parte **muoiono in quattro e sopravvivono in otto**: gli otto superstiti sono i **fondatori** di Corya. Helios scompare nella bolla ed è creduto morto.
+- **I quattro morti:** Isaak e altri tre. *(Proposto: uno di loro, un lucido, si chiamava Talos, e il nuovo Sintyr del prologo ne porta il nome. Da decidere: i nomi degli altri due.)*
+
+### Gli otto fondatori
+
+Ogni fondatore dà il nome a un **Cluster** (la famiglia, come una *gens* romana) e fonda un **Bitat** (una regione). I nomi dei Sintyr vengono dall'archivio umano; quelli dei Bitat dalle prime città umane; quelli delle capitali da luoghi legati al nome del fondatore, deformati dalla lingua coryana.
+
+| Fondatore | Ruolo a bordo | Cluster | Bitat | Capitale | Origine del nome della capitale |
+|---|---|---|---|---|---|
+| Aldrin | navigazione, lucido | Aldren | Eridu | **Trankyl** | Mare della Tranquillità, dove atterrò l'Eagle dell'Apollo 11 |
+| Lucy | gestazione | Lusi | Uruk | Adar | Hadar, in Etiopia, dove fu trovato lo scheletro di Lucy |
+| Mendel | biologia sintetica | Mendell | Ur | Brenn | Brno, la città di Mendel |
+| Linnaeus | ecosistema | Linne | Jeriko | Ypsal | Uppsala, la città di Linneo |
+| Montessori | educazione | Montesor | Mennef | Kiaval | Chiaravalle, città natale di Maria Montessori |
+| Collins | archivio | Collin | Knos | Lumbya | Columbia, il modulo di comando dell'Apollo 11 pilotato da Collins |
+| Curie | energia | Curi | Catal | Polon | il polonio, scoperto da Marie Curie |
+| Hypatia | cultura | Patia | Moenda | Andrya | Alessandria, la città di Ipazia |
+
+- I nomi dei Bitat vengono da città antichissime: Eridu, Uruk, Ur, Gerico, Menfi, Cnosso, Çatalhöyük, Mohenjo-daro.
+- **Eridu** è il Bitat principale: **Trankyl** è la capitale del pianeta e la sede della federazione.
 
 ### Il Capitano Helios
 - Il nome è il Sole della mitologia greca: il Capitano porta il nome della stella che stanno abbandonando.
@@ -189,10 +211,39 @@ Il **prologo**, il diario di bordo di un marinaio della Helios Delta, è ambient
 ### I Coryani
 - Abitanti di **Corya**. Il pianeta risuona con **Kore**, il nome greco di Persefone: la fanciulla che risale dagli inferi e riporta la primavera.
 - Il sistema binario è ribattezzato **Solaria**, dal nome del Sole degli antenati. *(Risonanze: Solaria di Asimov, pianeta di umani isolati serviti dai robot; Solaris di Lem.)*
-- **Calendario:** l'anno zero è la **prima purificazione**. *(Da decidere il nome dell'era, per esempio "dalla Rinascita".)*
+- **Calendario:** l'anno zero è la **prima purificazione**. L'era si chiama **dalla Rinascita (d.R.)**. La festa dei mille anni è il **Millenario**, celebrato a Trankyl.
 - La città nave è diventata un **mito**: *(proposto)* i Coryani ripetono lo schema dei Sintyr con gli umani, costruendo la propria identità attorno a un'origine perduta e incompresa.
 - I Sintyr, a malincuore, accettano che l'umanità non possa agire come loro e debba andare per la sua strada. **Non tutti sono d'accordo**: i contrari hanno visto un viaggio nell'ignoto portare corruzione e morte, l'entità nascondersi nella tecnologia incompresa, e la città nave uccidere alcuni di loro.
 - Intorno all'anno 1000 esiste una **federazione Solaria**, che riunisce più mondi, con dispute territoriali tra loro. *(Proposto: i mondi del sistema binario, pianeti attorno a entrambe le stelle.)* La nuova umanità non è un'utopia: è libera, anche di essere meschina.
+
+### Geografia politica
+- Corya ha **un solo continente**, con fiumi, laghi, montagne e pianure. Non si divide in continenti ma in **regioni per territorio**.
+- **Bitat:** una regione con più città e una capitale, sede del suo Cluster. La parola viene da *habitat* (Habitat → Abitat → Bitat): all'inizio era il rifugio, poi è diventata la regione.
+- All'inizio i Bitat sono **otto**, uno per fondatore; poi crescono e si moltiplicano con la popolazione.
+- Il nome di un Bitat **non coincide mai** con quello del suo Cluster.
+- Le **capitali sono nei luoghi più freddi** del loro Bitat, sugli altopiani: i fondatori pensavano meglio al freddo. Trankyl è su un altopiano sopra le Valli di Eridu. Per i Coryani è un mistero d'infanzia: *«Perché lassù pensavano meglio»*.
+- **Le Terre Vuote:** a sud-est, oltre i confini di Catal, una regione dove nessun Cluster ha mai posto un confine. Sulle carte sono una macchia bianca; le leggende dicono che lì *cadde la prima luce*. *(Da decidere: cosa c'è davvero, per esempio il luogo del dispositivo o dei rifugi della prima parte.)*
+
+### Cluster
+- Le famiglie sono organizzate in **Cluster**, come le *gentes* romane: il **cognome** indica il Cluster. Esempio: Nill **Aldren**, del Cluster di Aldrin.
+- I Cluster portano i nomi degli otto fondatori, deformati dalla lingua coryana.
+
+### La lingua coryana
+- Le parole si **accorciano**.
+- La **H iniziale cade** (Hadar → Adar, Habitat → Bitat).
+- I suoni **c dura, ch e qu diventano K** (Tranquillità → Trankyl, Gerico → Jeriko).
+- La **Y** è frequente (Uppsala → Ypsal, Columbia → Lumbya).
+- Le parole finiscono **in consonante** oppure **in -a / -ya**.
+
+### Skrib
+- Sistema di bordo che trascrive i registri vocali. È un **sistema limitato, non una mente**: registra, mette in pausa, cancella su richiesta.
+- *(Proposto)* Per legge su Corya solo i Sintyr possono essere menti: nessuna IA digitale può diventarlo. È l'eredità della paura dell'entità, nascosta nella tecnologia incompresa.
+
+### La missione di Roa (anno 1000 d.R.)
+- **Roa:** una luna di ghiaccio sporco ai confini del sistema, contesa da due mondi vicini da prima che Nill nascesse. *(Proposto: è una luna del gigante gassoso Ade.)*
+- La **Helios Delta** porta a Roa il **Legato**, delegato del governo centrale della federazione, con due segretari.
+- A bordo: 22 membri d'equipaggio, il comandante, il nostromo, il Legato e i segretari, e **Talos**, il Sintyr di bordo.
+- La nave spinge per metà viaggio e frena per l'altra metà: a bordo c'è sempre una gravità leggera.
 
 ---
 
@@ -348,14 +399,27 @@ Il **prologo**, il diario di bordo di un marinaio della Helios Delta, è ambient
 - Romanzo in **brossura** (copertina flessibile), formato standard 14 × 21 cm.
 - **400 pagine circa, al massimo 450.**
 - Una pagina stampata contiene circa 2.100 battute (~350 parole).
+- Titolo: **Còrya – Cronache della luce lontana.**
 - Obiettivo: **~800.000–900.000 battute**, ~445–500 cartelle editoriali (1.800 battute), ~130.000–145.000 parole. Circa 25–30 pagine sono non testo (frontespizio, indice, pagine bianche, apparati).
+
+### Copertina
+- **Scena:** l'Eagle ancorata alla stazione nel buio della Nube di Oort, poco prima della partenza. Il Sole è un **solo punto di luce** giallo-arancio in alto, l'unico colore caldo. Cielo nero realistico con la Via Lattea tenue, senza nebulose.
+- La stazione, in basso a sinistra, è immensa e quasi spenta; i bracci d'attracco danno la scala.
+- Spazio libero in alto per il titolo e in basso per il nome dell'autore. Titolo e nome si aggiungono dopo, non dall'IA.
+- Immagine generata con ChatGPT dopo cinque tentativi. Errori da evitare: pannelli solari, nave che sembra un rottame o una caldaia steampunk, forme troppo astratte e sottili, troppe luci.
+- Per EFP serve una versione larga circa 500 pixel e sotto i 300 KB.
+
+### Pubblicazione online *(da decidere)*
+- **EFP** (efpfanfic.net): ha una sezione **Originali** con la categoria **Fantascienza**; pubblicazione a capitoli; i diritti restano all'autore, che può cancellare la storia; rating obbligatorio. Le storie lasciate incompiute a lungo possono essere rimosse.
+- **manga.it**: ha la categoria "Originali (inventate)".
+- Consiglio: partire solo con un buon margine di capitoli già scritti (idealmente tutta la Parte 1). Pubblicare online può far perdere lo stato di "inedito" per editori e concorsi.
 
 ### Divisione
 
 | Sezione | Contenuto | Capitoli | Pagine | Parole (circa) |
 |---|---|---|---|---|
 | Pagine iniziali | Frontespizio, dedica, indice | — | 6 | — |
-| **Prologo** | Diario di bordo di un marinaio della Helios Delta (anno ~1000) | 1 | 6–10 | 2.000–3.500 |
+| **Prologo** | Registro vocale di Nill Aldren, marinaio della Helios Delta (anno 1000 d.R.) | 1 | 6–10 | 2.000–3.500 |
 | **Parte prima** | Il viaggio dal Sole a Corya, fino alla prima purificazione | 13 | ~130 | ~45.000 |
 | **Parte seconda** | La nuova umanità e il viaggio della Helios Prime (anno ~500) | 12 | ~120 | ~42.000 |
 | **Parte terza** | Il ritorno su Corya dopo il salto temporale (anno ~800), fino alla seconda purificazione | 12 | ~120 | ~42.000 |
@@ -418,11 +482,30 @@ Il tempo diventa sempre più protagonista.
 - *(Proposto)* La data della voce di diario usa il calendario Coryano (per esempio *"Anno 1004 dalla Rinascita"*): il lettore la prende per un calendario qualsiasi.
 - *(Proposto)* Il diario suona umano, familiare, persino un po' antico: è l'unico testo scritto da un essere umano prima della seconda parte.
 - *(Proposto)* Dettagli del Sintyr che il lettore capirà dopo: un compartimento freddo, una parlata lenta, un modo strano di misurare il tempo.
-- *(Da decidere)* Il marinaio è una delle due persone dell'epilogo? Si può farlo riconoscere da un dettaglio.
+- Il marinaio è **Nill Aldren**, ed è una delle due persone dell'epilogo, insieme a **Valen**.
+
+### Il prologo come è stato scritto
+- È il **registro vocale personale** di Nill Aldren, marinaio di seconda classe della Helios Delta, trascritto da **Skrib**. Le intestazioni riportano nome, grado, nave, data (*Anno 1000 d.R. · Giorno 3 di navigazione*) e la nota *Trascrizione automatica: Skrib, sistema di bordo*.
+- **Tre voci:**
+  1. **Giorno 3.** La cuccetta, il fischio dei radiatori, la missione di Roa, il Legato, Valen, i 22 di equipaggio, Talos visto solo di spalle.
+  2. **Giorno 9.** Il ricordo del **Millenario** a Trankyl con Valen, in tuta di bordo (*«la Delta porta il Nome»*). Il monumento di pietra scura e la targa:
+     *AI PADRI CHE VENNERO DAL FREDDO*
+     *E AI FIGLI CHE PARTIRONO PER NON TORNARE*
+     Poi *«E poi, mentre eravamo lì, è...»* e la nota **[Cancellati 38 secondi su richiesta dell'utente]**: è l'apparizione della città nave, che il lettore vedrà solo nell'epilogo. Seguono le leggende, con errori voluti: i Padri erano dodici (erano otto), il Capitano bruciò nella luce, la Grande Nave del Cielo, i Figli che tornarono. Le Terre Vuote oltre Catal. Chiude con *«Fino a qualche settimana fa avrei detto che sono solo storie»*.
+  3. **Giorno 14, notte.** Nill sente dei passi e mette in pausa Skrib. Da lì il testo diventa una **scena narrata in prima persona** da Nill. Incontra Talos, che sembra fatto della pietra scura del monumento. Vanno nella cella fredda, dove Talos alza la temperatura per lui. Talos dice: *«Le conosco. Ma non le ricordo. Un ricordo è qualcosa che si è vissuto. Quello che ho io mi è stato affidato.»* Quando Nill gli chiede se i Padri erano dodici, risponde solo *«No»*. Sul Capitano tace. Poi si siede accanto a Nill e chiude il prologo: *«Io non ti racconterò di leggende, ma di ciò che è stato. E partirò dal freddo. Tutto parte dal freddo.»*
+- **Stile:** immersivo, da romanzo, mai teatrale. Dialoghi soprattutto in discorso indiretto, poche battute dirette.
+- Il prologo non nomina mai Corya: il nome compare solo nel titolo del libro.
+
+### La cornice: Talos narratore
+- Talos è il **presunto narratore di tutto il romanzo**. Il prologo passa dalla trascrizione alla narrazione; l'epilogo farà il percorso inverso, dalla narrazione alla trascrizione.
+- Il sottotitolo *Cronache della luce lontana* annuncia proprio questo: una cronaca, *ciò che è stato*, raccontata da chi l'ha ricevuto in affidamento.
+- Giustifica il fatto 82: i nuovi Sintyr conservano la memoria dei fatti antichi come conoscenza ereditata.
+- *(Proposto)* **Chiusura dell'epilogo:** l'ultima registrazione di Nill, settimane dopo, vicino a Roa. Talos finisce il suo racconto (*«Il resto l'hai visto tu. Raccontalo tu.»*) e Nill racconta finalmente i 38 secondi cancellati: il Millenario, la città nave, la voce. Si chiude con *[Fine registrazione]*.
+- *(Proposto)* Tra una parte e l'altra, una riga di Skrib, per esempio *[Giorno 31 di navigazione · Talos riprende il racconto]*.
 
 ### Epilogo
 - **Anniversario dei mille anni dalla prima purificazione**, circa 200 anni dopo la seconda.
-- **Ultima immagine:** due persone con una tuta con la scritta **Helios Delta** davanti a un monumento. Il lettore riconosce il nome del prologo e lo rilegge con occhi nuovi.
+- **Ultima immagine:** due persone con una tuta con la scritta **Helios Delta** davanti a un monumento: sono **Nill e Valen**, al Millenario di Trankyl, poche settimane prima della partenza per Roa. Il lettore riconosce il nome del prologo e lo rilegge con occhi nuovi.
 - La città nave **ricompare**; un segnale ricevuto ovunque, in lingua Coryana, dice: *«Siete una razza coraggiosa, e forse un giorno sarete per il prossimo universo quello che noi siamo stati per questo.»* Poi la città nave scompare.
 - **Il significato:** il ciclo non è più tra generazioni o tra specie, ma tra universi. I Coryani ricordano partendo, non venerando restando fermi. La frase è un augurio, ma contiene un'ombra: una civiltà che attraversa gli eoni può diventare simbionte, come i Ky'lar, o parassita, come l'entità.
 
@@ -440,8 +523,8 @@ Il tempo diventa sempre più protagonista.
 7. **Miliardi di anni di immobilità.** Il Sole diventa una subgigante; le stazioni muoiono; ne resta una, a ~10.000 UA.
 8. **Costruzione della Eagle**, seguendo i progetti dell'archivio e con i metalli delle stazioni morte. Le parti mancanti sono eretiche.
 
-### Prologo (anno ~1000)
-- Il diario del marinaio della Helios Delta.
+### Prologo (anno 1000 d.R.)
+- Il registro vocale di Nill Aldren sulla Helios Delta, in viaggio verso Roa, poche settimane dopo il Millenario. In ordine di tempo il prologo viene **dopo** l'epilogo.
 
 ### Parte prima (anno ~ −1 → 0)
 
@@ -499,7 +582,7 @@ Il tempo diventa sempre più protagonista.
 - Nasce la federazione Solaria.
 
 ### Epilogo (anno 1000)
-37. Anniversario dei mille anni dalla prima purificazione. Due persone con la tuta della Helios Delta davanti a un monumento.
+37. Il Millenario a Trankyl. Nill e Valen, con la tuta della Helios Delta, davanti al monumento.
 38. La città nave ricompare, parla all'umanità e scompare.
 
 ### La terza parte specchio della prima
@@ -579,15 +662,17 @@ Il tempo diventa sempre più protagonista.
 ## 21. Decisioni ancora aperte
 
 ### Da decidere prima di iniziare a scrivere
-**Per il prologo**
-- Nome e ruolo del marinaio, e del nuovo Sintyr con cui parla.
-- Il nome del calendario Coryano (per esempio "dalla Rinascita").
-- Destinazione e tipo di disputa.
-- Il marinaio è una delle due persone dell'epilogo?
+**Per la cornice**
+- Confermare la chiusura dell'epilogo (Talos finisce, Nill racconta i 38 secondi) e le righe di Skrib tra le parti.
+- Talos porta il nome di un lucido morto nella prima parte?
+- Persona e punto di vista del racconto di Talos.
+- Cosa c'è davvero nelle Terre Vuote.
+- Roa è una luna del gigante gassoso Ade?
 
 **Per la prima parte (e per lo stile del prologo)**
-- **Genere grammaticale dei Sintyr** in italiano: maschile convenzionale, genere scelto da ciascuno, o forma neutra inventata. Riguarda anche Helios.
-- Nomi dell'equipaggio: almeno 4–5 principali (punti di vista, lucidi, corrotti oltre a Isaak).
+- **Genere grammaticale dei Sintyr** in italiano: maschile convenzionale, genere scelto da ciascuno, o forma neutra inventata. Riguarda anche Helios. *(Il prologo usa il maschile per Talos.)*
+- Nomi dell'equipaggio: gli otto fondatori sono decisi; mancano i nomi degli altri due morti oltre a Isaak (e Talos, se confermato).
+- Se la cupola di prua dell'Eagle è lo scudo di ghiaccio o un'altra struttura.
 - Punto di vista della prima parte. *(Proposto: terza persona limitata su pochi Sintyr; uno di loro corrotto senza saperlo.)*
 - Tempo verbale (passato remoto o presente) e dialoghi (caporali o trattini). Il diario può avere un tempo diverso.
 - Quanti salti fa davvero la Eagle prima di arrivare, e dopo quale salto i lucidi si accorgono che qualcosa non va.
@@ -610,7 +695,6 @@ Il tempo diventa sempre più protagonista.
 - Chi è Helios (lignaggio, posizione)?
 - Il comando costa usura fisica al Capitano?
 - Che ruolo ha Isaak a bordo? Sa di essere corrotto? Qualcuno lo segue per fede?
-- Quanti Sintyr sopravvivono alla prima purificazione, e chi sono?
 - In che stato escono l'archivio e la Eagle dopo l'onda?
 
 **Entità**
@@ -772,7 +856,32 @@ Il tempo diventa sempre più protagonista.
 125. *(Proposto)* I miglioramenti comprendono il calcolo reversibile, che permette di pensare al caldo vicino agli umani, e la protezione dal contagio
 126. Nessun antico Sintyr sopravvive alla seconda purificazione
 127. I nuovi Sintyr convivono con gli umani
+128. Il titolo del romanzo è **Còrya – Cronache della luce lontana**, con l'accento sulla prima sillaba. La nave resta l'Eagle.
+129. Il nome Eagle indica lo scopo della nave, non la sua forma
+130. L'Eagle è una nave massiccia, con una grande cupola a prua, un anello FTL a metà scafo, ampi radiatori e motori spenti; non ha pannelli solari
+131. Le famiglie coryane sono organizzate in Cluster, come le gentes romane: il cognome indica il Cluster
+132. Sopravvivono otto Sintyr dell'equipaggio, i fondatori: Aldrin, Lucy, Mendel, Linnaeus, Montessori, Collins, Curie, Hypatia
+133. Ogni fondatore dà il nome a un Cluster: Aldren, Lusi, Mendell, Linne, Montesor, Collin, Curi, Patia
+134. Corya ha un solo continente, diviso in regioni per territorio chiamate Bitat (da habitat)
+135. All'inizio i Bitat sono otto, uno per fondatore: Eridu, Uruk, Ur, Jeriko, Mennef, Knos, Catal, Moenda
+136. Un Bitat comprende più città e ha una capitale, sede del suo Cluster. Il nome di un Bitat non coincide mai con quello del suo Cluster.
+137. Le capitali sono Trankyl, Adar, Brenn, Ypsal, Kiaval, Lumbya, Polon, Andrya
+138. Eridu è il Bitat principale: Trankyl è la capitale del pianeta e la sede della federazione
+139. Le capitali sono nei luoghi più freddi dei loro Bitat, perché i fondatori pensavano meglio al freddo
+140. A sud-est, oltre i confini di Catal, ci sono le Terre Vuote, dove nessun Cluster ha mai posto un confine
+141. La lingua coryana accorcia le parole, fa cadere la H iniziale, trasforma c dura, ch e qu in K, usa spesso la Y, e chiude le parole in consonante o in -a / -ya
+142. Il calendario coryano conta gli anni dalla Rinascita (d.R.); la festa dei mille anni è il Millenario
+143. Skrib è il sistema di trascrizione di bordo: un sistema limitato, non una mente
+144. Il marinaio del prologo è Nill Aldren, marinaio di seconda classe della Helios Delta, nato nelle Valli del Bitat di Eridu
+145. Valen è il compagno di bordo di Nill. Nill e Valen sono le due persone in tuta davanti al monumento nell'epilogo.
+146. La Helios Delta porta a Roa il Legato del governo centrale della federazione. Roa è una luna di ghiaccio ai confini del sistema, contesa da due mondi vicini.
+147. A bordo della Helios Delta ci sono 22 membri d'equipaggio, il Legato, due segretari e il Sintyr Talos
+148. Sul monumento di Trankyl c'è una targa antica: «Ai Padri che vennero dal freddo / e ai figli che partirono per non tornare»
+149. Nill era presente al Millenario quando la città nave è apparsa; nel prologo il racconto è cancellato (38 secondi)
+150. Le leggende raccontate nel prologo contengono errori voluti rispetto alla storia vera
+151. Talos è il Sintyr del prologo e il presunto narratore di tutto il romanzo. Chiude il prologo con: «Io non ti racconterò di leggende, ma di ciò che è stato. E partirò dal freddo. Tutto parte dal freddo.»
+152. Il prologo segue l'epilogo di poche settimane: il romanzo si chiude dove il racconto di Talos comincia
 
 ---
 
-*Per continuare: caricare questo file nelle conoscenze di un progetto su claude.ai e ripartire dalle decisioni aperte (sezione 21) o dal prologo.*
+*Per continuare: caricare questo file nelle conoscenze di un progetto su claude.ai e ripartire dalle decisioni aperte (sezione 21). Il prologo è nel file prologo-bozza.md.*
