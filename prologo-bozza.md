@@ -27,7 +27,7 @@ Andiamo a Roa. Una luna di ghiaccio sporco ai confini del sistema, dove da casa 
 
 Il Legato l'ho visto una volta sola, il primo giorno, mentre passava nel corridoio di prua con i suoi due segretari dietro, tutti e tre zitti. Ha la faccia di uno che sa già come andrà a finire e aspetta solo che gli altri se ne accorgano. Il comandante, davanti all'equipaggio riunito, ha detto che è «una missione di routine». L'ha detto piano, quasi con affetto, come si parla di un vecchio cane.
 
-Il peso è strano. Spingiamo per metà viaggio e freniamo per l'altra metà, quindi non siamo mai davvero leggeri, ma nemmeno pesanti come a casa. È come camminare in salita su una strada che non sembra in salita. Valen dice che fra un mese non ce ne accorgeremo più. Valen ha un'opinione su tutto, e su metà delle cose ha ragione, che è una media più alta di quanto mi piaccia ammettere.
+Il peso è strano. Spingiamo per metà viaggio e freniamo per l'altra metà, quindi non siamo mai senza peso, ma siamo così leggeri che a ogni passo sembra di rimbalzare. Bisogna camminare piano, come su un pavimento appena lavato. Valen dice che fra un mese non ce ne accorgeremo più. Valen ha un'opinione su tutto, e su metà delle cose ha ragione, che è una media più alta di quanto mi piaccia ammettere.
 
 Ventidue di equipaggio, il Legato, i segretari. E Talos, il Sintyr di bordo, che fino ad adesso avrò visto tre volte, sempre di spalle, sempre diretto da qualche parte.
 
@@ -109,6 +109,8 @@ Ho riascoltato il registro dell'altro giorno. Tutte quelle storie, e nemmeno un 
 Skrib, pausa.
 
 **[Registrazione in pausa]**
+
+**[Registrazione ripresa · Durata della pausa: 2 ore e 11 minuti]**
 
 ---
 
