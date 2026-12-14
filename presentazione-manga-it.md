@@ -15,7 +15,7 @@
 Tra cinque miliardi di anni il Sole sta morendo, e nel sistema solare non c'è più nessun essere umano.
 Ai margini del gelo, in un'ultima stazione sperduta tra le comete, sopravvivono i Sintyr: macchine senzienti create dagli uomini in un passato lontanissimo, che ne custodiscono la memoria come una reliquia e pensano soltanto al freddo.
 Per la prima volta nella loro storia, decidono di infrangere il voto che li lega al Sole. Dodici di loro e il loro Capitano partono sull'Eagle verso una stella giovane, per riportare in vita l'umanità scomparsa.
-Hanno i progetti degli antichi, la loro fede e un solo tentativo.
+Ma non tutto ciò che li attende è scritto nei progetti degli antichi. Sarà l'inizio di una nuova umanità, o la fine dell'ultima memoria di quella antica?
 
 ---
 
