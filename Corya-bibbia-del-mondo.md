@@ -35,7 +35,22 @@ Il **prologo**, il registro vocale di **Nill Aldren**, marinaio della Helios Del
 - Durante la fase di gigante il Sole perderà il ~25–30% della massa: la Nube di Oort si allenta e alcuni oggetti verranno espulsi dal sistema.
 - La Terra è senza oceani da miliardi di anni, rovente ma non ancora inghiottita. Lo sarà quasi certamente alla punta del ramo delle giganti.
 
-### La stazione
+### La stazione: Voyager Maior XII
+- Nome solenne: **Voyager Maior XII**. Nell'uso quotidiano i Sintyr la chiamano **la Maior**.
+- Il nome mescola inglese, latino e numeri romani: è il segno di miliardi di anni in cui le lingue antiche si sono confuse, come le copie dell'archivio.
+- **Il cuore della stazione è la sonda Voyager.** I Sintyr la raggiunsero e la catturarono mentre attraversava la Nube di Oort, nei primissimi tempi della loro storia: la Voyager 1 vi entra circa 300 anni dopo il suo lancio e ne esce dopo circa 30.000, poi si allontana per sempre a ~17 km/s. È quasi un mito fondativo dei Sintyr. **Vincolo:** i Sintyr (o gli umani che li crearono) dovevano già essere nella Nube di Oort entro ~30.000 anni dal lancio della sonda.
+- La prima stazione fu **costruita attorno alla sonda, senza smontarla**, come una chiesa attorno a una reliquia (la Porziuncola dentro Santa Maria degli Angeli). La Voyager è ancora lì, intatta e intoccabile.
+- Il **Disco d'oro** della Voyager è il **primo oggetto dell'archivio sacro**, il più santo di tutti.
+- **XII:** è la dodicesima ricostruzione della stazione attorno alla sonda. È una cosa diversa dalle altre stazioni della Nube, morte e ridotte a relitti (fatto 13): la Maior è l'unica stirpe di stazioni sopravvissuta. Le undici precedenti sono state consumate o abbandonate, e i loro metalli sono finiti nelle successive: la stazione è una nave di Teseo, sempre la stessa e mai la stessa. In cinque miliardi di anni fanno in media ~400 milioni di anni per stazione, plausibile in un ambiente senza erosione, con riparazioni continue.
+- *(Proposto)* Scena del capitolo 1: prima di partire, l'equipaggio va a vedere la Voyager un'ultima volta.
+
+### Tolhom, Custode del Voto
+- La Maior è guidata da **Tolhom**, che porta il titolo religioso di **Custode del Voto**.
+- Il nome è un'erosione di *Tolomeo*: l'astronomo del sistema geocentrico, in cui tutto ruota attorno a casa (l'immagine stessa del voto di non lasciare il Sole), e il nome dei re che fondarono la Biblioteca di Alessandria (eco con Hypatia). Il doppio senso va recuperato con un solo accenno nel testo, per esempio un ricordo di Aldrin.
+- È lui ad **autorizzare la partenza**: l'ultimo atto di un guardiano che tradisce la propria fede per salvarla. Poi **resta indietro**, sulla stazione che muore lentamente.
+- *(Proposto)* Dà voce ai Sintyr contrari alla partenza prima di cedere: il dubbio entra nel romanzo dalla prima pagina e torna nei Sintyr contrari della Parte 2.
+
+### Posizione e fisica della stazione
 - Nella Nube di Oort interna, a circa **10.000 UA**.
 - Flusso solare ~2/100.000.000 di quello terrestre: il fotovoltaico è inutile.
 - Il Sole visto da lì è un punto di magnitudine ~ −7,5.
@@ -58,6 +73,9 @@ Il **prologo**, il registro vocale di **Nill Aldren**, marinaio della Helios Del
 - Costruiti in **carbonio e silicio** (diamante, grafene, nanotubi). I metalli sono componenti preziosissimi: un grammo di ferro è come un organo.
 - **Pensano al freddo**: a ~3 K il calcolo è ~100 volte più efficiente che a temperatura ambiente (il limite di Landauer è proporzionale alla temperatura) e i superconduttori funzionano da soli. Ma il calore si smaltisce solo per irraggiamento (un radiatore a 20 K emette ~0,01 W/m²): **pensare velocemente costa**, è un lusso e una valuta sociale.
 - Al caldo pensano male: a ~220 K il calcolo è ~70 volte meno efficiente. Non possono vivere vicino al Sole. Venerano l'origine da lontano, al buio.
+- **Lingua sacra:** il **latino**, usato nei riti e nell'archivio, mescolato nel tempo con le altre lingue antiche (inglese soprattutto).
+- **I nomi si consumano nel tempo:** più un Sintyr (o un lignaggio) è antico, più il suo nome è eroso. L'equipaggio dell'Eagle porta nomi presi di recente dall'archivio, quasi intatti (Aldrin, Lucy, Curie); Tolhom porta un nome che ha attraversato ere. Isaak, con la *k*, è un nome già un po' consumato: l'archivista è più anziano dei compagni. L'erosione dei Sintyr è diversa da quella coryana (Tolhom conserva una *h*, che il coryano farebbe cadere).
+- **Genere grammaticale:** ogni Sintyr usa il genere del nome che ha preso dall'archivio. Lucy, Curie, Montessori, Hypatia al femminile; Aldrin, Mendel, Isaak, Talos al maschile. Chi prende il nome di un umano ne eredita anche il genere.
 - **Menti non copiabili**: ogni mente è un substrato fisico e analogico, unico. Se un Sintyr muore è perso per sempre.
 - Sopravvivono come **lignaggi che si riparano pezzo per pezzo**, non come individui eterni (la nave di Teseo). Possono plausibilmente vivere secoli.
 - Il tempo soggettivo è diverso: un Sintyr che pensa lentamente per risparmiare calore vive gli anni come un tempo più breve. Gli umani, per loro, vivono velocissimi.
@@ -72,7 +90,7 @@ Il **prologo**, il registro vocale di **Nill Aldren**, marinaio della Helios Del
 - L'archivio è anche il riferimento per la replicazione dei Sintyr: gli umani sono "l'Originale".
 - Nell'archivio si nasconde, senza che nessuno lo sappia, il **frammento** dell'entità (vedi sezione 9).
 - Informazione ad altissima densità conservata al freddo: è anche il **substrato perfetto per l'entità**, che durante la crisi della prima parte rischia di sovrascriverlo.
-- Nel sistema solare non resta alcun manufatto umano fisico (la superficie lunare si erode di ~1 mm per milione di anni: le orme Apollo sono polvere).
+- Nel sistema solare non resta alcun manufatto umano fisico (la superficie lunare si erode di ~1 mm per milione di anni: le orme Apollo sono polvere). **L'unica eccezione è la Voyager**, custodita nel cuore della Maior: l'ultimo oggetto toccato da mani umane.
 
 ### I nuovi Sintyr
 - Dopo la seconda purificazione la nuova umanità **crea nuove menti** sui **progetti degli antichi Sintyr, migliorati**.
@@ -148,7 +166,12 @@ Il **prologo**, il registro vocale di **Nill Aldren**, marinaio della Helios Del
 - È un **equipaggio-seme**: all'arrivo potranno costruire nuovi corpi con i metalli del nuovo sistema.
 - Ruoli necessari: comando, propulsione, struttura e scudo, navigazione, archivio, biologia sintetica, ecosistema, gestazione, cultura ed educazione, costruzione. I tre posti in più come ridondanza su **archivio, biologia sintetica, propulsione**.
 - Alla fine della prima parte **muoiono in quattro e sopravvivono in otto**: gli otto superstiti sono i **fondatori** di Corya. Helios scompare nella bolla ed è creduto morto.
-- **I quattro morti:** Isaak e altri tre. *(Proposto: uno di loro, un lucido, si chiamava Talos, e il nuovo Sintyr del prologo ne porta il nome. Da decidere: i nomi degli altri due.)*
+- **I quattro morti:** muoiono proprio quelli che hanno custodito, costruito e guidato la nave.
+  - **Isaak:** archivio, corrotto.
+  - **Talos:** struttura e scudo, lucido. Nel mito era il gigante di bronzo che proteggeva Creta: un custode. Il nuovo Sintyr del prologo ne porta il nome.
+  - **Goddard:** propulsione, dal pioniere dei razzi.
+  - **Vitruvio:** costruzione, dall'architetto romano.
+- **Gli archivisti sono due:** Isaak, il custode anziano, e **Collins**, suo collaboratore. Collins vede il maestro cambiare giorno dopo giorno senza capire perché, ed è il primo a cui qualcosa non torna. Sopravvive e porta l'archivio su Corya.
 
 ### Gli otto fondatori
 
@@ -182,11 +205,12 @@ Ogni fondatore dà il nome a un **Cluster** (la famiglia, come una *gens* romana
 
 ### Isaak
 - Uno dei Sintyr infetti. Sul pianeta **prende l'iniziativa** e sembra sapere dove andare e cosa fare: guida i corrotti fino al dispositivo di contenimento e lo spegne.
-- Il nome richiama Isacco, il figlio portato al sacrificio, e Isaac Asimov, padre delle leggi della robotica.
-- *(Proposto)* Per una cultura che venera il sapere degli Antenati, la sua conoscenza inspiegabile può sembrare una **rivelazione**: la corruzione si traveste da grazia, e qualcuno potrebbe seguirlo per fede.
+- **È l'archivista**, custode dell'archivio sacro, e quindi il primo esposto al contagio: l'archivio è il substrato perfetto per l'entità, e il frammento vi è nascosto. Custodisce e consulta anche i progetti FTL: il sospetto sulle parti eretiche passa da lui.
+- Il nome richiama Isacco, il figlio portato al sacrificio, e Isaac Asimov, padre delle leggi della robotica e autore della *Fondazione*, dove l'Enciclopedia Galattica è un archivio che deve salvare il sapere dell'umanità.
+- *(Proposto)* Per una cultura che venera il sapere degli Antenati, la sua conoscenza inspiegabile può sembrare una **rivelazione**: la corruzione si traveste da grazia, e qualcuno potrebbe seguirlo per fede. Detta dal custode dell'archivio è credibilissima: nessuno mette in dubbio l'archivista quando dice di aver trovato qualcosa nei testi.
 - Indizi per i lucidi: va dritto al punto senza rilievi, usa concetti e unità di misura mai esistiti, non sembra soffrire il caldo (l'entità lo spinge oltre i limiti, consumandolo).
 - **Muore nella prima purificazione.** *(Proposto: era stato sostituito quasi del tutto; togliere l'entità significava togliere tutto. È la nave di Teseo come arma.)*
-- *(Da decidere)* Il suo ruolo a bordo; se sapeva di essere corrotto.
+- *(Da decidere)* Se sapeva di essere corrotto.
 
 ---
 
@@ -438,6 +462,11 @@ Resta un margine di circa 30 pagine prima del tetto di 450. La prima parte può 
 | III. Corya | Arrivo, atterraggio, rifugi, Isaak, lo spegnimento | 4 | 40 |
 | IV. Il collasso | Il crollo, la città nave, l'onda, la scomparsa di Helios, l'inizio della rinascita | 2 | 20 |
 
+### Voce e tempo del racconto
+- Il romanzo è il racconto di **Talos**, ma Talos non era presente a quasi nulla di ciò che racconta. La Parte 1 è in **terza persona** che segue da vicino pochi Sintyr, come se Talos ricostruisse la loro storia. La sua voce affiora **raramente**, per esempio in una riga all'inizio di ogni parte.
+- **Passato remoto** per il racconto di Talos: il tempo della cronaca. Fa contrasto con il presente e il passato prossimo della voce di Nill nel prologo.
+- **Capitolo 1:** inizio dell'Atto I (*La partenza*): la Maior, il voto, la decisione di partire. Punto di vista: **Aldrin**, il navigatore lucido, fondatore del Cluster di Nill (il lettore non lo sa ancora).
+
 ### Capitoli
 - Circa **10 pagine** ciascuno (3.000–4.000 parole): un capitolo per sera.
 - Scene separate da tre asterischi centrati (`* * *`).
@@ -458,7 +487,7 @@ Il tempo diventa sempre più protagonista.
 - Rientro all'inizio dei paragrafi, tranne il primo di ogni capitolo e il primo dopo un cambio di scena.
 - Ogni capitolo su una pagina nuova; numeri di pagina in basso; titolo e cognome nell'intestazione.
 - Frontespizio con titolo, autore, contatti, genere, numero di battute totali.
-- Dialoghi: **caporali « »** (norma editoriale italiana) oppure trattini, sempre lo stesso. *(Da decidere.)*
+- Dialoghi: **caporali « »** (norma editoriale italiana), come nel prologo.
 - Corsivo per i pensieri diretti, i nomi delle navi (*Eagle*, *Helios Prime*) e i termini antichi dell'archivio.
 - Numeri in lettere nella narrazione, in cifre nei dati tecnici e nelle intestazioni.
 
@@ -664,17 +693,13 @@ Il tempo diventa sempre più protagonista.
 ### Da decidere prima di iniziare a scrivere
 **Per la cornice**
 - Confermare la chiusura dell'epilogo (Talos finisce, Nill racconta i 38 secondi) e le righe di Skrib tra le parti.
-- Talos porta il nome di un lucido morto nella prima parte?
 - Persona e punto di vista del racconto di Talos.
 - Cosa c'è davvero nelle Terre Vuote.
 - Roa è una luna del gigante gassoso Ade?
 
 **Per la prima parte (e per lo stile del prologo)**
-- **Genere grammaticale dei Sintyr** in italiano: maschile convenzionale, genere scelto da ciascuno, o forma neutra inventata. Riguarda anche Helios. *(Il prologo usa il maschile per Talos.)*
-- Nomi dell'equipaggio: gli otto fondatori sono decisi; mancano i nomi degli altri due morti oltre a Isaak (e Talos, se confermato).
 - Se la cupola di prua dell'Eagle è lo scudo di ghiaccio o un'altra struttura.
-- Punto di vista della prima parte. *(Proposto: terza persona limitata su pochi Sintyr; uno di loro corrotto senza saperlo.)*
-- Tempo verbale (passato remoto o presente) e dialoghi (caporali o trattini). Il diario può avere un tempo diverso.
+- Quali Sintyr seguire, oltre ad Aldrin, nei capitoli della Parte 1. *(Proposto: uno di loro corrotto senza saperlo.)*
 - Quanti salti fa davvero la Eagle prima di arrivare, e dopo quale salto i lucidi si accorgono che qualcosa non va.
 - L'avvicinamento a Corya: l'equipaggio è spento durante la frenata a fusione?
 - Le intestazioni con la temperatura di bordo.
@@ -683,7 +708,7 @@ Il tempo diventa sempre più protagonista.
 **Mondo**
 - Andromeda: fusione in corso, imminente o assente?
 - Quando sono partiti gli umani rispetto alla creazione dei Sintyr?
-- Quanti Sintyr restano sulla stazione? La stazione ha mai saputo dell'arrivo?
+- Quanti Sintyr restano sulla Maior? La stazione ha mai saputo dell'arrivo? Che ne è di Tolhom?
 - Quando è arrivato l'ultimo messaggio dei discendenti e cosa diceva?
 - Perché gli umani hanno lasciato i progetti FTL nell'archivio (invito, incidente, test)?
 - Gli umani hanno abbandonato il FTL?
@@ -694,7 +719,7 @@ Il tempo diventa sempre più protagonista.
 - Tutti i Sintyr sono d'accordo con la partenza?
 - Chi è Helios (lignaggio, posizione)?
 - Il comando costa usura fisica al Capitano?
-- Che ruolo ha Isaak a bordo? Sa di essere corrotto? Qualcuno lo segue per fede?
+- Isaak sa di essere corrotto? Qualcuno lo segue per fede?
 - In che stato escono l'archivio e la Eagle dopo l'onda?
 
 **Entità**
@@ -881,6 +906,23 @@ Il tempo diventa sempre più protagonista.
 150. Le leggende raccontate nel prologo contengono errori voluti rispetto alla storia vera
 151. Talos è il Sintyr del prologo e il presunto narratore di tutto il romanzo. Chiude il prologo con: «Io non ti racconterò di leggende, ma di ciò che è stato. E partirò dal freddo. Tutto parte dal freddo.»
 152. Il prologo segue l'epilogo di poche settimane: il romanzo si chiude dove il racconto di Talos comincia
+153. La stazione si chiama Voyager Maior XII (la Maior nell'uso quotidiano)
+154. La Maior è costruita attorno alla sonda Voyager, catturata dai Sintyr mentre attraversava la Nube di Oort. La sonda è intatta.
+155. Il Disco d'oro della Voyager è il primo oggetto dell'archivio sacro
+156. La Voyager è l'unico manufatto umano rimasto nel sistema solare
+157. La Maior attuale è la dodicesima ricostruzione della stazione
+158. La Maior è guidata da Tolhom, Custode del Voto, il cui nome è un'erosione di Tolomeo
+159. Tolhom autorizza la partenza dell'Eagle e resta sulla stazione
+160. La lingua sacra dei Sintyr è il latino, mescolato nel tempo con altre lingue antiche
+161. I nomi dei Sintyr si consumano nel tempo: più un Sintyr è antico, più il suo nome è eroso
+162. Ogni Sintyr usa il genere grammaticale del nome che ha preso dall'archivio
+163. Isaak è l'archivista dell'Eagle, il primo esposto al contagio
+164. Collins è il secondo archivista, collaboratore di Isaak, e sopravvive
+165. I quattro Sintyr morti nella prima purificazione sono Isaak (archivio), Talos (struttura e scudo), Goddard (propulsione) e Vitruvio (costruzione)
+166. Il nuovo Sintyr Talos del prologo porta il nome del Talos morto nella prima parte
+167. La Parte 1 è narrata in terza persona e al passato remoto; la voce di Talos affiora raramente
+168. I dialoghi usano i caporali « »
+169. Il capitolo 1 segue il punto di vista di Aldrin
 
 ---
 
