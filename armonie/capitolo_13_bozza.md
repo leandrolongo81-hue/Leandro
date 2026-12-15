@@ -32,7 +32,7 @@ I ragazzi del primo anno entrarono come sempre, in un'onda di zaini, giacconi e 
 
 Non guardò Ephram. Non fece nessun cenno, nessun segno di riconoscimento. Si lasciò cadere sulla sedia, appoggiò il mento sulla mano e fissò il cortile, esattamente come il primo giorno.
 
-Ephram cominciò la lezione. Parlò di ritmo, di battiti e di accenti, e scrisse alla lavagna una serie di numeri che i ragazzi copiarono senza troppa convinzione. Ogni tanto il suo sguardo andava in fondo all'aula, e ogni volta trovava la stessa immagine: il cappuccio, la mano, la finestra.
+Ephram cominciò la lezione. Parlò di ritmo, di battiti e di accenti, e scrisse sulla lavagna interattiva una serie di numeri che i ragazzi copiarono senza troppa convinzione. Ogni tanto il suo sguardo andava in fondo all'aula, e ogni volta trovava la stessa immagine: il cappuccio, la mano, la finestra.
 
 Forse aveva capito male. Forse quel *se ti va*, detto in mezzo al rumore del mercato, non era un invito ma un modo di chiudere il discorso. Una di quelle frasi che i ragazzi dicono per uscire da una conversazione senza sbattere la porta. Lui, a quindici anni, ne aveva un intero repertorio.
 
@@ -42,17 +42,17 @@ Sette ottavi, pensò Ephram. Lo stesso ritmo del primo giorno.
 
 Non disse niente. Ma per il resto dell'ora non riuscì a smettere di sentirlo.
 
-Quando la campanella suonò, l'aula si svuotò con la velocità di sempre. Sedie che strisciavano, cerniere, qualcuno che gridava un nome nel corridoio. In meno di un minuto rimasero soltanto i banchi in disordine, qualche foglio dimenticato e il ronzio delle luci al neon.
+Quando la campanella suonò, l'aula si svuotò con la velocità di sempre. Sedie che strisciavano, cerniere, qualcuno che gridava un nome nel corridoio. In meno di un minuto rimasero soltanto i banchi in disordine, qualche foglio dimenticato e il ticchettio dell'orologio sopra la porta.
 
 E Jeremy.
 
 Era ancora seduto in fondo, lo zaino sulle ginocchia. Non si alzava e non diceva niente. Guardava fuori.
 
-Ephram cominciò a cancellare la lavagna, lentamente, per non dare l'impressione di aspettare. Il cancellino lasciava aloni grigi sui numeri.
+Ephram cominciò a cancellare i numeri dalla lavagna interattiva con il palmo della mano, lentamente, una cifra alla volta, per non dare l'impressione di aspettare.
 
-«Il computer della cattedra ha le casse?» chiese Jeremy alle sue spalle.
+«Il pannello ha l'audio?» chiese Jeremy alle sue spalle.
 
-Ephram si girò. «Hanno visto giorni migliori. Ma funzionano.»
+Ephram si girò. «Ha visto giorni migliori. Ma funziona.»
 
 Jeremy si alzò. Attraversò l'aula tra i banchi con le mani in tasca e, arrivato alla cattedra, tirò fuori una chiavetta USB nera, consumata agli angoli. La teneva tra due dita come qualcosa che scotta.
 
@@ -64,7 +64,7 @@ Jeremy infilò la chiavetta. Aprì una cartella, poi un'altra. I file avevano no
 
 Invece premette.
 
-Il primo suono fu un battito basso, profondo, quasi un cuore sentito attraverso un muro. Poi, sopra, entrò un ritmo secco e spezzato, fatto di colpi metallici e di piccoli scatti, come il ticchettio di un orologio che si inceppa e riparte. Ephram lo riconobbe subito: era il ritmo che le dita di Jeremy avevano battuto sul banco. Solo che lì, nelle casse gracchianti della cattedra, non sembrava più un tic nervoso. Sembrava un'architettura.
+Il primo suono fu un battito basso, profondo, quasi un cuore sentito attraverso un muro. Poi, sopra, entrò un ritmo secco e spezzato, fatto di colpi metallici e di piccoli scatti, come il ticchettio di un orologio che si inceppa e riparte. Ephram lo riconobbe subito: era il ritmo che le dita di Jeremy avevano battuto sul banco. Solo che lì, negli altoparlanti un po' gracchianti del pannello, non sembrava più un tic nervoso. Sembrava un'architettura.
 
 Strato dopo strato, il pezzo si allargò. Un tappeto di suoni lunghi e freddi, simili al vento in una stanza vuota. Una linea di basso che andava contro il ritmo invece di seguirlo, e proprio per questo lo teneva in piedi. Accordi che non si risolvevano mai del tutto, che restavano sospesi un attimo di troppo, come domande.
 
@@ -86,7 +86,7 @@ Ephram aprì la bocca. «Quel pianoforte…»
 
 Il suono si interruppe di colpo.
 
-Jeremy aveva premuto la barra spaziatrice con un gesto secco, senza guardare. Nell'aula calò un silenzio brusco, innaturale, riempito solo dal ronzio delle luci. Il ragazzo restò immobile, la mano ancora sulla tastiera.
+Jeremy aveva premuto la barra spaziatrice con un gesto secco, senza guardare. Nell'aula calò un silenzio brusco, innaturale, riempito solo dal soffio del riscaldamento. Il ragazzo restò immobile, la mano ancora sulla tastiera.
 
 «Non è finito» disse. «Il pezzo. Quella parte non va bene. La devo togliere.»
 
@@ -108,7 +108,7 @@ Jeremy si girò a guardarlo per la prima volta. Una frazione di secondo, diffide
 
 «Mi è sembrato. Se lo metti sul battere, il pezzo si siede. Così invece resta in piedi.» Ephram si staccò dal davanzale e si avvicinò di un passo. «Come l'hai costruito? Il ritmo, intendo. Sono sette ottavi, ma non suonano come sette ottavi.»
 
-Jeremy esitò. Poi, quasi controvoglia, riaprì il file. Non lo fece ripartire, ma mostrò lo schermo: una griglia fitta di rettangoli colorati, tracce sovrapposte, numeri. Cominciò a spiegare a mezza voce, con frasi corte, che si interrompevano e ripartivano. Questo è il primo strato. Questo l'ho spostato di un sedicesimo. Questo l'ho registrato battendo su un termosifone, nel seminterrato, e poi l'ho abbassato di un'ottava.
+Jeremy esitò. Poi, quasi controvoglia, riaprì il file. Non lo fece ripartire, ma sul pannello, grande quanto mezza parete, comparve una griglia fitta di rettangoli colorati, tracce sovrapposte, numeri. Cominciò a spiegare a mezza voce, con frasi corte, che si interrompevano e ripartivano. Questo è il primo strato. Questo l'ho spostato di un sedicesimo. Questo l'ho registrato battendo su un termosifone, nel seminterrato, e poi l'ho abbassato di un'ottava.
 
 «Un termosifone?»
 
@@ -156,7 +156,7 @@ Poi la porta si chiuse.
 
 ---
 
-Ephram rimase solo nell'aula. Il ronzio delle luci al neon. I banchi in disordine. Sullo schermo, in un angolo, quel rettangolino bianco.
+Ephram rimase solo nell'aula. Il soffio del riscaldamento. I banchi in disordine. Sullo schermo, in un angolo, quel rettangolino bianco.
 
 Si avvicinò alla finestra.
 
@@ -200,19 +200,45 @@ Finn scoppiò a ridere senza sapere bene perché. Chloe lo imitò subito, per so
 
 «Per la cronaca» intervenne Ben, versandosi dell'acqua con perfetta calma, «io alla sua età avevo un solo amico. Si chiamava Gerald, ed era un microscopio. Ottimo ascoltatore. Mai una lamentela.»
 
-Stavolta rise anche Delia. Lily si coprì la bocca con la mano, ma troppo tardi: Ephram fece in tempo a vedere l'angolo del sorriso, prima che lei lo ricacciasse dentro.
+Stavolta rise anche Delia. Lily no. Alzò appena gli occhi su Ben, lo guardò un istante e disse, secca: «Si vede.»
 
-«Va bene» disse lui, alzando le mani. «Ritiro la domanda.»
+Finn rise ancora più forte, Ben si portò una mano al petto come se l'avessero colpito, e la tavola si sciolse in un rumore allegro di voci. Lily tornò al suo piatto. Per lei, evidentemente, la conversazione era chiusa.
 
-«Saggia decisione» disse Lily.
+«Va bene» disse Ephram, alzando le mani verso nessuno in particolare. «Ritiro la domanda.»
+
+Lily non rispose.
 
 Il resto della cena tornò al suo rumore abituale: l'altalena di Chloe, la casetta sull'albero di Finn, che ormai aveva quasi un tetto, e Delia che raccontava di un paziente anziano convinto che il termometro digitale fosse una spia del governo. Ephram ascoltava, rideva nei momenti giusti, e intanto, sotto le voci e i rumori di posate, sentiva ancora quel ritmo spezzato in sette ottavi, quel basso ostinato che andava contro tutto.
 
-Quando si alzarono da tavola, Lily gli passò accanto per portare il piatto nel lavello. Si fermò un istante, senza guardarlo.
+Quando si alzarono da tavola, Lily portò il piatto nel lavello e recuperò il telefono dal tavolo. Lo girò. Lo schermo si accese sul suo viso.
 
-«Comunque» disse a mezza voce, «la giornata è andata bene.»
+E Lily rise.
 
-E se ne andò su per le scale prima che lui potesse rispondere.
+Non fu una risata forte. Fu un suono breve, sfuggito dal naso, con le spalle che sobbalzavano appena e la mano che correva a coprire la bocca. Ma era una risata vera, di quelle che arrivano prima di poterle fermare. Quella che a tavola, con tutti loro, non le era scappata nemmeno per sbaglio.
+
+Ephram, che stava raccogliendo i bicchieri, si fermò a guardarla.
+
+Dal telefono arrivava un suono minuscolo e metallico, una vocina accelerata e il tonfo di qualcosa che cadeva, poi di nuovo, e di nuovo. Lily lo fece ripartire, scuotendo la testa, e digitò qualcosa con i pollici, veloce.
+
+Ephram non ci fece caso. Guardava soltanto il suo viso, quella luce che gli era cambiata addosso in un secondo.
+
+Qualcuno, là dentro, ci riusciva. Qualcuno, dall'altra parte di quello schermo, sapeva farla ridere così, con niente, mentre lui ci provava da una settimana e otteneva frecciate. Qualcuno che non era lui. E, ne era sempre più sicuro, qualcuno che abitava a poche strade da lì, in una casa nuova con il portico uguale a tutti gli altri.
+
+Lily alzò gli occhi e si accorse che la stava guardando. Il sorriso si spense come una lampadina.
+
+«Che c'è?»
+
+«Niente» disse Ephram.
+
+Lei lo fissò ancora un attimo, sospettosa. Poi si infilò il telefono nella tasca posteriore dei jeans e se ne andò su per le scale, senza una parola.
+
+Ephram restò lì, con tre bicchieri in mano, a guardare il punto vuoto in cima alla scala.
+
+«Ti sto vedendo» disse Delia alle sue spalle, senza nemmeno voltarsi dal lavello.
+
+«Non sto facendo niente.»
+
+«Appunto. È la stessa faccia di sabato.»
 
 ---
 
