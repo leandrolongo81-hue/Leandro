@@ -14,7 +14,7 @@ La **rinascita di Ephram**, la **ciclicità delle cose** e la **commistione tra 
 ---
 
 ## 2. Struttura
-- **Prima stagione = primo arco narrativo,** circa **24 capitoli** (1 capitolo = 1 episodio). Pubblicati: 1–10. Pronto: 11.
+- **Prima stagione = primo arco narrativo,** circa **25 capitoli** (1 capitolo = 1 episodio). Pubblicati: 1–10. Pronto: 11.
 - **Trama principale:** Jeremy e l'organo.
 - **Contorno:** Lily, con la falsa pista su Jeremy e la gelosia di Ephram.
 - **Finale di stagione:** il concerto all'organo, con **Owen** che compare a sorpresa.
