@@ -202,7 +202,7 @@ Il corpo di Walt sussultò. Un colpo secco, innaturale, come un pugno dall'inter
 
 Lui rimise le mani sul petto e ricominciò. Uno, due, tre, quattro. Aveva le braccia che bruciavano, il sudore che gli scendeva negli occhi, e non se ne accorgeva. Uno, due, tre, quattro.
 
-Da qualche parte, in fondo alla mente, un'immagine. Un pavimento di piastrelle. Il bancone di un fast food. Una voce calma che dava ordini. *Ephram, i lacci.*
+Da qualche parte, in fondo alla mente, un'immagine. Una panca imbottita. Il bancone di un diner. Una voce calma che dava ordini. *Ephram, i lacci.*
 
 La scacciò. Uno, due, tre, quattro.
 
@@ -240,49 +240,27 @@ E allora il ricordo tornò, intero, e questa volta non lo scacciò.
 
 Era il suo primo autunno a Everwood. Aveva quindici anni e detestava tutto: le montagne, il silenzio, la gente che salutava per strada, e soprattutto suo padre, che lo aveva strappato a New York per portarlo in quel posto.
 
-Erano in un fast food, loro due, per una di quelle cene padre e figlio che Andy organizzava con l'ostinazione di chi spera che, prima o poi, a forza di provarci, qualcosa si sblocchi. E qualcosa si era sbloccato davvero, ma non nel modo che nessuno dei due si aspettava.
+Erano in un diner, loro due. E c'era anche Nina Feeney, la vicina di casa, quella che tutti in paese guardavano storto perché portava in grembo il bambino di un'altra coppia. Il bambino aveva deciso di arrivare prima del tempo, e non c'era più tempo per l'ospedale.
 
-Nina Feeney. La vicina di casa, quella che tutti in paese guardavano storto perché portava in grembo il bambino di un'altra coppia. Era lì anche lei, e all'improvviso si era piegata in due, con le mani sulla pancia, e il bambino aveva deciso che non c'era più tempo per arrivare in ospedale.
-
-Ephram ricordava il pavimento di piastrelle unte. L'odore di fritto. Le facce degli altri clienti, a bocca aperta. E suo padre.
+Ephram ricordava Nina distesa su una delle panche imbottite dei tavoli, le mani strette al bordo del tavolo. L'odore di fritto e di caffè bruciato. Le facce degli altri clienti, a bocca aperta. E suo padre.
 
 Soprattutto suo padre.
 
-Andy si era inginocchiato accanto a Nina con una calma che Ephram, a quindici anni, non aveva saputo spiegarsi. Lo stesso uomo che a New York non riusciva a trovare il tempo per una cena era lì, sul pavimento di un fast food, con le maniche arrotolate e la voce tranquilla di chi ha tutto sotto controllo. E dava ordini.
+Andy si era chinato accanto a lei con una calma che Ephram, a quindici anni, non aveva saputo spiegarsi. Lo stesso uomo che a New York non trovava mai il tempo per una cena era lì, in un diner di montagna, con le maniche arrotolate e la voce tranquilla di chi ha tutto sotto controllo. E dava ordini.
 
 «Ephram, i lacci.»
 
-«Cosa?»
+E lui, senza capire, si era chinato a sfilarsi i lacci delle scarpe e glieli aveva dati. Poi suo padre gli aveva chiesto qualcosa per tagliare, ed Ephram era corso dietro il bancone, nel panico, ad aprire cassetti uno dopo l'altro. Era tornato con una frusta da cucina in una mano e una bacinella di metallo nell'altra. La bacinella non era per suo padre. Era per sé. Nel caso avesse vomitato.
 
-«I lacci delle scarpe. Dammeli. Adesso.»
+Ephram aveva obbedito a ogni ordine senza capirne nessuno. E Andy aveva fatto nascere quel bambino lì, su una panca del diner, con i lacci delle scarpe di suo figlio, senza alzare la voce nemmeno una volta.
 
-E lui, senza capire, si era chinato e se li era sfilati, e glieli aveva dati, e aveva passato il resto della serata a camminare con le scarpe slacciate. Solo dopo aveva capito a cosa servivano. Il cordone.
+Poi, quando tutto era finito e il bambino piangeva, suo padre aveva guardato la frusta da cucina che Ephram stringeva ancora in mano.
 
-«Ora mi serve qualcosa per tagliare. Va' in cucina. Trova qualcosa.»
+«E la frusta?»
 
-Ephram ricordava ancora la corsa dietro il bancone, il panico, i cassetti aperti uno dopo l'altro. Era tornato con una frusta da cucina in una mano e una bacinella di metallo nell'altra. La bacinella, lo aveva confessato solo dopo, non era per suo padre. Era per sé. Nel caso avesse vomitato.
+Seduto sulla panca dello studio, più di vent'anni dopo, Ephram sentì un sorriso salirgli alle labbra, e allo stesso tempo un nodo in gola.
 
-Andy aveva fatto nascere quel bambino lì, sul pavimento, con i lacci delle scarpe di suo figlio, e senza alzare la voce nemmeno una volta. Ephram aveva obbedito a ogni ordine, senza capirne nessuno.
-
-E quando tutto era finito, quando il bambino aveva pianto e Nina rideva e piangeva insieme, Andy si era seduto sul pavimento, si era asciugato la fronte con il dorso della mano e aveva guardato il figlio.
-
-Poi aveva guardato la frusta da cucina.
-
-«Ephram» aveva detto, con la massima serietà. «La frusta?»
-
-«Mi hai detto di prendere qualcosa!»
-
-«Per tagliare.»
-
-«Ero nel panico!»
-
-«Me ne sono accorto.»
-
-E Andy aveva riso. Una risata vera, stanca, liberatoria, una delle prime che Ephram gli avesse sentito fare da quando sua madre era morta. E Ephram, contro ogni sua intenzione, aveva riso anche lui.
-
-Seduto sulla panca, più di vent'anni dopo, Ephram sentì un sorriso salirgli alle labbra, e allo stesso tempo un nodo in gola.
-
-Nina Feeney. La donna spaventata su quel pavimento unto, che lui aveva visto partorire a quindici anni. Anni dopo sarebbe diventata la madre di sua sorella. Di Lily. Che in quel momento era in classe, a qualche strada da lì, e di quella sera non sapeva niente.
+Nina Feeney. La donna spaventata su quella panca, che lui aveva visto partorire a quindici anni. Anni dopo sarebbe diventata la madre di sua sorella. Di Lily. Che in quel momento era in classe, a qualche strada da lì, e di quella sera non sapeva niente.
 
 Era tutto un cerchio, pensò. Allora era stato suo padre a dare ordini con quella calma impossibile, e lui a obbedire senza capire niente. Oggi era stata sua sorella. E lui, quasi quarant'anni e un figlio lontano, aveva obbedito di nuovo senza capire niente.
 
@@ -304,7 +282,7 @@ Lei rimase ferma un momento, il tovagliolo appallottolato in mano. Non chiese a 
 
 «Devo prenderlo come un complimento?» chiese.
 
-Ephram ci pensò. Pensò alla calma sul pavimento del fast food. Pensò anche alle cene a New York senza di lui, alle voci attraverso due porte, a un uomo che salvava la vita degli sconosciuti e non trovava il tempo per i suoi figli.
+Ephram ci pensò. Pensò alla calma di suo padre in quel diner. Pensò anche alle cene a New York senza di lui, alle voci attraverso due porte, a un uomo che salvava la vita degli sconosciuti e non trovava il tempo per i suoi figli.
 
 «Non lo so ancora» disse, sinceramente.
 
@@ -350,17 +328,31 @@ Rimasero ancora in silenzio. Un camioncino passò lentamente in strada, e il con
 
 Ephram non seppe cosa rispondere.
 
-«È tutto pronto» continuò Neil. «Il parroco ha dato le chiavi. La chiesa è nostra, quando vogliamo. Possiamo entrare.» Fece una pausa, e guardò di nuovo la strada. «Domani. Se te la senti.»
+«E adesso è tutto pronto» continuò Neil. «Le impalcature, le chiavi del parroco, perfino i documenti del comune. Timbrati e firmati.» Si voltò verso di lui, e nella voce tornò di colpo il tono pratico del cantiere. «Domani si lavora in chiesa.»
 
-Ephram si voltò a guardarlo.
+Ephram annuì, poi si bloccò. «Domani? Neil, domani ho lezione. La mattina.»
 
-*Lunedì. Il campione. Se ti va.*
+«No che non ce l'hai.»
 
-La stessa costruzione. Le stesse parole messe in fila allo stesso modo, la stessa pausa prima dell'ultima frase, come per lasciare all'altro una porta aperta per scappare. Il padre e il figlio parlavano nello stesso modo, e nessuno dei due, ne era certo, se n'era mai accorto.
+«Come, non ce l'ho? Ho il primo anno alle nove e…»
 
-«Domani» disse Ephram. «Me la sento.»
+«Sei di riposo» disse Neil, tranquillo.
 
-Neil annuì. Gli diede una pacca sulla spalla, una sola, pesante, e si avviò verso il suo furgone parcheggiato più avanti. A metà strada si voltò.
+Ephram lo fissò, a bocca aperta. Per un attimo pensò di aver capito male, o che lo shock della mattina gli avesse confuso le idee. «Sono… di riposo.»
+
+«Tutto organizzato.» E sul viso di Neil comparve il primo mezzo sorriso della giornata. «Uno scambio di favori con la preside.»
+
+La preside. Ephram ci mise meno di un secondo.
+
+La preside era la sorella di Wendell.
+
+*Wendell.* Lo vide come se fosse lì davanti a lui: le braccia incrociate, il cappello di traverso, quel mezzo sorriso di chi ha previsto ogni mossa. *Lo sai di cosa ero capace, posso ottenere di tutto.* Sempre il solito. Esattamente come a quindici anni, quando trovava sempre il modo di sistemare le cose alle spalle di tutti, e tutti finivano per ringraziarlo.
+
+«Avrei dovuto immaginarlo» mormorò Ephram.
+
+«Avresti dovuto» confermò Neil.
+
+Gli diede una pacca sulla spalla, una sola, pesante, e si avviò verso il suo furgone parcheggiato più avanti. A metà strada si voltò.
 
 «Ephram.»
 
@@ -382,10 +374,10 @@ Non sapeva come avrebbe fatto.
 
 Fermo a un semaforo, si guardò le mani sul volante. Non tremavano più. Ma le sentiva ancora, quelle mani, come se non fossero del tutto sue. Sentiva ancora il petto di uno sconosciuto che cedeva sotto i palmi, e il ritmo, uno, due, tre, quattro, che lo aveva tenuto in vita.
 
-Pensò a suo padre, sul pavimento del fast food, con le maniche arrotolate.
+Pensò a suo padre, chino su quella panca del diner, con le maniche arrotolate.
 
 Pensò a sua sorella, che si lavava le mani con i suoi stessi gesti.
 
-E pensò che domani, finalmente, sarebbe entrato in quella chiesa.
+E pensò che domani, a quanto pareva, invece della lezione delle nove, sarebbe finalmente entrato in quella chiesa.
 
 Il semaforo diventò verde. Ephram ripartì.

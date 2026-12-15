@@ -27,8 +27,8 @@ Capitoli già scritti: 1–10 pubblicati; 11 «Le cose non dette» pronto (vener
 ### Cap. 14: Mani (martedì, lo studio di Delia)
 - 🏠 Ephram, libero la mattina, porta i caffè dell'Everbrew allo studio. In sala d'attesa c'è Danny Kowalski, suo studente del terzo anno, con un piercing alla lingua infetto fatto a una festa; Ephram promette di non dire niente a scuola e pensa a Lily, poi scaccia il pensiero.
 - 🏠 Walt Hennessy, carpentiere della squadra di Neil, ha un arresto cardiaco in sala d'attesa. Delia fa fare le compressioni a Ephram («Mani qui. Conta con me»), Emily usa il defibrillatore. Walt si salva.
-- 🏠 Il ricordo: il parto di Nina nel fast food (serie, 1x03 «Friendly Fire»), i lacci delle scarpe, la frusta e la bacinella, «Ephram. La frusta?». Delia si lava le mani con i gesti di Andy: «Sei identica a lui.» «Devo prenderlo come un complimento?» «Non lo so ancora.»
-- 🎹 Fuori, Neil: Walt ha finito le impalcature a St. Mary. «È tutto pronto. Possiamo entrare. Domani. Se te la senti.» Stessa costruzione del «Lunedì. Il campione. Se ti va.» di Jeremy.
+- 🏠 Il ricordo: il parto di Nina nel diner, distesa su una panca (serie, 1x03 «Friendly Fire»), i lacci delle scarpe, la frusta e la bacinella, «E la frusta?» (solo le battute della serie). Delia si lava le mani con i gesti di Andy: «Sei identica a lui.» «Devo prenderlo come un complimento?» «Non lo so ancora.»
+- 🎹 Fuori, Neil: Walt ha finito le impalcature a St. Mary. «Domani si lavora in chiesa.» «Ma ho lezione.» «No che non ce l'hai. Sei di riposo.» Scambio di favori con la preside, sorella di Wendell.
 - Chiusura a metà giornata: Ephram guida verso la scuola, scosso.
 
 ### Cap. 15: l'organo (il cantiere a St. Mary)
