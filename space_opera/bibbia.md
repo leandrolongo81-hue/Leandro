@@ -1,6 +1,6 @@
 # Progetto Graviton: bibbia del mondo
 
-Versione di lavoro: 16 dicembre 2026 (sesta versione: Danyson Role e la gerarchia di AgriCorp).
+Versione di lavoro: 16 dicembre 2026 (settima versione: la mattina dell'incarico).
 
 È un progetto distinto da **Còrya** (hard sci-fi generazionale). Qui si fa space opera e se ne evitano gli elementi: niente città-nave, niente entità dell'universo precedente.
 
@@ -158,6 +158,7 @@ Approvate su proposta:
 - Dan riceve l'incarico **di prima mattina, appena entrato in ufficio**: il suo **secondo livello** gli dice di salire **al piano di sopra** per delle comunicazioni, e lì il **primo livello** gli affida il caso. [deciso]
 - [proposta] "Role" in inglese significa "ruolo": un uomo che recita, senza saperlo, una vita scritta da altri. "Danyson" suona come "figlio di Dany": un nome di discendenza per chi non ha mai avuto genitori. Indizi nascosti in bella vista.
 - [proposta] Un ispettore di grado basso, un po' sottovalutato, a cui tocca un caso più grande di lui: perché proprio lui è un piccolo mistero da seminare.
+- Dan vive in un **appartamento nelle palazzine** dell'anello intermedio. [deciso]
 - È un **ispettore di controllo di AgriCorp**, non un poliziotto. Viene mandato **controvoglia** su Demeter. [deciso]
 - Si crede un neo-umano di Serenia. In realtà è **fatto interamente di nanomacchine**: è stato **creato su Demeter** dal Graviton e poi impiantato a Serenia con **ricordi costruiti**. [deciso]
 - È il contenitore pensato per la mente del Graviton. L'indagine è l'esperimento definitivo su come si è sviluppata la sua creazione. [deciso]
@@ -211,6 +212,24 @@ Approvate su proposta:
 - Il cerchio: il libro si apre con il lancio del Graviton e si chiude con la partenza della sua nave.
 
 ### Apertura [deciso]
+
+**La mattina dell'incarico** [deciso]
+- Il **tragitto** di Dan da casa all'ufficio nella Torre è l'espediente narrativo per mostrare, con i suoi occhi, gli appartamenti delle palazzine e la città.
+- In ufficio il secondo livello lo manda al piano di sopra; il primo livello gli affida il caso.
+- Il primo livello spiega che si tratta di un **codice errore di livello C**: basta un ispettore del suo livello.
+- Dan obietta: i Cyborg sono in grado di riparare **da soli** i guasti di livello C, perché serve un intervento sul posto?
+- Il primo livello risponde: "Non obiettare, esegui. Questa è **la decisione del sistema**."
+- **AgriCorp sa solo del codice C**: del fermo dell'intruso non sa nulla. Dan scopre il sospettato, e che è un biologico, solo all'arrivo su Demeter.
+
+Approvate su proposta:
+- Durante il tragitto Dan passa per la piazza centrale davanti alla **targa dell'attentato**, senza degnarla di uno sguardo; i Cyborg sono al lavoro ovunque. La targa tornerà nell'epilogo.
+- Dan si dimostra competente fin dalla prima scena, ed è lui a notare la prima stranezza, ancora prima di partire.
+- "La decisione del sistema": burocrazia al primo giro, il Graviton alla fine. Specchio amaro: i neo-umani disprezzano i Cyborg perché obbediscono, ma obbediscono anche loro al "sistema" senza fare domande.
+
+Proposte:
+- [proposta] Un Cyborg presente nella stanza durante il colloquio (serve il caffè, sistema documenti), che nessuno nota: il Graviton era lì ad ascoltare.
+
+**Su Demeter** [deciso]
 1. Su Agri-Dem-48 alcune macchine agricole smettono di funzionare: si sospetta un sabotaggio.
 2. I Cyborg trovano un sospettato in un campo, accanto a una delle macchine ferme.
 3. AgriCorp manda l'ispettore su Demeter, controvoglia.
