@@ -1,6 +1,6 @@
 # Progetto Graviton: bibbia del mondo
 
-Versione di lavoro: 16 dicembre 2026 (settima versione: la mattina dell'incarico).
+Versione di lavoro: 16 dicembre 2026 (ottava versione: Selda Orrin).
 
 È un progetto distinto da **Còrya** (hard sci-fi generazionale). Qui si fa space opera e se ne evitano gli elementi: niente città-nave, niente entità dell'universo precedente.
 
@@ -159,6 +159,11 @@ Approvate su proposta:
 - [proposta] "Role" in inglese significa "ruolo": un uomo che recita, senza saperlo, una vita scritta da altri. "Danyson" suona come "figlio di Dany": un nome di discendenza per chi non ha mai avuto genitori. Indizi nascosti in bella vista.
 - [proposta] Un ispettore di grado basso, un po' sottovalutato, a cui tocca un caso più grande di lui: perché proprio lui è un piccolo mistero da seminare.
 - Dan vive in un **appartamento nelle palazzine** dell'anello intermedio. [deciso]
+
+### Selda Orrin
+- È il **secondo livello** di Dan, la sua superiore diretta. Compare una sola volta, la mattina dell'incarico. [deciso]
+- Dan la chiama **"signora Orrin"**, essendo una sua superiore. [deciso]
+- [proposta] È sorpresa, forse un po' invidiosa, che il primo livello voglia vedere proprio Dan: "Ti vogliono di sopra. Te, non me." Prepara il lettore a sentire che la convocazione ha qualcosa di strano.
 - È un **ispettore di controllo di AgriCorp**, non un poliziotto. Viene mandato **controvoglia** su Demeter. [deciso]
 - Si crede un neo-umano di Serenia. In realtà è **fatto interamente di nanomacchine**: è stato **creato su Demeter** dal Graviton e poi impiantato a Serenia con **ricordi costruiti**. [deciso]
 - È il contenitore pensato per la mente del Graviton. L'indagine è l'esperimento definitivo su come si è sviluppata la sua creazione. [deciso]
