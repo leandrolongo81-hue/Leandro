@@ -230,7 +230,7 @@ Proposte:
 - [proposta] Un Cyborg presente nella stanza durante il colloquio (serve il caffè, sistema documenti), che nessuno nota: il Graviton era lì ad ascoltare.
 
 **Su Demeter** [deciso]
-1. Su Agri-Dem-48 alcune macchine agricole smettono di funzionare: si sospetta un sabotaggio.
+1. Su Agri-Dem-48 alcune macchine agricole smettono di funzionare. Per AgriCorp è solo un codice errore di livello C; il sospetto di sabotaggio nasce sul posto.
 2. I Cyborg trovano un sospettato in un campo, accanto a una delle macchine ferme.
 3. AgriCorp manda l'ispettore su Demeter, controvoglia.
 4. Arrivato, l'ispettore si trova davanti **un biologico**, che non parla. Da lì parte l'indagine.
