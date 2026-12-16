@@ -1,6 +1,6 @@
 # Progetto Graviton: bibbia del mondo
 
-Versione di lavoro: 16 dicembre 2026 (ottava versione: Selda Orrin).
+Versione di lavoro: 16 dicembre 2026 (nona versione: Cassius Morrow e Selda Orrin).
 
 È un progetto distinto da **Còrya** (hard sci-fi generazionale). Qui si fa space opera e se ne evitano gli elementi: niente città-nave, niente entità dell'universo precedente.
 
@@ -154,11 +154,16 @@ Approvate su proposta:
 
 ### L'ispettore: Danyson Role, detto Dan
 - Nome **Danyson Role**, detto **Dan**. È un **ispettore di terzo livello** di AgriCorp. [deciso]
-- Gerarchia di AgriCorp: il **direttore**, poi il **primo livello** (il più alto, risponde solo al direttore), il **secondo livello**, il **terzo livello**. [deciso]
+- Gerarchia di AgriCorp: il **direttore generale**, poi il **primo livello** (il più alto, risponde solo al direttore generale), il **secondo livello**, il **terzo livello**. [deciso]
 - Dan riceve l'incarico **di prima mattina, appena entrato in ufficio**: il suo **secondo livello** gli dice di salire **al piano di sopra** per delle comunicazioni, e lì il **primo livello** gli affida il caso. [deciso]
 - [proposta] "Role" in inglese significa "ruolo": un uomo che recita, senza saperlo, una vita scritta da altri. "Danyson" suona come "figlio di Dany": un nome di discendenza per chi non ha mai avuto genitori. Indizi nascosti in bella vista.
 - [proposta] Un ispettore di grado basso, un po' sottovalutato, a cui tocca un caso più grande di lui: perché proprio lui è un piccolo mistero da seminare.
 - Dan vive in un **appartamento nelle palazzine** dell'anello intermedio. [deciso]
+
+### Cassius Morrow
+- È il **primo livello**: affida il caso a Dan e chiude la sua obiezione con "è la decisione del sistema". [deciso]
+- Dan lo chiama **"direttore Morrow"**: dal suo punto di vista è il direttore del reparto, anche se il direttore vero è quello generale. [deciso]
+- [proposta] Non alza mai gli occhi dallo schermo mentre parla con Dan, finché non arriva l'obiezione: allora lo guarda per la prima volta e dice "Non obiettare, esegui".
 
 ### Selda Orrin
 - È il **secondo livello** di Dan, la sua superiore diretta. Compare una sola volta, la mattina dell'incarico. [deciso]
