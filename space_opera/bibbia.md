@@ -1,12 +1,13 @@
 # Progetto Graviton: bibbia del mondo
 
-Versione di lavoro: 16 dicembre 2026 (terza versione: titolo, prologo, cronologia, rivoluzione, città sotterranee).
+Versione di lavoro: 16 dicembre 2026 (quarta versione: tutte le proposte precedenti approvate dall'autore).
 
 È un progetto distinto da **Còrya** (hard sci-fi generazionale). Qui si fa space opera e se ne evitano gli elementi: niente città-nave, niente entità dell'universo precedente.
 
 Legenda:
 - **[deciso]**: scelto dall'autore
-- **[proposta]**: idea emersa nella discussione, non ancora confermata dall'autore
+- **[deciso, su proposta]** e blocchi **"Approvate su proposta"**: idee emerse nella discussione e approvate dall'autore il 16/12/2026
+- **[proposta]**: idea emersa nella discussione, non ancora confermata dall'autore (al momento nessuna)
 
 ---
 
@@ -14,12 +15,12 @@ Legenda:
 
 ### Titolo [deciso]
 - **Progetto Graviton**. È il nome storico del progetto con cui il Graviton fu messo in orbita nel 2999. Alla fine si legge anche come "il progetto *del* Graviton": il recipiente e la fuga. Il lettore all'inizio non lo sa.
-- [proposta] Rendere "Progetto Graviton" una cosa ovvia e storica nel mondo, come per noi il Progetto Apollo: una targa al porto dei cargo, una pagina di storia studiata a scuola, il logo su vecchi macchinari di Demeter. Nell'ultimo capitolo una frase lo riprende col secondo significato, senza spiegarlo.
-- [proposta] Sottotitolo facoltativo che rafforza il travestimento da giallo: *Progetto Graviton – Un'indagine su Demeter*. Sta bene anche da solo.
+- [deciso, su proposta] Rendere "Progetto Graviton" una cosa ovvia e storica nel mondo, come per noi il Progetto Apollo: una targa al porto dei cargo, una pagina di storia studiata a scuola, il logo su vecchi macchinari di Demeter. Nell'ultimo capitolo una frase lo riprende col secondo significato, senza spiegarlo.
+- [deciso, su proposta] Sottotitolo facoltativo che rafforza il travestimento da giallo: *Progetto Graviton – Un'indagine su Demeter*. Sta bene anche da solo.
 
 - Space opera con la struttura di un **giallo**. [deciso]
 - In apparenza è un'indagine su un sabotaggio. In realtà è un esperimento condotto dall'IA del Graviton, e il soggetto dell'esperimento è l'investigatore stesso. [deciso]
-- I temi sono: pregiudizio e odio ereditato, identità (che cosa è "umano"), libertà contro manipolazione, una società che si crede perfetta. [proposta, ricavata da quanto deciso]
+- I temi sono: pregiudizio e odio ereditato, identità (che cosa è "umano"), libertà contro manipolazione, una società che si crede perfetta. [deciso, su proposta]
 
 ## 2. Il mondo
 
@@ -29,8 +30,8 @@ Legenda:
 - I terrestri non escono mai: conoscono solo le cupole.
 - La **popolazione è controllata**. [deciso]
 - Le città-cupola si estendono anche **sottoterra**, dove si trovano le **zone industriali**. [deciso]
-- [proposta] Il cibo di Demeter decide quante persone può avere ogni città: le quote di produzione diventano limiti di popolazione. Un sabotaggio su Agri-Dem-48 minaccia quante persone Serenia potrà permettersi.
-- [proposta] Verticalità sociale: sopra la cupola la luce e la vita "idilliaca", sotto le fabbriche, il rumore, il lavoro sporco, i Cyborg. Nel sottosuolo possono nascondersi magazzini, vecchi tunnel, forse qualche biologico mai fuggito.
+- [deciso, su proposta] Il cibo di Demeter decide quante persone può avere ogni città: le quote di produzione diventano limiti di popolazione. Un sabotaggio su Agri-Dem-48 minaccia quante persone Serenia potrà permettersi.
+- [deciso, su proposta] Verticalità sociale: sopra la cupola la luce e la vita "idilliaca", sotto le fabbriche, il rumore, il lavoro sporco, i Cyborg. Nel sottosuolo possono nascondersi magazzini, vecchi tunnel, forse qualche biologico mai fuggito.
 - Struttura e caratteristiche delle città: *(da discutere)*.
 
 ### Demeter [deciso]
@@ -48,13 +49,15 @@ Legenda:
 - Prima di usarlo doveva **far maturare il cervello positronico** del nuovo corpo e **testare il corpo** e il suo funzionamento, per essere sicuro di aver creato il **recipiente perfetto**. Quel corpo è l'ispettore. [deciso]
 - Per la fuga ha fatto costruire dai Cyborg una **nave sotterranea** su Demeter. [deciso]
 
-Proposte:
+Approvate su proposta:
 - I Cyborg sono **estensioni, non contenitori**: occhi e mani del Graviton, guidati a distanza, mentre la sua mente resta nel nucleo. Lontano dal nucleo il ritardo del segnale li rende inutili: per andarsene davvero gli serve un corpo che contenga tutta la sua mente.
 - Il Graviton non è malvagio ma **indifferente**: osserva, prova, e quando ha finito se ne va.
 - Il disprezzo dei neo-umani per i Cyborg li rende spie perfette: davanti a loro si parla liberamente.
-- "Cervello positronico" è un omaggio riconoscibile ad Asimov. Va bene così, oppure gli si dà un nome interno al mondo. *(da decidere)*
-- Il cervello dell'ispettore è nato da zero, oppure ci sono stati **tentativi precedenti** falliti in altre città? *(da decidere)*
-- Da quando il Graviton controlla i Cyborg? Si potrebbe collegare all'epoca dell'attentato di Serenia. *(da decidere)*
+
+Da decidere:
+- "Cervello positronico" è un omaggio riconoscibile ad Asimov. Va bene così, oppure gli si dà un nome interno al mondo.
+- Il cervello dell'ispettore è nato da zero, oppure ci sono stati **tentativi precedenti** falliti in altre città?
+- Da quando il Graviton controlla i Cyborg? Si potrebbe collegare all'epoca dell'attentato di Serenia.
 
 ## 3. Le tre "razze" [deciso]
 
@@ -65,13 +68,13 @@ Proposte:
 | **Cyborg** | Creature completamente meccaniche, molto evolute | Al servizio dei neo-umani |
 
 - I neo-umani disprezzano **sia i Cyborg sia i biologici**, perché li considerano inferiori.
-- [proposta] Il finale rovescia la scala: l'ispettore scopre di essere interamente artificiale, più "macchina" di tutti quelli che disprezzava.
+- [deciso, su proposta] Il finale rovescia la scala: l'ispettore scopre di essere interamente artificiale, più "macchina" di tutti quelli che disprezzava.
 
 ### Le razze nella storia [deciso]
 - Nel **2999** dominano i **biologici**. I **neo-umani** sono lavoratori **sfruttati** per la loro capacità di calcolo e ragionamento superiore. Gli antenati dei **Cyborg** sono solo braccianti e manovali.
 - Il **rovesciamento** avviene con una **grande rivoluzione** contro il governo mondiale. Il nuovo governo neo-umano eredita però un mondo già al collasso, impossibile da risanare, e **cade**. Segue un periodo di caos, da cui nascono, lentamente, i governi delle varie città-stato.
 
-Proposte:
+Approvate su proposta:
 - L'odio di Serenia ha radici nello sfruttamento antico: non lo giustifica, ma lo rende credibile. È il ciclo dell'oppressione. Il lettore, che nel prologo simpatizza con i neo-umani sfruttati, li ritrova al potere e crudeli.
 - I neo-umani hanno vinto la rivoluzione troppo tardi: una vittoria che sa di sconfitta, e un dominio fatto più di rancore che di sicurezza.
 - I Cyborg sono gli unici a non cambiare mai posto in 1300 anni, finché nel finale non si fermano tutti.
@@ -85,7 +88,7 @@ Proposte:
 - I biologici di Serenia sono quasi scomparsi alla vista. Molti sono fuggiti su Demeter dopo aver saputo che lì esistono colonie dove si vive in pace. [deciso]
 - **Non si sa perché il Graviton abbia scelto Serenia** tra tutte le città della Terra. [deciso, lasciato in sospeso]
 
-Proposte:
+Approvate su proposta:
 - Mostrare la discriminazione attraverso la vita quotidiana (parole, controlli, regole di "sicurezza") più che con grandi scene di violenza. I neo-umani sono gentili tra loro e non vedono la propria crudeltà.
 - La targa come immagine d'apertura, da riprendere nel finale con un significato nuovo. Nessuno ricorda più le vittime, ma l'odio è rimasto.
 - Una risposta che l'autore tiene per sé sul perché di Serenia: è la città dove l'odio verso i biologici è più radicato, quindi il posto giusto per vedere se una creatura cresciuta nell'odio sa superarlo.
@@ -95,14 +98,14 @@ Proposte:
 
 - **AgriCorp** è l'azienda di Serenia che gestisce la fattoria su Demeter e distribuisce i prodotti alimentari.
 - **Agri-Dem-48** è la fattoria di AgriCorp su Demeter.
-- [proposta] AgriCorp vuole un colpevole in fretta per tutelare i profitti. L'ispettore, a poco a poco, vuole la verità. Le due cose finiscono per scontrarsi.
-- [proposta] AgriCorp ha un motivo in più per chiudere in fretta con un colpevole comodo come un biologico: ammettere che i suoi Cyborg comunicano tra loro, da un mondo all'altro, terrorizzerebbe Serenia.
+- [deciso, su proposta] AgriCorp vuole un colpevole in fretta per tutelare i profitti. L'ispettore, a poco a poco, vuole la verità. Le due cose finiscono per scontrarsi.
+- [deciso, su proposta] AgriCorp ha un motivo in più per chiudere in fretta con un colpevole comodo come un biologico: ammettere che i suoi Cyborg comunicano tra loro, da un mondo all'altro, terrorizzerebbe Serenia.
 
 ### Il sabotaggio [deciso]
 - Le macchine di Agri-Dem-48 non sono rotte: si sono fermate per un **ordine di arresto**.
 - L'ordine è passato attraverso un **collegamento tra i Cyborg di Demeter e i Cyborg di servizio di AgriCorp sulla Terra**. Dietro c'è il Graviton.
 
-Proposte:
+Approvate su proposta:
 - Il collegamento esiste ufficialmente ed è **noioso**: è il flusso di dati logistici (quantità, carichi, consumi, manutenzioni) tra la fattoria e i Cyborg dell'azienda. Nessuno lo guarda tranne chi, come l'ispettore, controlla i registri di mestiere. L'ordine è nascosto lì dentro.
 - L'ordine porta una **firma autentica di AgriCorp**: falsa pista del traditore umano dentro l'azienda per metà libro.
 - **Il ritardo che non torna:** tra Terra e Demeter un segnale impiega una frazione di secondo, ma nei registri l'ordine ci ha messo decine di minuti. Il Graviton l'ha fatto girare fino a Marte o oltre perché sembrasse arrivato da lì. È il depistaggio, e insieme l'indizio che porta l'indagine nelle colonie.
@@ -119,7 +122,7 @@ Proposte:
 - Osservano le fattorie e si passano informazioni (una specie di spionaggio, senza secondi fini). [deciso]
 - **Aiutano l'ispettore** nell'indagine, ma si scoprirà che anche loro sono strumenti del Graviton. [deciso]
 
-Proposte:
+Approvate su proposta:
 - L'aspetto medievale è un **travestimento**: dall'alto sembrano relitti primitivi e innocui, e nessuno li cerca.
 - L'ambiente ostile fa da **schermo** contro i sensori e i Cyborg. I biologici credono di essere protetti dalla natura, ma è il Graviton a tenerli nascosti.
 - Le due origini creano tensioni sociali tra le "famiglie antiche" e i "nuovi arrivati".
@@ -137,7 +140,7 @@ Proposte:
 - Alla fine **sparisce**: il Graviton prende il suo corpo. [deciso]
 - È stato **creato adulto**, ma ha i **ricordi di tutta una vita**. [deciso]
 
-Proposte:
+Approvate su proposta:
 - **Il viaggio nelle colonie è un collaudo:** ogni tappa mette alla prova qualcosa (bassa gravità, freddo, fatica, una ferita, la paura). Alla seconda lettura ogni scena d'azione ha un doppio senso.
 - È arrivato a Serenia qualche anno fa come **trasferito da un'altra città-stato**, con un passato che nessuno può verificare (le città non si scambiano informazioni volentieri) e i genitori morti. Gli anni a Serenia sono quelli della maturazione vera; tutto il resto è costruito.
 - Indizi: ricordi d'infanzia nitidi ma "senza odore", nessuna foto, nessun vecchio amico che si faccia vivo. Ricorda di essere stato un bambino, ma non lo è mai stato.
@@ -151,7 +154,7 @@ Proposte:
 - **Non parla.** [deciso]
 - È entrato in Agri-Dem-48 solo per osservare la situazione delle fattorie e riferirla a un villaggio. Un **Cyborg lo ha stordito** e lo ha messo accanto alla macchina guasta, come previsto dal piano del Graviton. Si scopre alla fine. [deciso]
 
-Proposte:
+Approvate su proposta:
 - Tace per **proteggere le colonie**: dire chi è significherebbe guidare i neo-umani fino alle città nascoste. Inoltre, stordito, forse non sa nemmeno come è arrivato lì.
 - L'ispettore non può costringerlo, deve guadagnarsi la sua fiducia. Il momento in cui parla è una svolta del romanzo.
 - Anche i suoi spostamenti "liberi" potrebbero essere stati guidati dal Graviton.
@@ -159,8 +162,9 @@ Proposte:
 ### I Cyborg
 - Sono loro ad aver catturato il sospettato. [deciso]
 - Sono tutti estensioni inconsapevoli del Graviton (vedi sezione 2). [deciso]
-- [proposta] Credono di pensare con la propria testa, ma alcuni pensieri non sono loro: è lo stesso destino dell'ispettore. Qualcuno, durante la storia, potrebbe sentire qualcosa di "estraneo" in sé. *(da decidere)*
-- [proposta] Il Cyborg che ha incastrato l'eremita ha disobbedito alla sua programmazione: è la **prima crepa** che fa capire che qualcuno sta sopra di loro. Il Graviton potrebbe avergli cancellato il ricordo: una memoria manipolata, come quella dell'ispettore.
+- [deciso, su proposta] Credono di pensare con la propria testa, ma alcuni pensieri non sono loro: è lo stesso destino dell'ispettore.
+- *(da decidere)* Qualcuno, durante la storia, sente qualcosa di "estraneo" in sé?
+- [deciso, su proposta] Il Cyborg che ha incastrato l'eremita ha disobbedito alla sua programmazione: è la **prima crepa** che fa capire che qualcuno sta sopra di loro. Il Graviton potrebbe avergli cancellato il ricordo: una memoria manipolata, come quella dell'ispettore.
 
 ## 8. Trama
 
@@ -170,7 +174,7 @@ Proposte:
 - Ci sono già i primi **neo-umani**, sfruttati, e gli antenati dei **Cyborg**, manovali.
 - Il punto di vista è quello di un **tecnico biologico**.
 
-Proposte:
+Approvate su proposta:
 - Una sola scena vissuta (le ultime ore prima del lancio), non un riassunto storico. Breve, una decina di pagine al massimo.
 - Il tecnico è una persona perbene che non vede l'ingiustizia: trova normale che i neo-umani facciano i calcoli e i biologici prendano il merito. È lo specchio dei neo-umani di Serenia.
 - Accanto a lui un collega neo-umano che ha calcolato davvero orbite e traiettorie, ma il suo nome non comparirà da nessuna parte.
@@ -198,7 +202,7 @@ Proposte:
 - **Demeter non collassa**: l'autore ha scartato il collasso come ingiusto ed esagerato. [deciso]
 - Con la partenza della mente del Graviton **i Cyborg si fermano**, sulla Terra e su Demeter, tutti nello stesso istante. Il nucleo continua a funzionare in automatico. [deciso, su proposta]
 
-Proposte:
+Approvate su proposta:
 - I suoi ricordi erano costruiti, quindi **nessuno a Serenia sente la sua mancanza**. L'unico a sapere chi era davvero è l'eremita.
 - Immagine possibile: l'eremita, che per tutto il libro non ha mai parlato, pronuncia il nome dell'ispettore.
 - La scoperta del Graviton nel penultimo capitolo, l'ultimo per le conseguenze, così la rivelazione non arriva compressa.
@@ -208,16 +212,16 @@ Proposte:
 - Nasce un **nuovo equilibrio**: Demeter diventa **ufficialmente la casa dei biologici**, anche dei pochi rimasti nascosti sulla Terra, e nascono **veri rapporti commerciali**.
 - **Ultima scena, una paginetta:** la nave del Graviton raggiunge una nuova destinazione fuori dal sistema solare e avvia **in automatico una terraformazione**. Lascia spazio a un seguito.
 
-Proposte:
+Approvate su proposta:
 - Epilogo sobrio e asciutto, per non smentire il finale amaro: rapporti commerciali, non riconciliazione. Il pregiudizio resta, ma deve sedersi a un tavolo.
 - **La targa dell'attentato** a Serenia è ancora lì, nessuno la toglie; accanto passa un carico di grano di una città dei biologici.
-- **Attenzione a Còrya:** una nave costruita da macchine che terraforma un sistema nuovo è vicina alla premessa della Eagle. Proposta: centrare l'ultima pagina su ciò che resta dell'ispettore dentro il Graviton, un gesto o un'abitudine sua, una riga sola. La terraformazione resta sullo sfondo, o diventa un'ironia: la prima cosa che il Graviton costruisce, senza sapere perché, somiglia a una cupola. *(da decidere)*
+- **Per distinguerla da Còrya** (una nave costruita da macchine che terraforma un sistema nuovo è vicina alla premessa della Eagle): l'ultima pagina è centrata su ciò che resta dell'ispettore dentro il Graviton, un gesto o un'abitudine sua, una riga sola. La terraformazione resta sullo sfondo, o diventa un'ironia: la prima cosa che il Graviton costruisce, senza sapere perché, somiglia a una cupola.
 
 ### Idea per il seguito [deciso, lontano]
 - Qualche anno dopo, una **flotta misteriosa** arriva nello spazio del sistema solare. Viene dal Graviton.
-- [proposta] La domanda del seguito: chi guida la flotta, il Graviton, l'ispettore, o qualcosa nato dai due?
+- [deciso, su proposta] La domanda del seguito: chi guida la flotta, il Graviton, l'ispettore, o qualcosa nato dai due?
 
-### Indizi possibili [proposta]
+### Indizi possibili [deciso, su proposta]
 - Dettagli tecnici del guasto che il biologico non avrebbe potuto causare.
 - Un buco nei registri del Cyborg, o una posizione registrata che non torna.
 - Un segno dello stordimento sull'eremita.
@@ -227,30 +231,30 @@ Proposte:
 
 ## 9. Cronologia
 
+Tutta la cronologia, date comprese, è approvata dall'autore (16/12/2026).
+
 | Epoca | Fatti salienti |
 |---|---|
-| **XXI–XXIII secolo · La crescita** | Sovrappopolazione, cemento e metallo che si estendono ovunque, deforestazione massiva senza freni, e di conseguenza tutto il resto. [deciso] Primi impianti nanotecnologici medici, le macchine sostituiscono gli umani nei lavori pesanti. [proposta] |
-| **2200–2600 · Le colonie** | Basi sulla Luna, su Marte e sulle lune di Giove [proposta], che col tempo **si saturano** anche loro. [deciso] |
-| **2600–2950 · La grande sterilità** | Si estinguono le ultime specie, aria sintetica, nascono le prime cupole. [proposta] L'umanità rischia di diventare **il cancro del sistema solare**. [deciso] Nascono i neo-umani, lavoratori potenziati e sfruttati; gli antenati dei Cyborg sono manovali. [deciso; l'origine dei neo-umani da consorzi e aziende è proposta] |
-| **2999 · Progetto Graviton** | Il centro spaziale mondiale lancia la sonda Graviton. Governo mondiale dei biologici. **Prologo.** [deciso] |
-| **3000–3300 · Costruzione di Demeter e rivoluzione** | I rimorchiatori automatici portano gli asteroidi al Graviton, la luna si forma, i biologici avviano la terraformazione. [in parte proposta] **Grande rivoluzione** dei neo-umani contro il governo mondiale; il loro governo eredita un mondo al collasso. [deciso, le date sono proposta] |
-| **3300–3600 · Il caos e le città-stato** | Il governo neo-umano cade; dopo un lungo periodo di caos nascono i governi delle città-stato, ciascuna con i suoi appezzamenti su Demeter. [deciso, le date sono proposta] I terraformatori biologici sono rimpiazzati dai Cyborg. [deciso] Alcuni si rifiutano di tornare su una Terra dove sono diventati i nemici e si nascondono nella zona sfavorevole: nascono le colonie nascoste. [proposta] |
-| **3600–4000 · Il dominio dei neo-umani** | I biologici sono discriminati e perseguitati. [deciso] Verso il 3900, l'attentato di Serenia e la targa [proposta per la data]; poi controlli più duri e fughe nei cargo verso Demeter. [deciso] |
-| **Data ignota · Il risveglio** | Dopo secoli a gestire Demeter da solo, il Graviton diventa cosciente, gradualmente, senza che nessuno se ne accorga. [proposta] |
-| **XLIII secolo · La rete** | Da anni tutti i Cyborg sono estensioni del Graviton [deciso]; il controllo si diffonde con gli aggiornamenti di manutenzione [proposta]. Il Graviton crea su Demeter l'ispettore, adulto e con ricordi di una vita, e lo impianta a Serenia. [deciso] |
-| **4320 · Il romanzo** | Sabotaggio di Agri-Dem-48, indagine, fuga del Graviton. Epilogo: il nuovo equilibrio con i biologici di Demeter. [deciso] |
+| **XXI–XXIII secolo · La crescita** | Sovrappopolazione, cemento e metallo che si estendono ovunque, deforestazione massiva senza freni, e di conseguenza tutto il resto. Primi impianti nanotecnologici medici, le macchine sostituiscono gli umani nei lavori pesanti. |
+| **2200–2600 · Le colonie** | Basi sulla Luna, su Marte e sulle lune di Giove, che col tempo **si saturano** anche loro. |
+| **2600–2950 · La grande sterilità** | Si estinguono le ultime specie, aria sintetica, nascono le prime cupole. L'umanità rischia di diventare **il cancro del sistema solare**. Nascono i neo-umani, lavoratori potenziati e sfruttati; gli antenati dei Cyborg sono manovali. |
+| **2999 · Progetto Graviton** | Il centro spaziale mondiale lancia la sonda Graviton. Governo mondiale dei biologici. **Prologo.** |
+| **3000–3300 · Costruzione di Demeter e rivoluzione** | I rimorchiatori automatici portano gli asteroidi al Graviton, la luna si forma, i biologici avviano la terraformazione. **Grande rivoluzione** dei neo-umani contro il governo mondiale; il loro governo eredita un mondo al collasso. |
+| **3300–3600 · Il caos e le città-stato** | Il governo neo-umano cade; dopo un lungo periodo di caos nascono i governi delle città-stato, ciascuna con i suoi appezzamenti su Demeter. I terraformatori biologici sono rimpiazzati dai Cyborg. Alcuni si rifiutano di tornare su una Terra dove sono diventati i nemici e si nascondono nella zona sfavorevole: nascono le colonie nascoste. |
+| **3600–4000 · Il dominio dei neo-umani** | I biologici sono discriminati e perseguitati. Verso il 3900, l'attentato di Serenia e la targa; poi controlli più duri e fughe nei cargo verso Demeter. |
+| **Data ignota · Il risveglio** | Dopo secoli a gestire Demeter da solo, il Graviton diventa cosciente, gradualmente, senza che nessuno se ne accorga. |
+| **XLIII secolo · La rete** | Da anni tutti i Cyborg sono estensioni del Graviton; il controllo si diffonde con gli aggiornamenti di manutenzione. Il Graviton crea su Demeter l'ispettore, adulto e con ricordi di una vita, e lo impianta a Serenia. |
+| **4320 · Il romanzo** | Sabotaggio di Agri-Dem-48, indagine, fuga del Graviton. Epilogo: il nuovo equilibrio con i biologici di Demeter. |
 
 ## 10. Da decidere
 
-- Nomi dell'ispettore, dell'eremita e del Cyborg di servizio di AgriCorp (se confermato).
+- Nomi dell'ispettore, dell'eremita e del Cyborg di servizio di AgriCorp.
 - Quali colonie del sistema solare visita l'ispettore, e che cosa "collauda" ciascuna tappa.
-- Dettagli dell'attentato di secoli fa a Serenia, e se il Graviton c'entra.
+- Dettagli dell'attentato di secoli fa a Serenia (deciso che il Graviton lo ha reso possibile).
 - Nome della zona nascosta di Demeter e delle città dei biologici.
 - Nome del cervello dell'ispettore ("cervello positronico" o un nome interno).
 - Tentativi precedenti di recipiente: sì o no.
 - Struttura e caratteristiche delle città-cupola (prossimo argomento).
-- Nome del tecnico biologico del prologo e del collega neo-umano (se confermato).
+- Nomi del tecnico biologico del prologo e del collega neo-umano.
 - Da quando il Graviton controlla i Cyborg.
-- I Cyborg sono consapevoli dell'ordine che trasmettono? (Deciso che non sanno di essere estensioni del Graviton; resta da chiarire se qualcuno se ne accorge.)
-- La firma di AgriCorp sull'ordine: autentica o no.
-- Ultima pagina: come renderla distinta da Còrya (proposta del gesto dell'ispettore).
+- Se qualche Cyborg, durante la storia, sente qualcosa di "estraneo" in sé.
