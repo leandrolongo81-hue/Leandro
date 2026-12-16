@@ -1,6 +1,6 @@
 # Progetto Graviton: bibbia del mondo
 
-Versione di lavoro: 16 dicembre 2026 (quarta versione: tutte le proposte precedenti approvate dall'autore).
+Versione di lavoro: 16 dicembre 2026 (quinta versione: struttura delle città-cupola).
 
 È un progetto distinto da **Còrya** (hard sci-fi generazionale). Qui si fa space opera e se ne evitano gli elementi: niente città-nave, niente entità dell'universo precedente.
 
@@ -32,7 +32,28 @@ Legenda:
 - Le città-cupola si estendono anche **sottoterra**, dove si trovano le **zone industriali**. [deciso]
 - [deciso, su proposta] Il cibo di Demeter decide quante persone può avere ogni città: le quote di produzione diventano limiti di popolazione. Un sabotaggio su Agri-Dem-48 minaccia quante persone Serenia potrà permettersi.
 - [deciso, su proposta] Verticalità sociale: sopra la cupola la luce e la vita "idilliaca", sotto le fabbriche, il rumore, il lavoro sporco, i Cyborg. Nel sottosuolo possono nascondersi magazzini, vecchi tunnel, forse qualche biologico mai fuggito.
-- Struttura e caratteristiche delle città: *(da discutere)*.
+- Struttura e caratteristiche delle città: vedi sotto.
+
+### Le città-cupola [deciso]
+- **Struttura standardizzata**, uguale in tutte le città-stato; **le regole** cambiano da città a città.
+- Pianta **circolare**, coperta dalla cupola di metallo trasparente.
+- Al centro sorge la **Torre**: esce dalla cupola e sul tetto ha una **piattaforma che fa da spazioporto**; in basso sprofonda sottoterra fino all'ultimo livello sotterraneo.
+- Superficie, dall'esterno verso il centro:
+  - **anello esterno:** zona residenziale con **ville singole**, ceto **alto**;
+  - **anello intermedio:** **palazzine**, ceto **medio-alto**;
+  - **centro:** **zona amministrativa e commerciale**, con la Torre e la **piazza centrale**.
+- Sottosuolo:
+  - **livelli delle fabbriche**, dove vivono anche i **ceti più bassi**;
+  - impianti di **aria e acqua sintetiche**, vicino alla centrale;
+  - all'**ultimo livello** la **centrale geotermica**.
+- I **Cyborg** stanno nelle case dei ricchi e nei sotterranei, e lavorano anche negli **uffici**.
+- A **Serenia** la **targa dell'attentato** è nella **piazza centrale**; la **sede di AgriCorp** è **nella Torre**.
+
+Approvate su proposta:
+- La Torre è la spina dorsale della città: tutto ciò che entra o esce, merci, potere e segreti, passa da lì. Ogni carico da Demeter atterra sul suo tetto.
+- I ricchi vivono ai margini, lontani dal rumore dello spazioporto e delle fabbriche, a ridosso della cupola: vedono il deserto e, di notte, Demeter che sorge. L'unico verde del mondo, visto da lontano dai più privilegiati.
+- In superficie la città sembra tutta benestante, come Serenia sembra idilliaca: la povertà, come i biologici, sta dove non si vede. Il cuore vitale della città (aria, acqua, energia) sta nella sua parte più bassa e disprezzata.
+- La struttura comune rende facile al lettore orientarsi nelle altre città che l'ispettore attraversa; a distinguerle sono cultura e regole.
 
 ### Demeter [deciso]
 - È la **seconda luna** della Terra: artificiale, costruita con asteroidi attorno al nucleo artificiale **Graviton**, e terraformata.
@@ -254,7 +275,6 @@ Tutta la cronologia, date comprese, è approvata dall'autore (16/12/2026).
 - Nome della zona nascosta di Demeter e delle città dei biologici.
 - Nome del cervello dell'ispettore ("cervello positronico" o un nome interno).
 - Tentativi precedenti di recipiente: sì o no.
-- Struttura e caratteristiche delle città-cupola (prossimo argomento).
 - Nomi del tecnico biologico del prologo e del collega neo-umano.
 - Da quando il Graviton controlla i Cyborg.
 - Se qualche Cyborg, durante la storia, sente qualcosa di "estraneo" in sé.
