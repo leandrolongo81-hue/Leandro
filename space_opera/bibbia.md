@@ -1,6 +1,6 @@
 # Progetto Graviton: bibbia del mondo
 
-Versione di lavoro: 16 dicembre 2026 (quinta versione: struttura delle città-cupola).
+Versione di lavoro: 16 dicembre 2026 (sesta versione: Danyson Role e la gerarchia di AgriCorp).
 
 È un progetto distinto da **Còrya** (hard sci-fi generazionale). Qui si fa space opera e se ne evitano gli elementi: niente città-nave, niente entità dell'universo precedente.
 
@@ -152,7 +152,12 @@ Approvate su proposta:
 
 ## 7. Personaggi
 
-### L'ispettore (nome da decidere)
+### L'ispettore: Danyson Role, detto Dan
+- Nome **Danyson Role**, detto **Dan**. È un **ispettore di terzo livello** di AgriCorp. [deciso]
+- Gerarchia di AgriCorp: il **direttore**, poi il **primo livello** (il più alto, risponde solo al direttore), il **secondo livello**, il **terzo livello**. [deciso]
+- Dan riceve l'incarico **di prima mattina, appena entrato in ufficio**: il suo **secondo livello** gli dice di salire **al piano di sopra** per delle comunicazioni, e lì il **primo livello** gli affida il caso. [deciso]
+- [proposta] "Role" in inglese significa "ruolo": un uomo che recita, senza saperlo, una vita scritta da altri. "Danyson" suona come "figlio di Dany": un nome di discendenza per chi non ha mai avuto genitori. Indizi nascosti in bella vista.
+- [proposta] Un ispettore di grado basso, un po' sottovalutato, a cui tocca un caso più grande di lui: perché proprio lui è un piccolo mistero da seminare.
 - È un **ispettore di controllo di AgriCorp**, non un poliziotto. Viene mandato **controvoglia** su Demeter. [deciso]
 - Si crede un neo-umano di Serenia. In realtà è **fatto interamente di nanomacchine**: è stato **creato su Demeter** dal Graviton e poi impiantato a Serenia con **ricordi costruiti**. [deciso]
 - È il contenitore pensato per la mente del Graviton. L'indagine è l'esperimento definitivo su come si è sviluppata la sua creazione. [deciso]
@@ -269,7 +274,7 @@ Tutta la cronologia, date comprese, è approvata dall'autore (16/12/2026).
 
 ## 10. Da decidere
 
-- Nomi dell'ispettore, dell'eremita e del Cyborg di servizio di AgriCorp.
+- Nomi dell'eremita e del Cyborg di servizio di AgriCorp.
 - Quali colonie del sistema solare visita l'ispettore, e che cosa "collauda" ciascuna tappa.
 - Dettagli dell'attentato di secoli fa a Serenia (deciso che il Graviton lo ha reso possibile).
 - Nome della zona nascosta di Demeter e delle città dei biologici.
