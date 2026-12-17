@@ -1,0 +1,65 @@
+# Urban fantasy (titolo da decidere): bibbia del mondo
+
+Versione di lavoro: 17 dicembre 2026 (prima versione).
+
+È la quarta idea di romanzo, distinta da **Còrya**, **Progetto Graviton**, **Armonie** e dal racconto romano.
+
+Legenda:
+- **[deciso]**: scelto dall'autore
+- **[deciso, su proposta]**: idea emersa nella discussione e approvata dall'autore
+- **[proposta]**: idea emersa nella discussione, non ancora confermata dall'autore
+
+---
+
+## 1. Genere e impianto
+
+- **Urban fantasy** ambientato in una città reale: **Lecce**. [deciso]
+- La protagonista scopre di discendere da una razza di volpi antropomorfe, le **Zenko**, e affronta le minacce che arrivano dal regno di **Yomi**. [deciso]
+- [proposta] Le code come crescita interiore: ogni coda nuova arriva per una ragione emotiva (una perdita, una scelta difficile, un'accettazione di sé), non per allenamento. La crescita magica coincide con la crescita del personaggio. Le code possibili sono nove: il primo romanzo potrebbe coprirne solo le prime, lasciando le altre ai seguiti.
+
+## 2. I tre regni
+
+### Il nostro mondo: il regno intermedio [deciso]
+- È il mondo umano, con **Lecce** come luogo della storia.
+- **Non ha vincoli**: nessun sortilegio lo protegge. Per questo le creature di Yomi possono entrarvi attraverso dei **portali**.
+
+### Il regno delle Zenko [deciso]
+- Regno **parallelo**, creato da **Inari**.
+- La sua città **coincide per posizione** con Lecce: ogni luogo della città ha un suo "doppio" nell'altro regno.
+- È protetto da un **sortilegio di Inari**, fatto alla creazione di quel mondo per difendersi dalla sua controparte, la creatrice di Yomi. Le creature di Yomi non possono entrarvi direttamente.
+- Dal nostro mondo vi si accede tramite **portali** che le creature di Yomi devono ancora scoprire.
+
+### Yomi [deciso]
+- Altro regno **parallelo**, il mondo da cui vengono le minacce.
+- Fu creato dalla **controparte di Inari**. [deciso, su proposta] Questa controparte è **Izanami**, che nel mito giapponese regna su Yomi, il regno dei morti, dopo la fuga di Izanagi.
+- Le sue creature (demoni, altre creature e **kitsune oscure**) vogliono entrare nel regno delle Zenko. Passano per il nostro mondo, entrando con dei portali, e lì cercano i portali che portano alle Zenko.
+- [proposta] Anche Yomi coincide per posizione con Lecce: tre strati sovrapposti nello stesso luogo, con Yomi "sotto", come una città dei morti.
+
+### Il motore della trama [deciso, su proposta]
+- È una **corsa ai portali**: le creature di Yomi li cercano, e qualcuno deve trovarli prima di loro o difenderli. Ogni portale può essere una tappa del romanzo, legata a un luogo reale di Lecce.
+
+## 3. Le Zenko [deciso]
+
+- Volpi **antropomorfe**, uomini e donne. Il nome viene dal folklore giapponese, dove le *zenko* sono le volpi benevole messaggere di Inari.
+- [proposta] Le kitsune oscure si chiamano **yako**, come le volpi selvatiche e maligne della tradizione. Da decidere se vengono da Yomi o sono Zenko corrotte da Yomi.
+
+## 4. La protagonista
+
+- Ragazza **normalissima**, a **fine adolescenza**. [deciso]
+- Scopre di discendere dalle **Zenko**. [deciso]
+- **Non si trasforma**: sviluppa solo le **code** e i **poteri magici**. [deciso]
+- Le code compaiono come **code di fuoco fatuo blu**. Nel folklore il *kitsune-bi*, il "fuoco di volpe", è proprio una fiammella fredda e bluastra. [deciso]
+- Ogni coda nuova segna un'**evoluzione nel controllo dei poteri**. [deciso]
+- [deciso, su proposta] Il suo risveglio non è una coincidenza: il suo sangue Zenko **reagisce ai portali**, li sente o addirittura li attiva. È insieme la difesa e il pericolo: Yomi la caccia perché, senza saperlo, può portare le sue creature dove vogliono arrivare. È anche il motivo per cui la minaccia si muove proprio adesso.
+- Lei stessa, umana e Zenko insieme, è il "regno intermedio" fatto persona.
+
+## 5. Da decidere
+
+- Titolo.
+- Nome della protagonista, la sua famiglia e la sua vita prima del risveglio.
+- Come il sangue Zenko è arrivato nel nostro mondo: un antenato che ha attraversato il confine, per amore o in fuga?
+- Le Zenko sanno del pericolo? Sorvegliano il nostro mondo, o sono ignare e protette dietro il sortilegio, magari anche un po' arroganti?
+- Origine delle kitsune oscure: vengono da Yomi o sono Zenko corrotte?
+- Yomi coincide anch'esso con Lecce (proposta sopra)?
+- Quali luoghi di Lecce ospitano i portali e quali sono i loro "doppi" nel regno delle Zenko.
+- Personaggi di contorno: alleati, mentori, antagonisti.
