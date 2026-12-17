@@ -50,6 +50,7 @@ Legenda:
 - All'inizio della storia le Zenko **non sanno come raggiungere il nostro mondo**: lo scoprono solo dopo il risveglio della protagonista. [deciso]
 - La **magia dei portali** verso la Terra è **antica e perduta**: da **secoli** le Zenko non accedono agli altri mondi. [deciso]
 - L'antenato della protagonista arrivò a Lecce e **vi rimase per amore**. [deciso]
+- [deciso, su proposta] Era **una donna**: una Zenko che nel Seicento si innamorò di un leccese. Le Zenko restano comunque uomini e donne: è il caso di questa antenata, non una regola.
 - [deciso, su proposta] Arrivò nel Seicento, negli anni d'oro del barocco leccese. Un tempo quindi Zenko e umani si incontravano, e l'antenato arrivò prima che quella magia andasse perduta. A Lecce ne restano tracce che nessuno sa più leggere: volti di volpe nascosti tra i fregi del barocco, leggende di paese, un luogo che la gente evita senza sapere perché.
 - [deciso, su proposta] La perdita non fu un caso: la magia fu sigillata o dimenticata di proposito, ed è collegata alla storia dell'antenato. Il consiglio degli anziani ne custodisce il ricordo o la colpa.
 - [deciso, su proposta] Simmetria: il sangue della protagonista riapre la strada a entrambi i regni. Yomi lo vuole per raggiungere le Zenko, le Zenko lo seguono per ritrovare la Terra. È lei la chiave che tutti cercano.
@@ -98,7 +99,7 @@ Legenda:
 
 ### Proposte per la scheda (in attesa di conferma)
 - [proposta] **Età e vita:** diciotto anni, ultimo anno di liceo, l'anno della maturità, quando tutti le chiedono cosa farà della sua vita. Lavora qualche pomeriggio in una libreria del centro storico.
-- [proposta] **Famiglia:** vive con la madre e la **nonna materna**; il sangue Zenko passa per la linea femminile. Il padre è presente e normalissimo, un punto fermo umano (niente orfana, cliché del genere).
+- [proposta] **Famiglia:** vive con la madre e la **nonna materna**; il sangue Zenko le arriva dalla parte della madre, risalendo fino all'antenata. Non è una regola che lo erediti solo chi è donna: può passare anche per un uomo della famiglia e restare addormentato. Il padre è presente e normalissimo, un punto fermo umano (niente orfana, cliché del genere).
 - [proposta] **La nonna** è piena di racconti di famiglia ("una nostra antenata veniva da lontano"). Non conosce la verità, ma custodisce senza saperlo un **oggetto di famiglia** del Seicento, per esempio una piccola pietra scolpita a forma di volpe, legato ai portali.
 - [proposta] **Carattere:** riservata, ironica, lettrice accanita. Si è sempre sentita "un po' fuori posto" senza sapere perché.
 - [proposta] **Piccoli segni da sempre:** mani sempre fredde, la notte che la calma, un sogno ricorrente di una Lecce dorata e perfetta, il doppio della città nel regno delle Zenko.
@@ -109,7 +110,7 @@ Legenda:
 ## 6. Da decidere
 
 - Famiglia e vita di Celeste prima del risveglio (vedi le proposte nella sezione 5).
-- Chi era l'antenato della protagonista (uomo o donna), quando arrivò a Lecce e chi amò.
+- Chi era l'antenata della protagonista e chi amò a Lecce.
 - Che fine ha fatto la prima sorella.
 - Perché la magia dei portali andò perduta.
 - Chi è la yako della prima incursione, sotto quale maschera si presenta, e quale legame ha con la protagonista.
