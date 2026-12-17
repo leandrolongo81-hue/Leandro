@@ -1,6 +1,6 @@
 # Urban fantasy (titolo da decidere): bibbia del mondo
 
-Versione di lavoro: 17 dicembre 2026 (seconda versione: le Zenko scoprono il pericolo).
+Versione di lavoro: 17 dicembre 2026 (terza versione: la magia perduta dei portali).
 
 È la quarta idea di romanzo, distinta da **Còrya**, **Progetto Graviton**, **Armonie** e dal racconto romano.
 
@@ -29,6 +29,10 @@ Legenda:
 - È protetto da un **sortilegio di Inari**, fatto alla creazione di quel mondo per difendersi dalla sua controparte, la creatrice di Yomi. Le creature di Yomi non possono entrarvi direttamente.
 - Dal nostro mondo vi si accede tramite **portali** che le creature di Yomi devono ancora scoprire.
 - All'inizio della storia le Zenko **non sanno come raggiungere il nostro mondo**: lo scoprono solo dopo il risveglio della protagonista. [deciso]
+- La **magia dei portali** verso la Terra è **antica e perduta**: da **secoli** le Zenko non accedono agli altri mondi. [deciso]
+- [proposta] Un tempo quindi Zenko e umani si incontravano, e l'antenato della protagonista arrivò a Lecce prima che quella magia andasse perduta. A Lecce ne restano tracce che nessuno sa più leggere: volti di volpe nascosti tra i fregi del barocco, leggende di paese, un luogo che la gente evita senza sapere perché.
+- [proposta] La perdita non fu un caso: la magia fu sigillata o dimenticata di proposito, ed è collegata alla storia dell'antenato. Il consiglio degli anziani ne custodisce il ricordo o la colpa.
+- [proposta] Simmetria: il sangue della protagonista riapre la strada a entrambi i regni. Yomi lo vuole per raggiungere le Zenko, le Zenko lo seguono per ritrovare la Terra. È lei la chiave che tutti cercano.
 
 ### Yomi [deciso]
 - Altro regno **parallelo**, il mondo da cui vengono le minacce.
@@ -69,7 +73,8 @@ Legenda:
 - Titolo.
 - Nome della protagonista, la sua famiglia e la sua vita prima del risveglio.
 - Come il sangue Zenko è arrivato nel nostro mondo: un antenato che ha attraversato il confine, per amore o in fuga?
-- Se le Zenko non sapevano come raggiungere la Terra, come ci è arrivato l'antenato della protagonista? Un passaggio perduto, un segreto del consiglio, un esilio?
+- Chi era l'antenato della protagonista, quando arrivò a Lecce e perché vi rimase.
+- Perché la magia dei portali andò perduta.
 - Chi è la yako della prima incursione, sotto quale maschera si presenta, e quale legame ha con la protagonista.
 - Origine delle kitsune oscure: vengono da Yomi o sono Zenko corrotte?
 - Yomi coincide anch'esso con Lecce (proposta sopra)?
