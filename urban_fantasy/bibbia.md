@@ -1,13 +1,13 @@
 # Cronache di una Kitsune: bibbia del mondo
 
-Versione di lavoro: 17 dicembre 2026 (nona versione: forma del titolo).
+Versione di lavoro: 17 dicembre 2026 (decima versione: Celeste Pellegrino).
 
 È la quarta idea di romanzo, distinta da **Còrya**, **Progetto Graviton**, **Armonie** e dal racconto romano.
 
 Legenda:
 - **[deciso]**: scelto dall'autore
 - **[deciso, su proposta]**: idea emersa nella discussione e approvata dall'autore
-- **[proposta]**: idea emersa nella discussione, non ancora confermata dall'autore (al momento nessuna)
+- **[proposta]**: idea emersa nella discussione, non ancora confermata dall'autore
 
 ---
 
@@ -81,6 +81,12 @@ Legenda:
 
 ## 5. La protagonista
 
+### Nome [deciso]
+- **Celeste Pellegrino**.
+- *Celeste* come il blu delle sue code.
+- *Pellegrino* è un cognome comune al Sud e vuol dire "chi viene da lontano, lo straniero di passaggio": racconta l'antenato che attraversò i mondi e si fermò a Lecce per amore, senza richiamare le volpi. Scartato *Volpe*: con "Kitsune" nel titolo sarebbe stato come prendere in giro i lettori.
+
+### Quello che si sa di lei
 - Ragazza **normalissima**, a **fine adolescenza**. [deciso]
 - Scopre di discendere dalle **Zenko**. [deciso]
 - **Non si trasforma**: sviluppa solo le **code** e i **poteri magici**. [deciso]
@@ -88,10 +94,21 @@ Legenda:
 - Ogni coda nuova segna un'**evoluzione nel controllo dei poteri**. [deciso]
 - [deciso, su proposta] Il suo risveglio non è una coincidenza: il suo sangue Zenko **reagisce ai portali**, li sente o addirittura li attiva. È insieme la difesa e il pericolo: Yomi la caccia perché, senza saperlo, può portare le sue creature dove vogliono arrivare. È anche il motivo per cui la minaccia si muove proprio adesso.
 - Lei stessa, umana e Zenko insieme, è il "regno intermedio" fatto persona.
+- Aspetto (dalla copertina): capelli lunghi, scuri e mossi, giacca scura oversize, jeans, scarpe da ginnastica consumate, sempre con un libro in mano.
+
+### Proposte per la scheda (in attesa di conferma)
+- [proposta] **Età e vita:** diciotto anni, ultimo anno di liceo, l'anno della maturità, quando tutti le chiedono cosa farà della sua vita. Lavora qualche pomeriggio in una libreria del centro storico.
+- [proposta] **Famiglia:** vive con la madre e la **nonna materna**; il sangue Zenko passa per la linea femminile. Il padre è presente e normalissimo, un punto fermo umano (niente orfana, cliché del genere).
+- [proposta] **La nonna** è piena di racconti di famiglia ("una nostra antenata veniva da lontano"). Non conosce la verità, ma custodisce senza saperlo un **oggetto di famiglia** del Seicento, per esempio una piccola pietra scolpita a forma di volpe, legato ai portali.
+- [proposta] **Carattere:** riservata, ironica, lettrice accanita. Si è sempre sentita "un po' fuori posto" senza sapere perché.
+- [proposta] **Piccoli segni da sempre:** mani sempre fredde, la notte che la calma, un sogno ricorrente di una Lecce dorata e perfetta, il doppio della città nel regno delle Zenko.
+- [proposta] **Difetto e arco:** vuole a tutti i costi essere normale; il suo percorso è accettare di essere due cose insieme.
+- [proposta] **La prima coda** si accende quando sceglie di proteggere qualcuno durante la prima incursione: il primo atto di coraggio, non di paura.
+- [proposta] **Contorno:** un amico o un'amica del cuore, umano, primo a scoprire il segreto. La yako mascherata potrebbe essere qualcuno appena entrato nella sua vita (un nuovo compagno di classe, un cliente abituale della libreria).
 
 ## 6. Da decidere
 
-- Nome della protagonista, la sua famiglia e la sua vita prima del risveglio.
+- Famiglia e vita di Celeste prima del risveglio (vedi le proposte nella sezione 5).
 - Chi era l'antenato della protagonista (uomo o donna), quando arrivò a Lecce e chi amò.
 - Che fine ha fatto la prima sorella.
 - Perché la magia dei portali andò perduta.
