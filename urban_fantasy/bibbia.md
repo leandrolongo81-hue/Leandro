@@ -1,6 +1,6 @@
 # Urban fantasy (titolo da decidere): bibbia del mondo
 
-Versione di lavoro: 17 dicembre 2026 (quarta versione: le tre dee sorelle).
+Versione di lavoro: 17 dicembre 2026 (quinta versione: mito e realtà).
 
 È la quarta idea di romanzo, distinta da **Còrya**, **Progetto Graviton**, **Armonie** e dal racconto romano.
 
@@ -23,6 +23,9 @@ Legenda:
   - la **prima** creò la **Terra**;
   - la **seconda** creò un mondo che secondo lei doveva essere **più perfetto**: il regno delle **Zenko**;
   - la **terza**, **invidiosa** delle altre due, cercò di creare il suo mondo, ma per i motivi sbagliati: ne venne fuori **Yomi**.
+- **Mito e realtà** [deciso]: i nomi delle tre sorelle sono **Izanagi**, **Inari** e **Izanami**. Il mito e la religione dei giapponesi restano quelli che sono, e il romanzo non li tocca: nel mondo del romanzo, però, la *realtà* è quella delle tre sorelle. È lo stesso approccio di Stargate, che separava il mito dalla realtà.
+- [proposta] Assegnazione: **Izanagi** è la prima sorella (la Terra), **Inari** la seconda (il regno delle Zenko), **Izanami** la terza (Yomi). Il mito giapponese ne conserverebbe un'eco deformata: Izanagi e Izanami che creano le terre, Izanami che finisce in Yomi, Izanagi che ne sbarra l'uscita con un masso. Nel mito Izanagi è un dio maschio: è proprio una delle deformazioni del ricordo umano.
+- [proposta] Una nota dell'autore, in apertura o in chiusura, chiarisce che la mitologia del romanzo è inventata e non vuole correggere né sminuire lo shintoismo. Le Zenko possono considerare il mito umano un ricordo sbiadito, ma senza disprezzo.
 - [proposta] Il tema che ne nasce è **perfezione contro imperfezione**. La Terra è il mondo originale, imperfetto ma libero, e infatti è senza vincoli. Il regno delle Zenko è più perfetto ma chiuso, protetto da un sortilegio. Yomi è nato dall'invidia, una ferita più che un male puro. La protagonista, umana e Zenko insieme, sta in mezzo.
 - [proposta] La prima sorella è assente o silenziosa: non protesse la Terra con nessun sortilegio, per fiducia o perché se ne è andata. Nessun umano ricorda il suo nome.
 
@@ -47,7 +50,7 @@ Legenda:
 ### Yomi [deciso]
 - Altro regno **parallelo**, il mondo da cui vengono le minacce.
 - Fu creato dalla **terza sorella**, per invidia. [deciso]
-- Il suo nome era stato fissato in **Izanami** (nel mito giapponese regna su Yomi, il regno dei morti). Da riconsiderare: nel mito Izanami non è sorella di Inari, e anzi è lei a creare le terre del Giappone insieme a Izanagi. Vedi "Da decidere".
+- Il suo nome è **Izanami** (vedi "Mito e realtà"). [deciso]
 - Le sue creature (demoni, altre creature e **kitsune oscure**) vogliono entrare nel regno delle Zenko. Passano per il nostro mondo, entrando con dei portali, e lì cercano i portali che portano alle Zenko.
 - [proposta] Anche Yomi coincide per posizione con Lecce: tre strati sovrapposti nello stesso luogo, con Yomi "sotto", come una città dei morti.
 
@@ -84,7 +87,6 @@ Legenda:
 - Titolo.
 - Nome della protagonista, la sua famiglia e la sua vita prima del risveglio.
 - Chi era l'antenato della protagonista (uomo o donna), quando arrivò a Lecce e chi amò.
-- I nomi delle tre sorelle: Inari per la seconda; per la terza Izanami o un nome inventato; per la prima un nome da trovare.
 - Che fine ha fatto la prima sorella.
 - Perché la magia dei portali andò perduta.
 - Chi è la yako della prima incursione, sotto quale maschera si presenta, e quale legame ha con la protagonista.
