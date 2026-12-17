@@ -1,6 +1,6 @@
 # Urban fantasy (titolo da decidere): bibbia del mondo
 
-Versione di lavoro: 17 dicembre 2026 (prima versione).
+Versione di lavoro: 17 dicembre 2026 (seconda versione: le Zenko scoprono il pericolo).
 
 È la quarta idea di romanzo, distinta da **Còrya**, **Progetto Graviton**, **Armonie** e dal racconto romano.
 
@@ -28,6 +28,7 @@ Legenda:
 - La sua città **coincide per posizione** con Lecce: ogni luogo della città ha un suo "doppio" nell'altro regno.
 - È protetto da un **sortilegio di Inari**, fatto alla creazione di quel mondo per difendersi dalla sua controparte, la creatrice di Yomi. Le creature di Yomi non possono entrarvi direttamente.
 - Dal nostro mondo vi si accede tramite **portali** che le creature di Yomi devono ancora scoprire.
+- All'inizio della storia le Zenko **non sanno come raggiungere il nostro mondo**: lo scoprono solo dopo il risveglio della protagonista. [deciso]
 
 ### Yomi [deciso]
 - Altro regno **parallelo**, il mondo da cui vengono le minacce.
@@ -41,7 +42,17 @@ Legenda:
 ## 3. Le Zenko [deciso]
 
 - Volpi **antropomorfe**, uomini e donne. Il nome viene dal folklore giapponese, dove le *zenko* sono le volpi benevole messaggere di Inari.
-- [proposta] Le kitsune oscure si chiamano **yako**, come le volpi selvatiche e maligne della tradizione. Da decidere se vengono da Yomi o sono Zenko corrotte da Yomi.
+- [deciso, su proposta] Le kitsune oscure si chiamano **yako**, come le volpi selvatiche e maligne della tradizione. Da decidere se vengono da Yomi o sono Zenko corrotte da Yomi.
+
+### Il consiglio degli anziani [deciso]
+- Le Zenko sono guidate da un **consiglio degli Zenko anziani**.
+- È il consiglio a **percepire il risveglio del sangue** kitsune nella protagonista.
+
+### Come le Zenko scoprono il pericolo [deciso]
+- All'inizio sono ignare, protette dietro il sortilegio di Inari.
+- Lo scoprono con la **prima incursione**: una **yako** (kitsune oscura) entra nel nostro mondo **mascherata da normale essere umano**.
+- Sentono il risveglio del sangue nella protagonista e da lì scoprono anche loro **come accedere alla Terra**.
+- [proposta] L'incursione e il risveglio sono un unico evento: la yako mascherata si avvicina alla protagonista (una nuova compagna, un vicino, uno sconosciuto gentile), lei è in pericolo e il sangue si accende per difenderla. Compare la prima coda, e nello stesso istante il consiglio lo percepisce. È la scena d'apertura naturale del romanzo.
 
 ## 4. La protagonista
 
@@ -58,7 +69,8 @@ Legenda:
 - Titolo.
 - Nome della protagonista, la sua famiglia e la sua vita prima del risveglio.
 - Come il sangue Zenko è arrivato nel nostro mondo: un antenato che ha attraversato il confine, per amore o in fuga?
-- Le Zenko sanno del pericolo? Sorvegliano il nostro mondo, o sono ignare e protette dietro il sortilegio, magari anche un po' arroganti?
+- Se le Zenko non sapevano come raggiungere la Terra, come ci è arrivato l'antenato della protagonista? Un passaggio perduto, un segreto del consiglio, un esilio?
+- Chi è la yako della prima incursione, sotto quale maschera si presenta, e quale legame ha con la protagonista.
 - Origine delle kitsune oscure: vengono da Yomi o sono Zenko corrotte?
 - Yomi coincide anch'esso con Lecce (proposta sopra)?
 - Quali luoghi di Lecce ospitano i portali e quali sono i loro "doppi" nel regno delle Zenko.
