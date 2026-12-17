@@ -2,7 +2,9 @@
 
 Formato: verticale 2:3 (1024 × 1536, come la copertina di Còrya). L'immagine va generata **senza testo**: titoli e nome dell'autore li aggiungo dopo.
 
-Seconda versione: un unico testo con le esclusioni dentro. Corregge la prima generazione, che aveva fatto della coda una volpe intera con muso e orecchie, messo troppi volti di volpe sulla facciata e un frontone troppo alto, nello spazio del sottotitolo.
+Terza versione: un unico testo con le esclusioni dentro. Nel secondo tentativo il corpo della ragazza era contorto (busto, fianchi e testa girati in direzioni diverse): ora la posa è semplice e stabile.
+
+Nella seconda versione: Corregge la prima generazione, che aveva fatto della coda una volpe intera con muso e orecchie, messo troppi volti di volpe sulla facciata e un frontone troppo alto, nello spazio del sottotitolo.
 
 ## Prompt
 
@@ -11,9 +13,9 @@ Vertical book cover illustration, 2:3 portrait format, painterly semi-realistic 
 
 Night in the historic centre of Lecce, southern Italy. An ornate Baroque church façade carved from warm honey-coloured limestone: rich sculpted ornaments, columns, a large rose window, balconies supported by carved stone figures. The top of the façade stays in the middle of the image, well below the upper third. Hidden among the carvings there are only one or two very small fox faces, tiny and almost invisible, blending into the ornaments; the façade must not be covered in fox sculptures. Empty paved square, a single old street lamp, quiet and silent, no people, no cars, no crowd.
 
-In the lower middle of the image stands an ordinary late-teenage girl, about eighteen, seen from behind in three-quarter view, slightly turned so part of her face is visible in profile. Modern ordinary clothes: dark jacket, jeans, sneakers, long dark hair moving in a light wind. She is completely human: she has no fox ears, no animal ears and no animal features of any kind.
+In the lower middle of the image stands an ordinary late-teenage girl, about eighteen, seen from behind. She stands still in a natural, relaxed, anatomically correct pose: body upright and facing the church, shoulders and hips aligned in the same direction, weight evenly on both feet, arms relaxed at her sides. Her body is not twisted, not bent, not contorted. She only turns her head slightly to one side, showing a small part of her face in profile, glancing down with surprise at the glowing tail, as if seeing it for the first time. Modern ordinary clothes: dark jacket, jeans, sneakers, long dark hair moving in a light wind. She is completely human: she has no fox ears, no animal ears and no animal features of any kind.
 
-Behind her, attached at the base of her spine, rises one single fox tail made of blue foxfire. It is only a tail: it has no head, no face, no muzzle, no ears, no eyes, no legs and no animal body; it is not a fox spirit, not a whole fox and not an animal companion. A long, thick, bushy tail shape of cold, translucent, ghostly blue flame, curving upward behind her back, wispy and ethereal like will-o'-the-wisp light. There is exactly one tail, never two, never nine. It is the only strong light source in the scene. The fire is cold blue only, never red, orange or yellow. The blue light reflects softly on the golden stone and on the wet pavement. A few small floating blue flames drift around her. She looks over her shoulder at the tail with surprise, as if seeing it for the first time.
+Behind her, emerging from her lower back just below the hem of her jacket, rises one single fox tail made of blue foxfire. It is only a tail: it has no head, no face, no muzzle, no ears, no eyes, no legs and no animal body; it is not a fox spirit, not a whole fox and not an animal companion. A long, thick, bushy tail shape of cold, translucent, ghostly blue flame, sweeping out to one side and curving gently upward, wispy and ethereal like will-o'-the-wisp light. There is exactly one tail, never two, never nine. It is the only strong light source in the scene. The fire is cold blue only, never red, orange or yellow. The blue light reflects softly on the golden stone and on the wet pavement. A few small floating blue flames drift around her.
 
 In the deep shadow of an archway at the edge of the square, almost invisible, a dark slender figure with a faint fox-like silhouette and two small glowing eyes watches her.
 
