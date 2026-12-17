@@ -1,13 +1,13 @@
 # Urban fantasy (titolo da decidere): bibbia del mondo
 
-Versione di lavoro: 17 dicembre 2026 (sesta versione: assegnati i nomi delle sorelle).
+Versione di lavoro: 17 dicembre 2026 (settima versione: approvate tutte le proposte).
 
 È la quarta idea di romanzo, distinta da **Còrya**, **Progetto Graviton**, **Armonie** e dal racconto romano.
 
 Legenda:
 - **[deciso]**: scelto dall'autore
 - **[deciso, su proposta]**: idea emersa nella discussione e approvata dall'autore
-- **[proposta]**: idea emersa nella discussione, non ancora confermata dall'autore
+- **[proposta]**: idea emersa nella discussione, non ancora confermata dall'autore (al momento nessuna)
 
 ---
 
@@ -15,7 +15,7 @@ Legenda:
 
 - **Urban fantasy** ambientato in una città reale: **Lecce**. [deciso]
 - La protagonista scopre di discendere da una razza di volpi antropomorfe, le **Zenko**, e affronta le minacce che arrivano dal regno di **Yomi**. [deciso]
-- [proposta] Le code come crescita interiore: ogni coda nuova arriva per una ragione emotiva (una perdita, una scelta difficile, un'accettazione di sé), non per allenamento. La crescita magica coincide con la crescita del personaggio. Le code possibili sono nove: il primo romanzo potrebbe coprirne solo le prime, lasciando le altre ai seguiti.
+- [deciso, su proposta] Le code come crescita interiore: ogni coda nuova arriva per una ragione emotiva (una perdita, una scelta difficile, un'accettazione di sé), non per allenamento. La crescita magica coincide con la crescita del personaggio. Le code possibili sono nove: il primo romanzo potrebbe coprirne solo le prime, lasciando le altre ai seguiti.
 
 ## 2. La mitologia: le tre dee sorelle [deciso]
 
@@ -25,9 +25,9 @@ Legenda:
   - la **terza**, **invidiosa** delle altre due, cercò di creare il suo mondo, ma per i motivi sbagliati: ne venne fuori **Yomi**.
 - **Mito e realtà** [deciso]: i nomi delle tre sorelle sono **Izanagi**, **Inari** e **Izanami**. Il mito e la religione dei giapponesi restano quelli che sono, e il romanzo non li tocca: nel mondo del romanzo, però, la *realtà* è quella delle tre sorelle. È lo stesso approccio di Stargate, che separava il mito dalla realtà.
 - [deciso, su proposta] Assegnazione: **Izanagi** è la prima sorella (la Terra), **Inari** la seconda (il regno delle Zenko), **Izanami** la terza (Yomi). Il mito giapponese ne conserverebbe un'eco deformata: Izanagi e Izanami che creano le terre, Izanami che finisce in Yomi, Izanagi che ne sbarra l'uscita con un masso. Nel mito Izanagi è un dio maschio: è proprio una delle deformazioni del ricordo umano.
-- [proposta] Una nota dell'autore, in apertura o in chiusura, chiarisce che la mitologia del romanzo è inventata e non vuole correggere né sminuire lo shintoismo. Le Zenko possono considerare il mito umano un ricordo sbiadito, ma senza disprezzo.
-- [proposta] Il tema che ne nasce è **perfezione contro imperfezione**. La Terra è il mondo originale, imperfetto ma libero, e infatti è senza vincoli. Il regno delle Zenko è più perfetto ma chiuso, protetto da un sortilegio. Yomi è nato dall'invidia, una ferita più che un male puro. La protagonista, umana e Zenko insieme, sta in mezzo.
-- [proposta] La prima sorella è assente o silenziosa: non protesse la Terra con nessun sortilegio, per fiducia o perché se ne è andata. Nessun umano ricorda il suo nome.
+- [deciso, su proposta] Una nota dell'autore, in apertura o in chiusura, chiarisce che la mitologia del romanzo è inventata e non vuole correggere né sminuire lo shintoismo. Le Zenko possono considerare il mito umano un ricordo sbiadito, ma senza disprezzo.
+- [deciso, su proposta] Il tema che ne nasce è **perfezione contro imperfezione**. La Terra è il mondo originale, imperfetto ma libero, e infatti è senza vincoli. Il regno delle Zenko è più perfetto ma chiuso, protetto da un sortilegio. Yomi è nato dall'invidia, una ferita più che un male puro. La protagonista, umana e Zenko insieme, sta in mezzo.
+- [deciso, su proposta] La prima sorella è assente o silenziosa: non protesse la Terra con nessun sortilegio, per fiducia o perché se ne è andata. Nessun umano ricorda il suo nome.
 
 ## 3. I tre regni
 
@@ -43,16 +43,16 @@ Legenda:
 - All'inizio della storia le Zenko **non sanno come raggiungere il nostro mondo**: lo scoprono solo dopo il risveglio della protagonista. [deciso]
 - La **magia dei portali** verso la Terra è **antica e perduta**: da **secoli** le Zenko non accedono agli altri mondi. [deciso]
 - L'antenato della protagonista arrivò a Lecce e **vi rimase per amore**. [deciso]
-- [proposta] Arrivò nel Seicento, negli anni d'oro del barocco leccese. Un tempo quindi Zenko e umani si incontravano, e l'antenato arrivò prima che quella magia andasse perduta. A Lecce ne restano tracce che nessuno sa più leggere: volti di volpe nascosti tra i fregi del barocco, leggende di paese, un luogo che la gente evita senza sapere perché.
-- [proposta] La perdita non fu un caso: la magia fu sigillata o dimenticata di proposito, ed è collegata alla storia dell'antenato. Il consiglio degli anziani ne custodisce il ricordo o la colpa.
-- [proposta] Simmetria: il sangue della protagonista riapre la strada a entrambi i regni. Yomi lo vuole per raggiungere le Zenko, le Zenko lo seguono per ritrovare la Terra. È lei la chiave che tutti cercano.
+- [deciso, su proposta] Arrivò nel Seicento, negli anni d'oro del barocco leccese. Un tempo quindi Zenko e umani si incontravano, e l'antenato arrivò prima che quella magia andasse perduta. A Lecce ne restano tracce che nessuno sa più leggere: volti di volpe nascosti tra i fregi del barocco, leggende di paese, un luogo che la gente evita senza sapere perché.
+- [deciso, su proposta] La perdita non fu un caso: la magia fu sigillata o dimenticata di proposito, ed è collegata alla storia dell'antenato. Il consiglio degli anziani ne custodisce il ricordo o la colpa.
+- [deciso, su proposta] Simmetria: il sangue della protagonista riapre la strada a entrambi i regni. Yomi lo vuole per raggiungere le Zenko, le Zenko lo seguono per ritrovare la Terra. È lei la chiave che tutti cercano.
 
 ### Yomi [deciso]
 - Altro regno **parallelo**, il mondo da cui vengono le minacce.
 - Fu creato dalla **terza sorella**, per invidia. [deciso]
 - Il suo nome è **Izanami** (vedi "Mito e realtà"). [deciso]
 - Le sue creature (demoni, altre creature e **kitsune oscure**) vogliono entrare nel regno delle Zenko. Passano per il nostro mondo, entrando con dei portali, e lì cercano i portali che portano alle Zenko.
-- [proposta] Anche Yomi coincide per posizione con Lecce: tre strati sovrapposti nello stesso luogo, con Yomi "sotto", come una città dei morti.
+- [deciso, su proposta] Anche Yomi coincide per posizione con Lecce: tre strati sovrapposti nello stesso luogo, con Yomi "sotto", come una città dei morti.
 
 ### Il motore della trama [deciso, su proposta]
 - È una **corsa ai portali**: le creature di Yomi li cercano, e qualcuno deve trovarli prima di loro o difenderli. Ogni portale può essere una tappa del romanzo, legata a un luogo reale di Lecce.
@@ -70,7 +70,7 @@ Legenda:
 - All'inizio sono ignare, protette dietro il sortilegio di Inari.
 - Lo scoprono con la **prima incursione**: una **yako** (kitsune oscura) entra nel nostro mondo **mascherata da normale essere umano**.
 - Sentono il risveglio del sangue nella protagonista e da lì scoprono anche loro **come accedere alla Terra**.
-- [proposta] L'incursione e il risveglio sono un unico evento: la yako mascherata si avvicina alla protagonista (una nuova compagna, un vicino, uno sconosciuto gentile), lei è in pericolo e il sangue si accende per difenderla. Compare la prima coda, e nello stesso istante il consiglio lo percepisce. È la scena d'apertura naturale del romanzo.
+- [deciso, su proposta] L'incursione e il risveglio sono un unico evento: la yako mascherata si avvicina alla protagonista (una nuova compagna, un vicino, uno sconosciuto gentile), lei è in pericolo e il sangue si accende per difenderla. Compare la prima coda, e nello stesso istante il consiglio lo percepisce. È la scena d'apertura naturale del romanzo.
 
 ## 5. La protagonista
 
@@ -91,6 +91,5 @@ Legenda:
 - Perché la magia dei portali andò perduta.
 - Chi è la yako della prima incursione, sotto quale maschera si presenta, e quale legame ha con la protagonista.
 - Origine delle kitsune oscure: vengono da Yomi o sono Zenko corrotte?
-- Yomi coincide anch'esso con Lecce (proposta sopra)?
 - Quali luoghi di Lecce ospitano i portali e quali sono i loro "doppi" nel regno delle Zenko.
 - Personaggi di contorno: alleati, mentori, antagonisti.
