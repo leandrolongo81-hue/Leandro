@@ -1,6 +1,6 @@
 # Cronache di una Kitsune: bibbia del mondo
 
-Versione di lavoro: 17 dicembre 2026 (ottava versione: il titolo).
+Versione di lavoro: 17 dicembre 2026 (nona versione: forma del titolo).
 
 È la quarta idea di romanzo, distinta da **Còrya**, **Progetto Graviton**, **Armonie** e dal racconto romano.
 
@@ -16,8 +16,8 @@ Legenda:
 ### Titolo [deciso]
 - Titolo della serie: **Cronache di una Kitsune**.
 - Primo volume: **Prima coda – Il risveglio**. Ogni volume prende il nome della coda che la protagonista conquista.
-- [proposta] Forma completa: *Cronache di una Kitsune. Prima coda – Il risveglio*. In copertina il titolo della serie sta sopra e il sottotitolo sotto, su due righe. Nelle citazioni si usa il punto tra le due parti, per non avere due trattini.
-- [proposta] I volumi successivi seguono lo stesso schema: *Seconda coda – …*, *Terza coda – …*.
+- [deciso, su proposta] Forma completa: *Cronache di una Kitsune. Prima coda – Il risveglio*. In copertina il titolo della serie sta sopra e il sottotitolo sotto, su due righe. Nelle citazioni si usa il punto tra le due parti, per non avere due trattini.
+- [deciso, su proposta] I volumi successivi seguono lo stesso schema: *Seconda coda – …*, *Terza coda – …*.
 
 
 - **Urban fantasy** ambientato in una città reale: **Lecce**. [deciso]
