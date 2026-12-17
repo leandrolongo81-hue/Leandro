@@ -1,13 +1,13 @@
 # Cronache di una Kitsune: bibbia del mondo
 
-Versione di lavoro: 17 dicembre 2026 (undicesima versione: la scheda di Celeste).
+Versione di lavoro: 17 dicembre 2026 (dodicesima versione: l'origine delle yako).
 
 È la quarta idea di romanzo, distinta da **Còrya**, **Progetto Graviton**, **Armonie** e dal racconto romano.
 
 Legenda:
 - **[deciso]**: scelto dall'autore
 - **[deciso, su proposta]**: idea emersa nella discussione e approvata dall'autore
-- **[proposta]**: idea emersa nella discussione, non ancora confermata dall'autore (al momento nessuna)
+- **[proposta]**: idea emersa nella discussione, non ancora confermata dall'autore
 
 ---
 
@@ -68,7 +68,16 @@ Legenda:
 ## 4. Le Zenko [deciso]
 
 - Volpi **antropomorfe**, uomini e donne. Il nome viene dal folklore giapponese, dove le *zenko* sono le volpi benevole messaggere di Inari.
-- [deciso, su proposta] Le kitsune oscure si chiamano **yako**, come le volpi selvatiche e maligne della tradizione. Da decidere se vengono da Yomi o sono Zenko corrotte da Yomi.
+- [deciso, su proposta] Le kitsune oscure si chiamano **yako**, come le volpi selvatiche e maligne della tradizione.
+
+### Le yako [deciso]
+- Sono **Zenko corrotte**. In origine abitavano in una **regione remota** del regno delle Zenko.
+- Furono scoperte **ai primi tempi** del regno, quando tra il regno delle Zenko e Yomi **si poteva ancora passare**.
+- **Fuggirono in Yomi**. Dopo la loro fuga, **tutti gli Zenko anziani** insieme sigillarono i passaggi con un **potente incantesimo**.
+- [proposta] La regione remota confinava con Yomi, o era il punto in cui i due mondi si toccavano: lì l'invidia di Izanami filtrò a poco a poco e corruppe chi ci viveva. Le yako non nacquero malvagie, furono "contagiate".
+- [proposta] Il sigillo degli anziani e il sortilegio di Inari sono due difese diverse, una doppia serratura. Il sortilegio di Inari, alla creazione, impediva alle creature nate in Yomi di entrare. Non poteva però fermare chi era nato Zenko: le yako, Zenko di origine, avrebbero potuto tornare indietro. Per questo servì il sigillo degli anziani, che chiude i passaggi diretti in entrambe le direzioni. Oggi né le creature di Yomi né le yako possono entrare direttamente, e devono passare dalla Terra.
+- [proposta] Sono due chiusure in tempi diversi: il sigillo verso Yomi è antichissimo; la perdita della magia dei portali verso la Terra è più recente, avvenne dopo il Seicento ed è legata alla storia dell'antenata. Il consiglio porta quindi il peso di due chiusure.
+- [proposta] La yako della prima incursione conosce il regno delle Zenko "da dentro": per le yako è una casa perduta, non solo una terra da conquistare. Il loro odio ha il sapore dell'esilio.
 
 ### Il consiglio degli anziani [deciso]
 - Le Zenko sono guidate da un **consiglio degli Zenko anziani**.
@@ -114,6 +123,5 @@ Legenda:
 - Che fine ha fatto la prima sorella.
 - Perché la magia dei portali andò perduta.
 - Chi è la yako della prima incursione, sotto quale maschera si presenta, e quale legame ha con la protagonista.
-- Origine delle kitsune oscure: vengono da Yomi o sono Zenko corrotte?
 - Quali luoghi di Lecce ospitano i portali e quali sono i loro "doppi" nel regno delle Zenko.
 - Personaggi di contorno: alleati, mentori, antagonisti.
