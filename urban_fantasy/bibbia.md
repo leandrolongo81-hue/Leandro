@@ -1,13 +1,13 @@
 # Cronache di una Kitsune: bibbia del mondo
 
-Versione di lavoro: 17 dicembre 2026 (decima versione: Celeste Pellegrino).
+Versione di lavoro: 17 dicembre 2026 (undicesima versione: la scheda di Celeste).
 
 È la quarta idea di romanzo, distinta da **Còrya**, **Progetto Graviton**, **Armonie** e dal racconto romano.
 
 Legenda:
 - **[deciso]**: scelto dall'autore
 - **[deciso, su proposta]**: idea emersa nella discussione e approvata dall'autore
-- **[proposta]**: idea emersa nella discussione, non ancora confermata dall'autore
+- **[proposta]**: idea emersa nella discussione, non ancora confermata dall'autore (al momento nessuna)
 
 ---
 
@@ -97,19 +97,19 @@ Legenda:
 - Lei stessa, umana e Zenko insieme, è il "regno intermedio" fatto persona.
 - Aspetto (dalla copertina): capelli lunghi, scuri e mossi, giacca scura oversize, jeans, scarpe da ginnastica consumate, sempre con un libro in mano.
 
-### Proposte per la scheda (in attesa di conferma)
-- [proposta] **Età e vita:** diciotto anni, ultimo anno di liceo, l'anno della maturità, quando tutti le chiedono cosa farà della sua vita. Lavora qualche pomeriggio in una libreria del centro storico.
-- [proposta] **Famiglia:** vive con la madre e la **nonna materna**; il sangue Zenko le arriva dalla parte della madre, risalendo fino all'antenata. Non è una regola che lo erediti solo chi è donna: può passare anche per un uomo della famiglia e restare addormentato. Il padre è presente e normalissimo, un punto fermo umano (niente orfana, cliché del genere).
-- [proposta] **La nonna** è piena di racconti di famiglia ("una nostra antenata veniva da lontano"). Non conosce la verità, ma custodisce senza saperlo un **oggetto di famiglia** del Seicento, per esempio una piccola pietra scolpita a forma di volpe, legato ai portali.
-- [proposta] **Carattere:** riservata, ironica, lettrice accanita. Si è sempre sentita "un po' fuori posto" senza sapere perché.
-- [proposta] **Piccoli segni da sempre:** mani sempre fredde, la notte che la calma, un sogno ricorrente di una Lecce dorata e perfetta, il doppio della città nel regno delle Zenko.
-- [proposta] **Difetto e arco:** vuole a tutti i costi essere normale; il suo percorso è accettare di essere due cose insieme.
-- [proposta] **La prima coda** si accende quando sceglie di proteggere qualcuno durante la prima incursione: il primo atto di coraggio, non di paura.
-- [proposta] **Contorno:** un amico o un'amica del cuore, umano, primo a scoprire il segreto. La yako mascherata potrebbe essere qualcuno appena entrato nella sua vita (un nuovo compagno di classe, un cliente abituale della libreria).
+### La scheda
+- [deciso, su proposta] **Età e vita:** diciotto anni, ultimo anno di liceo, l'anno della maturità, quando tutti le chiedono cosa farà della sua vita. Lavora qualche pomeriggio in una libreria del centro storico.
+- [deciso, su proposta] **Famiglia:** vive con la madre e la **nonna materna**; il sangue Zenko le arriva dalla parte della madre, risalendo fino all'antenata. Non è una regola che lo erediti solo chi è donna: può passare anche per un uomo della famiglia e restare addormentato. Il padre è presente e normalissimo, un punto fermo umano (niente orfana, cliché del genere).
+- [deciso, su proposta] **La nonna** è piena di racconti di famiglia ("una nostra antenata veniva da lontano"). Non conosce la verità, ma custodisce senza saperlo un **oggetto di famiglia** del Seicento, per esempio una piccola pietra scolpita a forma di volpe, legato ai portali.
+- [deciso, su proposta] **Carattere:** riservata, ironica, lettrice accanita. Si è sempre sentita "un po' fuori posto" senza sapere perché.
+- [deciso, su proposta] **Piccoli segni da sempre:** mani sempre fredde, la notte che la calma, un sogno ricorrente di una Lecce dorata e perfetta, il doppio della città nel regno delle Zenko.
+- [deciso, su proposta] **Difetto e arco:** vuole a tutti i costi essere normale; il suo percorso è accettare di essere due cose insieme.
+- [deciso, su proposta] **La prima coda** si accende quando sceglie di proteggere qualcuno durante la prima incursione: il primo atto di coraggio, non di paura.
+- [deciso, su proposta] **Contorno:** un amico o un'amica del cuore, umano, primo a scoprire il segreto. La yako mascherata potrebbe essere qualcuno appena entrato nella sua vita (un nuovo compagno di classe, un cliente abituale della libreria).
 
 ## 6. Da decidere
 
-- Famiglia e vita di Celeste prima del risveglio (vedi le proposte nella sezione 5).
+- Nomi e caratteri della madre, del padre e della nonna; l'amico o l'amica del cuore.
 - Chi era l'antenata della protagonista e chi amò a Lecce.
 - Che fine ha fatto la prima sorella.
 - Perché la magia dei portali andò perduta.
