@@ -1,6 +1,6 @@
 # Urban fantasy (titolo da decidere): bibbia del mondo
 
-Versione di lavoro: 17 dicembre 2026 (terza versione: la magia perduta dei portali).
+Versione di lavoro: 17 dicembre 2026 (quarta versione: le tre dee sorelle).
 
 È la quarta idea di romanzo, distinta da **Còrya**, **Progetto Graviton**, **Armonie** e dal racconto romano.
 
@@ -17,33 +17,44 @@ Legenda:
 - La protagonista scopre di discendere da una razza di volpi antropomorfe, le **Zenko**, e affronta le minacce che arrivano dal regno di **Yomi**. [deciso]
 - [proposta] Le code come crescita interiore: ogni coda nuova arriva per una ragione emotiva (una perdita, una scelta difficile, un'accettazione di sé), non per allenamento. La crescita magica coincide con la crescita del personaggio. Le code possibili sono nove: il primo romanzo potrebbe coprirne solo le prime, lasciando le altre ai seguiti.
 
-## 2. I tre regni
+## 2. La mitologia: le tre dee sorelle [deciso]
+
+- Il mondo di questo racconto nasce da **tre dee sorelle**:
+  - la **prima** creò la **Terra**;
+  - la **seconda** creò un mondo che secondo lei doveva essere **più perfetto**: il regno delle **Zenko**;
+  - la **terza**, **invidiosa** delle altre due, cercò di creare il suo mondo, ma per i motivi sbagliati: ne venne fuori **Yomi**.
+- [proposta] Il tema che ne nasce è **perfezione contro imperfezione**. La Terra è il mondo originale, imperfetto ma libero, e infatti è senza vincoli. Il regno delle Zenko è più perfetto ma chiuso, protetto da un sortilegio. Yomi è nato dall'invidia, una ferita più che un male puro. La protagonista, umana e Zenko insieme, sta in mezzo.
+- [proposta] La prima sorella è assente o silenziosa: non protesse la Terra con nessun sortilegio, per fiducia o perché se ne è andata. Nessun umano ricorda il suo nome.
+
+## 3. I tre regni
 
 ### Il nostro mondo: il regno intermedio [deciso]
 - È il mondo umano, con **Lecce** come luogo della storia.
 - **Non ha vincoli**: nessun sortilegio lo protegge. Per questo le creature di Yomi possono entrarvi attraverso dei **portali**.
 
 ### Il regno delle Zenko [deciso]
-- Regno **parallelo**, creato da **Inari**.
+- Regno **parallelo**, creato dalla **seconda sorella**, **Inari**.
 - La sua città **coincide per posizione** con Lecce: ogni luogo della città ha un suo "doppio" nell'altro regno.
-- È protetto da un **sortilegio di Inari**, fatto alla creazione di quel mondo per difendersi dalla sua controparte, la creatrice di Yomi. Le creature di Yomi non possono entrarvi direttamente.
+- È protetto da un **sortilegio di Inari**, fatto alla creazione di quel mondo per difendersi dalla terza sorella, la creatrice di Yomi. Le creature di Yomi non possono entrarvi direttamente.
 - Dal nostro mondo vi si accede tramite **portali** che le creature di Yomi devono ancora scoprire.
 - All'inizio della storia le Zenko **non sanno come raggiungere il nostro mondo**: lo scoprono solo dopo il risveglio della protagonista. [deciso]
 - La **magia dei portali** verso la Terra è **antica e perduta**: da **secoli** le Zenko non accedono agli altri mondi. [deciso]
-- [proposta] Un tempo quindi Zenko e umani si incontravano, e l'antenato della protagonista arrivò a Lecce prima che quella magia andasse perduta. A Lecce ne restano tracce che nessuno sa più leggere: volti di volpe nascosti tra i fregi del barocco, leggende di paese, un luogo che la gente evita senza sapere perché.
+- L'antenato della protagonista arrivò a Lecce e **vi rimase per amore**. [deciso]
+- [proposta] Arrivò nel Seicento, negli anni d'oro del barocco leccese. Un tempo quindi Zenko e umani si incontravano, e l'antenato arrivò prima che quella magia andasse perduta. A Lecce ne restano tracce che nessuno sa più leggere: volti di volpe nascosti tra i fregi del barocco, leggende di paese, un luogo che la gente evita senza sapere perché.
 - [proposta] La perdita non fu un caso: la magia fu sigillata o dimenticata di proposito, ed è collegata alla storia dell'antenato. Il consiglio degli anziani ne custodisce il ricordo o la colpa.
 - [proposta] Simmetria: il sangue della protagonista riapre la strada a entrambi i regni. Yomi lo vuole per raggiungere le Zenko, le Zenko lo seguono per ritrovare la Terra. È lei la chiave che tutti cercano.
 
 ### Yomi [deciso]
 - Altro regno **parallelo**, il mondo da cui vengono le minacce.
-- Fu creato dalla **controparte di Inari**. [deciso, su proposta] Questa controparte è **Izanami**, che nel mito giapponese regna su Yomi, il regno dei morti, dopo la fuga di Izanagi.
+- Fu creato dalla **terza sorella**, per invidia. [deciso]
+- Il suo nome era stato fissato in **Izanami** (nel mito giapponese regna su Yomi, il regno dei morti). Da riconsiderare: nel mito Izanami non è sorella di Inari, e anzi è lei a creare le terre del Giappone insieme a Izanagi. Vedi "Da decidere".
 - Le sue creature (demoni, altre creature e **kitsune oscure**) vogliono entrare nel regno delle Zenko. Passano per il nostro mondo, entrando con dei portali, e lì cercano i portali che portano alle Zenko.
 - [proposta] Anche Yomi coincide per posizione con Lecce: tre strati sovrapposti nello stesso luogo, con Yomi "sotto", come una città dei morti.
 
 ### Il motore della trama [deciso, su proposta]
 - È una **corsa ai portali**: le creature di Yomi li cercano, e qualcuno deve trovarli prima di loro o difenderli. Ogni portale può essere una tappa del romanzo, legata a un luogo reale di Lecce.
 
-## 3. Le Zenko [deciso]
+## 4. Le Zenko [deciso]
 
 - Volpi **antropomorfe**, uomini e donne. Il nome viene dal folklore giapponese, dove le *zenko* sono le volpi benevole messaggere di Inari.
 - [deciso, su proposta] Le kitsune oscure si chiamano **yako**, come le volpi selvatiche e maligne della tradizione. Da decidere se vengono da Yomi o sono Zenko corrotte da Yomi.
@@ -58,7 +69,7 @@ Legenda:
 - Sentono il risveglio del sangue nella protagonista e da lì scoprono anche loro **come accedere alla Terra**.
 - [proposta] L'incursione e il risveglio sono un unico evento: la yako mascherata si avvicina alla protagonista (una nuova compagna, un vicino, uno sconosciuto gentile), lei è in pericolo e il sangue si accende per difenderla. Compare la prima coda, e nello stesso istante il consiglio lo percepisce. È la scena d'apertura naturale del romanzo.
 
-## 4. La protagonista
+## 5. La protagonista
 
 - Ragazza **normalissima**, a **fine adolescenza**. [deciso]
 - Scopre di discendere dalle **Zenko**. [deciso]
@@ -68,12 +79,13 @@ Legenda:
 - [deciso, su proposta] Il suo risveglio non è una coincidenza: il suo sangue Zenko **reagisce ai portali**, li sente o addirittura li attiva. È insieme la difesa e il pericolo: Yomi la caccia perché, senza saperlo, può portare le sue creature dove vogliono arrivare. È anche il motivo per cui la minaccia si muove proprio adesso.
 - Lei stessa, umana e Zenko insieme, è il "regno intermedio" fatto persona.
 
-## 5. Da decidere
+## 6. Da decidere
 
 - Titolo.
 - Nome della protagonista, la sua famiglia e la sua vita prima del risveglio.
-- Come il sangue Zenko è arrivato nel nostro mondo: un antenato che ha attraversato il confine, per amore o in fuga?
-- Chi era l'antenato della protagonista, quando arrivò a Lecce e perché vi rimase.
+- Chi era l'antenato della protagonista (uomo o donna), quando arrivò a Lecce e chi amò.
+- I nomi delle tre sorelle: Inari per la seconda; per la terza Izanami o un nome inventato; per la prima un nome da trovare.
+- Che fine ha fatto la prima sorella.
 - Perché la magia dei portali andò perduta.
 - Chi è la yako della prima incursione, sotto quale maschera si presenta, e quale legame ha con la protagonista.
 - Origine delle kitsune oscure: vengono da Yomi o sono Zenko corrotte?
