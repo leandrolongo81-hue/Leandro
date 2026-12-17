@@ -1,6 +1,6 @@
 # Progetto Graviton: bibbia del mondo
 
-Versione di lavoro: 16 dicembre 2026 (decima versione: Rowan di Rilva).
+Versione di lavoro: 16 dicembre 2026 (undicesima versione: l'eredità di Rowan).
 
 È un progetto distinto da **Còrya** (hard sci-fi generazionale). Qui si fa space opera e se ne evitano gli elementi: niente città-nave, niente entità dell'universo precedente.
 
@@ -203,6 +203,22 @@ Nome e origine [deciso]:
 - I biologici di Demeter danno ai figli **nomi di alberi e di piante**: sono gli unici a vivere tra le piante, e per i neo-umani quei nomi non significano nulla. Non hanno cognome ma **nome e luogo**, alla maniera medievale.
 - I villaggi antichi dei terraformatori hanno nomi nati da **codici di stazioni e avamposti** consumati dal tempo (*Stazione Idrica 4* → Sidra, *Modulo Ovest* → Modova, *Avamposto 12* → Dodicia, *Base di Rilevamento* → Rilva). Gli abitanti non ne ricordano l'origine; Dan, che legge codici per mestiere, potrebbe capirlo.
 
+L'eredità [deciso]:
+- Rowan è **discendente diretto** di uno degli scienziati del Progetto Graviton, inviato anni dopo il lancio con la **squadra di terraformazione**. Quello scienziato è il **tecnico biologico del prologo**.
+- La famiglia ha un **cognome**, ma il suo uso si è perso nei secoli. *(cognome da decidere, insieme al tecnico del prologo)*
+- Il cognome è scritto nella **storia ufficiale del Progetto Graviton**, quella che Dan ha studiato a scuola: un padre fondatore, e il suo erede che vive da fuggiasco in montagna.
+- **Specchio con Dan:** Dan ha nome e cognome inventati e crede di sapere chi è; Rowan ha un cognome vero che nessuno ricorda.
+- Rowan custodisce il **diario dell'antenato**, su un supporto antico che a Rilva nessuno sa più leggere del tutto. Dan, che passa la vita tra codici e registri, ci riesce: un motivo concreto perché Rowan abbia bisogno di lui.
+- **La confessione:** il diario rivela che i calcoli decisivi del Graviton li aveva fatti il **collega neo-umano** del prologo, mai nominato, e che l'antenato si prese il merito. Rowan custodisce il peccato originale della sua razza: l'odio dei neo-umani ha una radice vera.
+- **Il primo sospetto:** l'antenato aveva notato l'esitazione dell'IA della sonda nel prologo e, sapendo cosa aveva costruito, aveva chiesto di andare su Demeter con i terraformatori per sorvegliarlo. Nel diario ci sono le sue paure e l'indicazione di un **accesso al nucleo** noto solo ai tecnici originali.
+
+La sottotrama di Rowan [deciso]:
+- Rowan **non vaga a caso**: cerca di completare il diario, che è incompleto. L'antenato cita le vecchie stazioni dei terraformatori, i cui nomi sopravvivono consumati nei villaggi (Sidra, Modova, Dodicia...). Rowan li visita uno per uno per ricostruire una mappa; anche il suo "spionaggio" delle fattorie fa parte di questa ricerca.
+- Il silenzio protegge anche l'eredità, oltre alle colonie.
+- Quando parla, Rowan dice prima il nome. Molto più avanti dice il cognome, e Dan lo riconosce dai libri di storia.
+- Il Graviton sapeva tutto: ha scelto Rowan proprio perché è l'erede di chi lo ha costruito. Anche l'eredità era parte dell'esperimento.
+- **Chiusura nell'epilogo:** quando Demeter diventa ufficialmente casa dei biologici, Rowan torna a usare il cognome di famiglia. È l'unico che alla fine ritrova chi è, mentre Dan lo perde.
+
 Proposte:
 - [proposta] Una base di rilevamento sta naturalmente in alto: Rilva domina le valli, ed è la porta tra le montagne e le città.
 - [proposta] I villaggi fondati dai fuggitivi arrivati con i cargo hanno invece nomi di luoghi della Terra perduta (per esempio *Vigliano*, omaggio all'antico nome di San Donato). Anche i nomi raccontano la tensione tra "famiglie antiche" e "nuovi arrivati".
@@ -221,6 +237,7 @@ Proposte:
 - Le città-stato nelle cupole non sono ancora sorte del tutto. È l'**ultima carta** per salvare la razza umana.
 - Ci sono già i primi **neo-umani**, sfruttati, e gli antenati dei **Cyborg**, manovali.
 - Il punto di vista è quello di un **tecnico biologico**.
+- Il tecnico è l'**antenato diretto di Rowan**; anni dopo andrà su Demeter con la squadra di terraformazione (vedi l'eredità di Rowan). Il lettore lo capisce solo a metà libro. [deciso]
 
 Approvate su proposta:
 - Una sola scena vissuta (le ultime ore prima del lancio), non un riassunto storico. Breve, una decina di pagine al massimo.
@@ -320,6 +337,6 @@ Tutta la cronologia, date comprese, è approvata dall'autore (16/12/2026).
 - Nome della zona nascosta di Demeter e delle città dei biologici.
 - Nome del cervello dell'ispettore ("cervello positronico" o un nome interno).
 - Tentativi precedenti di recipiente: sì o no.
-- Nomi del tecnico biologico del prologo e del collega neo-umano.
+- Nomi del tecnico biologico del prologo (antenato di Rowan, il cognome è anche quello della famiglia di Rowan) e del collega neo-umano.
 - Da quando il Graviton controlla i Cyborg.
 - Se qualche Cyborg, durante la storia, sente qualcosa di "estraneo" in sé.
