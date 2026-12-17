@@ -1,6 +1,6 @@
 # Progetto Graviton: bibbia del mondo
 
-Versione di lavoro: 16 dicembre 2026 (nona versione: Cassius Morrow e Selda Orrin).
+Versione di lavoro: 16 dicembre 2026 (decima versione: Rowan di Rilva).
 
 È un progetto distinto da **Còrya** (hard sci-fi generazionale). Qui si fa space opera e se ne evitano gli elementi: niente città-nave, niente entità dell'universo precedente.
 
@@ -186,7 +186,7 @@ Approvate su proposta:
 - Seminare segni del "ritorno a casa" su Demeter: familiarità inspiegabili, un adattamento all'ambiente troppo facile, Cyborg che reagiscono a lui in modo diverso.
 - Il suo odio per i biologici è ereditato e culturale, non personale. L'esperimento chiede: una creatura nata per odiare può scegliere di non farlo?
 
-### L'eremita (nome da decidere)
+### L'eremita: Rowan di Rilva
 - È un **biologico** delle colonie nascoste, una specie di **eremita**. Si sposta di continuo tra villaggi e città e ha conosciuto molta gente. [deciso]
 - **Non parla.** [deciso]
 - È entrato in Agri-Dem-48 solo per osservare la situazione delle fattorie e riferirla a un villaggio. Un **Cyborg lo ha stordito** e lo ha messo accanto alla macchina guasta, come previsto dal piano del Graviton. Si scopre alla fine. [deciso]
@@ -195,6 +195,17 @@ Approvate su proposta:
 - Tace per **proteggere le colonie**: dire chi è significherebbe guidare i neo-umani fino alle città nascoste. Inoltre, stordito, forse non sa nemmeno come è arrivato lì.
 - L'ispettore non può costringerlo, deve guadagnarsi la sua fiducia. Il momento in cui parla è una svolta del romanzo.
 - Anche i suoi spostamenti "liberi" potrebbero essere stati guidati dal Graviton.
+
+Nome e origine [deciso]:
+- Si chiama **Rowan** (in inglese il sorbo, albero che nelle leggende protegge dal male) ed è nato a **Rilva**.
+- **Rilva** è l'**ultimo villaggio di montagna** prima delle **grandi città nelle valli** della zona nascosta. Il nome viene da una vecchia *Base di Rilevamento* dei terraformatori, consumato in secoli di vita "medievale".
+- Dan non conosce il suo nome finché Rowan non parla: prima lo chiama col codice del rapporto dei Cyborg ("l'intruso"), poi magari con un soprannome suo. Quando Rowan parla, la prima cosa che dice è il suo nome. Nel finale lo specchio: Rowan pronuncia il nome di Dan.
+- I biologici di Demeter danno ai figli **nomi di alberi e di piante**: sono gli unici a vivere tra le piante, e per i neo-umani quei nomi non significano nulla. Non hanno cognome ma **nome e luogo**, alla maniera medievale.
+- I villaggi antichi dei terraformatori hanno nomi nati da **codici di stazioni e avamposti** consumati dal tempo (*Stazione Idrica 4* → Sidra, *Modulo Ovest* → Modova, *Avamposto 12* → Dodicia, *Base di Rilevamento* → Rilva). Gli abitanti non ne ricordano l'origine; Dan, che legge codici per mestiere, potrebbe capirlo.
+
+Proposte:
+- [proposta] Una base di rilevamento sta naturalmente in alto: Rilva domina le valli, ed è la porta tra le montagne e le città.
+- [proposta] I villaggi fondati dai fuggitivi arrivati con i cargo hanno invece nomi di luoghi della Terra perduta (per esempio *Vigliano*, omaggio all'antico nome di San Donato). Anche i nomi raccontano la tensione tra "famiglie antiche" e "nuovi arrivati".
 
 ### I Cyborg
 - Sono loro ad aver catturato il sospettato. [deciso]
@@ -303,7 +314,7 @@ Tutta la cronologia, date comprese, è approvata dall'autore (16/12/2026).
 
 ## 10. Da decidere
 
-- Nomi dell'eremita e del Cyborg di servizio di AgriCorp.
+- Nome del Cyborg di servizio di AgriCorp.
 - Quali colonie del sistema solare visita l'ispettore, e che cosa "collauda" ciascuna tappa.
 - Dettagli dell'attentato di secoli fa a Serenia (deciso che il Graviton lo ha reso possibile).
 - Nome della zona nascosta di Demeter e delle città dei biologici.
