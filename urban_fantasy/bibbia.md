@@ -1,6 +1,6 @@
-# Urban fantasy (titolo da decidere): bibbia del mondo
+# Cronache di una Kitsune: bibbia del mondo
 
-Versione di lavoro: 17 dicembre 2026 (settima versione: approvate tutte le proposte).
+Versione di lavoro: 17 dicembre 2026 (ottava versione: il titolo).
 
 È la quarta idea di romanzo, distinta da **Còrya**, **Progetto Graviton**, **Armonie** e dal racconto romano.
 
@@ -12,6 +12,13 @@ Legenda:
 ---
 
 ## 1. Genere e impianto
+
+### Titolo [deciso]
+- Titolo della serie: **Cronache di una Kitsune**.
+- Primo volume: **Prima coda – Il risveglio**. Ogni volume prende il nome della coda che la protagonista conquista.
+- [proposta] Forma completa: *Cronache di una Kitsune. Prima coda – Il risveglio*. In copertina il titolo della serie sta sopra e il sottotitolo sotto, su due righe. Nelle citazioni si usa il punto tra le due parti, per non avere due trattini.
+- [proposta] I volumi successivi seguono lo stesso schema: *Seconda coda – …*, *Terza coda – …*.
+
 
 - **Urban fantasy** ambientato in una città reale: **Lecce**. [deciso]
 - La protagonista scopre di discendere da una razza di volpi antropomorfe, le **Zenko**, e affronta le minacce che arrivano dal regno di **Yomi**. [deciso]
@@ -84,7 +91,6 @@ Legenda:
 
 ## 6. Da decidere
 
-- Titolo.
 - Nome della protagonista, la sua famiglia e la sua vita prima del risveglio.
 - Chi era l'antenato della protagonista (uomo o donna), quando arrivò a Lecce e chi amò.
 - Che fine ha fatto la prima sorella.
