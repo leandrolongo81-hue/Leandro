@@ -1,6 +1,6 @@
 # Cronache di una Kitsune: bibbia del mondo
 
-Versione di lavoro: 17 dicembre 2026 (dodicesima versione: l'origine delle yako).
+Versione di lavoro: 17 dicembre 2026 (tredicesima versione: la doppia serratura).
 
 È la quarta idea di romanzo, distinta da **Còrya**, **Progetto Graviton**, **Armonie** e dal racconto romano.
 
@@ -75,7 +75,7 @@ Legenda:
 - Furono scoperte **ai primi tempi** del regno, quando tra il regno delle Zenko e Yomi **si poteva ancora passare**.
 - **Fuggirono in Yomi**. Dopo la loro fuga, **tutti gli Zenko anziani** insieme sigillarono i passaggi con un **potente incantesimo**.
 - [proposta] La regione remota confinava con Yomi, o era il punto in cui i due mondi si toccavano: lì l'invidia di Izanami filtrò a poco a poco e corruppe chi ci viveva. Le yako non nacquero malvagie, furono "contagiate".
-- [proposta] Il sigillo degli anziani e il sortilegio di Inari sono due difese diverse, una doppia serratura. Il sortilegio di Inari, alla creazione, impediva alle creature nate in Yomi di entrare. Non poteva però fermare chi era nato Zenko: le yako, Zenko di origine, avrebbero potuto tornare indietro. Per questo servì il sigillo degli anziani, che chiude i passaggi diretti in entrambe le direzioni. Oggi né le creature di Yomi né le yako possono entrare direttamente, e devono passare dalla Terra.
+- [deciso, su proposta] **Doppia serratura.** Il sortilegio di Inari era tarato solo sugli **Oni** e sulle altre creature create da sua sorella Izanami. Inari non aveva previsto che le sue stesse creature potessero corrompersi, e il sortilegio non poteva fermare le yako, Zenko di origine. Così ci pensarono le Zenko stesse a proteggersi: il sigillo degli anziani chiude i passaggi diretti in entrambe le direzioni. Oggi né le creature di Yomi né le yako possono entrare direttamente, e devono passare dalla Terra.
 - [proposta] Sono due chiusure in tempi diversi: il sigillo verso Yomi è antichissimo; la perdita della magia dei portali verso la Terra è più recente, avvenne dopo il Seicento ed è legata alla storia dell'antenata. Il consiglio porta quindi il peso di due chiusure.
 - [proposta] La yako della prima incursione conosce il regno delle Zenko "da dentro": per le yako è una casa perduta, non solo una terra da conquistare. Il loro odio ha il sapore dell'esilio.
 
