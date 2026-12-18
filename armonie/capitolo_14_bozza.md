@@ -8,7 +8,7 @@ Rimase a letto più del solito, a fissare il soffitto. In testa aveva ancora il 
 
 Alle nove e mezza la casa era vuota. Ben in ambulatorio, i bambini a scuola, Lily pure, Delia allo studio dalle sette. Ephram fece colazione in piedi in cucina, nel silenzio, ascoltando il frigorifero che ronzava e l'orologio che ticchettava. Dopo una settimana di caos, quel silenzio gli sembrò quasi assordante.
 
-Fu lì, con la tazza in mano, che ebbe l'idea.
+Fu lì, con la tazza in mano, che ebbe l'idea. Posò la tazza nel lavello, prese le chiavi della station wagon e uscì.
 
 ---
 
@@ -32,7 +32,7 @@ Ephram ordinò cinque caffè. Il suo, uno per Delia, macchiato e bollente, come 
 
 Il ragazzo alzò le spalle. «Cinque caffè, martedì mattina, lei con quella faccia da fratello. È una cittadina piccola.»
 
-Ephram uscì con il portabicchieri tra le mani, attento a non rovesciare niente, e si incamminò verso la vecchia stazione ferroviaria. L'aria era fredda e limpida, il cielo di un azzurro senza nuvole. Per un attimo, mentre attraversava la piazza con il suo carico fumante, si sentì ridicolo e felice allo stesso tempo, come un ragazzino che porta un regalo.
+Ephram sistemò il portabicchieri sul sedile del passeggero e lo bloccò con la cintura di sicurezza, come un passeggero di riguardo. Guidò verso il centro piano, più piano del solito, frenando a ogni curva con la delicatezza di chi trasporta nitroglicerina. L'aria era fredda e limpida, il cielo di un azzurro senza nuvole. Parcheggiò davanti alla vecchia stazione e, mentre scendeva con il suo carico fumante tra le mani, si sentì ridicolo e felice allo stesso tempo, come un ragazzino che porta un regalo.
 
 ---
 

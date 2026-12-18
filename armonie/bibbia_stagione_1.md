@@ -117,6 +117,12 @@ Jeremy sparisce. Ephram intuisce dove è andato: il **teatro del concorso**. Lì
 
 ## 12-bis. Attenzioni di continuità
 - **Il quartiere nuovo:** nel cap. 5 è «non troppo lontano» ma anche «lontano da casa e dal centro». Non fissare mai distanze o direzioni precise rispetto alla piazza o a casa Brown.
+- **La mappa di Everwood (da rispettare, non rimpicciolire la città):**
+  - **Quartiere nuovo,** dove c'era il vecchio campo da baseball: casa Carter e l'**Everbrew** (il locale vero; in piazza c'è solo il suo carretto, nei giorni di mercato, cap. 12). È a qualche strada da casa Brown, più vicino a casa che al centro.
+  - **Casa Brown:** vicina al quartiere nuovo.
+  - **Centro:** la piazza, lo studio di Delia nella vecchia stazione, il Sam's, il municipio, l'ufficio dello sceriffo (affacciato sulla piazza, cap. 6), St. Mary.
+  - Tra casa (o l'Everbrew) e il centro ci si sposta **in macchina**: Ephram con la station wagon, Delia con la sua utilitaria. A piedi solo dentro il centro o dentro il quartiere.
+  - Non fissare comunque direzioni cardinali («lato est» e simili).
 - **La prima settimana:** domenica sera l'arrivo, lunedì il primo giorno di scuola, mercoledì il giorno libero, venerdì il consiglio (vedi la cronologia in `personaggi_e_legami.md`).
 - **Prima di consegnare ogni capitolo nuovo** va fatto un controllo di coerenza con i capitoli 1–11.
 
