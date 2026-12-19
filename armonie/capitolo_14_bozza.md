@@ -22,7 +22,7 @@ Ephram rimase sorpreso. Era stato lì due volte in tutto. «Ho già un solito?»
 
 «È inquietante.»
 
-«È il mestiere.»
+«È il mio lavoro.»
 
 Ephram ordinò cinque caffè. Il suo, uno per Delia, macchiato e bollente, come lo beveva fin da ragazza, uno per Karen, uno per Emily, di cui non conosceva i gusti e per cui scelse a caso, e uno in più, nel caso fosse passato Harold. Il ragazzo li sistemò in un portabicchieri di cartone con la precisione di un architetto e ci aggiunse, senza che nessuno gliel'avesse chiesto, un sacchetto di biscotti all'avena.
 
@@ -30,7 +30,15 @@ Ephram ordinò cinque caffè. Il suo, uno per Delia, macchiato e bollente, come 
 
 «Come lo sa?»
 
-Il ragazzo alzò le spalle. «Cinque caffè, martedì mattina, lei con quella faccia da fratello. È una cittadina piccola.»
+Il ragazzo alzò le spalle. «Uno di quelli è un macchiato bollente. La dottoressa Brown lo prende qui tutte le mattine, alle sette meno un quarto, prima di andare allo studio. E lei è il fratello, il professore di musica.» Fece una pausa. «È una cittadina piccola.»
+
+«Anche questo è inquietante» disse Ephram.
+
+«Anche questo è il mio lavoro.»
+
+Ephram pagò e prese il portabicchieri, ma sulla soglia si fermò un istante. Le sette meno un quarto. Ogni mattina. Gli tornò in mente suo padre, a New York, che rientrava quando lui e Delia dormivano già. Delia non era così, si disse. Lei a cena c'era sempre: lo diceva lei stessa, con orgoglio. Eppure, le sette meno un quarto, ogni mattina…
+
+Scacciò il pensiero e uscì nel freddo.
 
 Ephram sistemò il portabicchieri sul sedile del passeggero e lo bloccò con la cintura di sicurezza, come un passeggero di riguardo. Guidò verso il centro piano, più piano del solito, frenando a ogni curva con la delicatezza di chi trasporta nitroglicerina. L'aria era fredda e limpida, il cielo di un azzurro senza nuvole. Parcheggiò davanti alla vecchia stazione e, mentre scendeva con il suo carico fumante tra le mani, si sentì ridicolo e felice allo stesso tempo, come un ragazzino che porta un regalo.
 
