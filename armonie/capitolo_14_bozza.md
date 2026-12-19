@@ -258,7 +258,21 @@ Andy si era chinato accanto a lei con una calma che Ephram, a quindici anni, non
 
 «Ephram, i lacci.»
 
-E lui, senza capire, si era chinato a sfilarsi i lacci delle scarpe e glieli aveva dati. Poi suo padre gli aveva chiesto qualcosa per tagliare, ed Ephram era corso dietro il bancone, nel panico, ad aprire cassetti uno dopo l'altro. Era tornato con una frusta da cucina in una mano e una bacinella di metallo nell'altra. La bacinella non era per suo padre. Era per sé. Nel caso avesse vomitato.
+E lui, senza capire, si era chinato a sfilarsi i lacci delle scarpe e glieli aveva dati. Poi suo padre gli aveva chiesto qualcosa per tagliare, ed Ephram aveva spinto la porta a battente della cucina, sul retro.
+
+Un cameriere giovane, poco più grande di lui, stava appoggiando il mocio in un secchio d'acqua sporca. Si era voltato di scatto. «Ehi. Qui dentro non puoi stare.»
+
+Ephram non lo aveva nemmeno guardato. Con quella sfacciataggine che a quindici anni gli veniva naturale come respirare, aveva chiesto soltanto: «Avete qualcosa per tagliare?»
+
+Il ragazzo era rimasto a fissarlo, con il manico del mocio in mano, senza sapere cosa rispondere.
+
+Ephram si era guardato intorno. Aveva afferrato la prima cosa che gli era capitata sotto mano, una frusta appesa a un gancio sopra il bancone. Poi una ciotola di ferro dallo scolapiatti. «Di là c'è una donna che sta partorendo» aveva detto, già di spalle.
+
+La ciotola non era per suo padre. Era per sé. Nel caso avesse vomitato.
+
+Mentre la porta a battente si richiudeva dietro di lui, aveva sentito la voce del cameriere, incredula: «Ma ho appena lavato!»
+
+Nessuno gli aveva risposto.
 
 Ephram aveva obbedito a ogni ordine senza capirne nessuno. E Andy aveva fatto nascere quel bambino lì, su una panca del diner, con i lacci delle scarpe di suo figlio, senza alzare la voce nemmeno una volta.
 
