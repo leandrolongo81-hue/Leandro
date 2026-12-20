@@ -210,7 +210,7 @@ Il corpo di Walt sussultò. Un colpo secco, innaturale, come un pugno dall'inter
 
 Lui rimise le mani sul petto e ricominciò. Uno, due, tre, quattro. Aveva le braccia che bruciavano, il sudore che gli scendeva negli occhi, e non se ne accorgeva. Uno, due, tre, quattro.
 
-Da qualche parte, in fondo alla mente, un'immagine. Una panca imbottita. Il bancone di un diner. Una voce calma che dava ordini. *Ephram, i lacci.*
+Da qualche parte, in fondo alla mente, un'immagine. Una voce calma, tanti anni prima, che dava ordini.
 
 La scacciò. Uno, due, tre, quattro.
 
@@ -242,91 +242,61 @@ Qualcuno gli toccò la spalla. Era Karen, con un bicchiere d'acqua.
 
 Ephram si alzò. Le gambe gli reggevano a fatica. Si lasciò cadere sulla vecchia panca della stazione, quella dove si sedevano i viaggiatori cent'anni prima, quella dove lui stesso, a quindici anni, si sedeva ad aspettare il padre con le cuffie nelle orecchie e il broncio di chi è stato trascinato in un posto che odia.
 
-E allora il ricordo tornò, intero, e questa volta non lo scacciò.
+Si guardò le mani. Tremavano ancora.
 
----
+E gli tornò in mente una sera di tanti anni prima. Non tutta: solo un frammento, sfocato ai bordi come le vecchie fotografie. Suo padre chino su una donna, con le maniche arrotolate, e quella calma impossibile, la stessa che aveva appena visto negli occhi di sua sorella. E lui, quindicenne, che obbediva a ogni ordine senza capirne nessuno.
 
-Era il suo primo autunno a Everwood. Aveva quindici anni e detestava tutto: le montagne, il silenzio, la gente che salutava per strada, e soprattutto suo padre, che lo aveva strappato a New York per portarlo in quel posto.
+Dalla stanza degli esami arrivava la voce di Emily, al telefono con l'ospedale, con lo stesso tono asciutto con cui aveva detto *tutti via*. Ephram si rese conto di non averla mai vista sorridere, e di non averla mai vista sbagliare un gesto. Si chiese chi fosse davvero, quella donna. E quale fosse la *faccenda* di cui lei e Delia non parlavano mai davanti agli altri.
 
-Erano in un diner, loro due. E c'era anche Nina Feeney, la vicina di casa, quella che tutti in paese guardavano storto perché portava in grembo il bambino di un'altra coppia. Il bambino aveva deciso di arrivare prima del tempo, e non c'era più tempo per l'ospedale.
+Non si accorse di Delia finché lei non venne a sedersi accanto a lui sulla panca, spalla contro spalla, come facevano da bambini.
 
-Ephram ricordava Nina distesa su una delle panche imbottite dei tavoli, le mani strette al bordo del tavolo. L'odore di fritto e di caffè bruciato. Le facce degli altri clienti, a bocca aperta. E suo padre.
+«Sei stato bravo.»
 
-Soprattutto suo padre.
+Ephram si riscosse di colpo, come se l'avessero svegliato. «Se lo dici tu.»
 
-Andy si era chinato accanto a lei con una calma che Ephram, a quindici anni, non aveva saputo spiegarsi. Lo stesso uomo che a New York non trovava mai il tempo per una cena era lì, in un diner di montagna, con le maniche arrotolate e la voce tranquilla di chi ha tutto sotto controllo. E dava ordini.
+«Lo dico io. E il medico qui sono io.» Lo guardò di lato. «A cosa pensavi?»
 
-«Ephram, i lacci.»
+«A papà.»
 
-E lui, senza capire, si era chinato a sfilarsi i lacci delle scarpe e glieli aveva dati. Poi suo padre gli aveva chiesto qualcosa per tagliare, ed Ephram aveva spinto la porta a battente della cucina, sul retro.
+Delia annuì piano, gli occhi sulle proprie mani. «Ci penso spesso anch'io. Qui dentro, soprattutto.»
 
-Un cameriere giovane, poco più grande di lui, stava appoggiando il mocio in un secchio d'acqua sporca. Si era voltato di scatto. «Ehi. Qui dentro non puoi stare.»
+«E a Nina.»
 
-Ephram non lo aveva nemmeno guardato. Con quella sfacciataggine che a quindici anni gli veniva naturale come respirare, aveva chiesto soltanto: «Avete qualcosa per tagliare?»
+«A lei forse un po' meno» disse Delia, con un accenno di sorriso.
 
-Il ragazzo era rimasto a fissarlo, con il manico del mocio in mano, senza sapere cosa rispondere.
+Ephram esitò. «Pensavo a una sera in particolare.»
 
-Ephram si era guardato intorno. Aveva afferrato la prima cosa che gli era capitata sotto mano, una frusta appesa a un gancio sopra il bancone. Poi una ciotola di ferro dallo scolapiatti. «Di là c'è una donna che sta partorendo» aveva detto, già di spalle.
+«Quale?»
 
-La ciotola non era per suo padre. Era per sé. Nel caso avesse vomitato.
+«Il diner. Il bambino.» Fece una pausa. «Eravamo arrivati da poco.»
 
-Mentre la porta a battente si richiudeva dietro di lui, aveva sentito la voce del cameriere, incredula: «Ma ho appena lavato!»
+Delia rimase un attimo in silenzio, ed Ephram vide il ricordo passarle negli occhi. «Ah, sì. Me la ricordo, quella sera. Quando siete rientrati a casa voi due…» Scosse la testa, e il sorriso si allargò. «Beh. Almeno questa volta non hai preso la frusta da cucina.»
 
-Nessuno gli aveva risposto.
+Ephram la fissò. Poi gli scappò una risata, improvvisa e liberatoria, e Delia rise con lui. Risero tutti e due sulla vecchia panca della stazione, con il caffè rovesciato sul pavimento e le mani che ancora tremavano, come due ragazzini che hanno combinato un guaio e se la sono cavata.
 
-Ephram aveva obbedito a ogni ordine senza capirne nessuno. E Andy aveva fatto nascere quel bambino lì, su una panca del diner, con i lacci delle scarpe di suo figlio, senza alzare la voce nemmeno una volta.
-
-Poi, quando tutto era finito e il bambino piangeva, suo padre aveva guardato la frusta da cucina che Ephram stringeva ancora in mano.
-
-«E la frusta?»
-
-Seduto sulla panca dello studio, più di vent'anni dopo, Ephram sentì un sorriso salirgli alle labbra, e allo stesso tempo un nodo in gola.
-
-Nina Feeney. La donna spaventata su quella panca, che lui aveva visto partorire a quindici anni. Anni dopo sarebbe diventata la madre di sua sorella. Di Lily. Che in quel momento era in classe, a qualche strada da lì, e di quella sera non sapeva niente.
-
-Era tutto un cerchio, pensò. Allora era stato suo padre a dare ordini con quella calma impossibile, e lui a obbedire senza capire niente. Oggi era stata sua sorella. E lui, quasi quarant'anni e un figlio lontano, aveva obbedito di nuovo senza capire niente.
-
-Non era cambiato così tanto, dopotutto. Ma questa volta, almeno, non aveva portato la frusta.
-
----
-
-Delia si stava lavando le mani nel piccolo lavandino in fondo al corridoio. Ephram la guardò dalla panca.
-
-Lo faceva con gesti lenti e metodici: il sapone sui palmi, tra le dita, sul dorso, fino ai polsi. Poi l'acqua, a lungo. Poi di nuovo il sapone. Erano gli stessi gesti di suo padre. Identici. Ephram li aveva visti centinaia di volte, da ragazzo, senza mai farci caso.
-
-Delia chiuse il rubinetto, si asciugò le mani con un tovagliolo di carta e si accorse che lui la stava guardando.
-
-«Che c'è?»
-
-«Sei identica a lui» disse Ephram.
-
-Lei rimase ferma un momento, il tovagliolo appallottolato in mano. Non chiese a chi si riferisse. Non ce n'era bisogno.
-
-«Devo prenderlo come un complimento?» chiese.
-
-Ephram ci pensò. Pensò alla calma di suo padre in quel diner. Pensò anche alle cene a New York senza di lui, alle voci attraverso due porte, a un uomo che salvava la vita degli sconosciuti e non trovava il tempo per i suoi figli.
-
-«Non lo so ancora» disse, sinceramente.
-
-Delia lo guardò a lungo. Poi buttò il tovagliolo nel cestino e venne a sedersi accanto a lui sulla panca, spalla contro spalla, come facevano da bambini.
-
-«Sei stato bravo» disse.
-
-«Ho rovesciato il caffè.»
-
-«Sei stato bravo lo stesso.»
-
-Rimasero così per un po', in silenzio. Dalla stanza degli esami arrivava la voce di Emily, che parlava al telefono con l'ospedale con lo stesso tono asciutto con cui aveva detto *tutti via*. Ephram si rese conto di non averla mai vista sorridere, e di non averla mai vista sbagliare un gesto. Si chiese chi fosse davvero, quella donna. E quale fosse la *faccenda* di cui lei e Delia non parlavano mai davanti agli altri.
-
-Poi Delia si alzò, sospirò e si rimise lo stetoscopio al collo.
-
-«Ho un paziente che aspetta» disse. «Con un piercing alla lingua. Ed è anche uno dei tuoi.»
+Poi Delia sospirò, si asciugò un occhio con il dorso della mano e si alzò. «Beh. Ora devo tornare al lavoro. Tra poco arrivano altri pazienti.» Si rimise lo stetoscopio al collo. «E uno ce l'ho già: con un piercing alla lingua. Ed è anche uno dei tuoi.»
 
 «Non so di cosa parli. Io non ho visto niente.»
 
 Lei sollevò un sopracciglio. «Devo chiamare i genitori, lo sai.»
 
 «Lo so.» Ephram sospirò. «Povero Danny.»
+
+Si alzò anche lui. Le gambe, adesso, lo reggevano. Raccolse il portabicchieri dal tavolino, con l'ultimo caffè rimasto, quello che aveva offerto a Neil e che nel caos nessuno aveva toccato, e si avviò verso la porta. Sulla soglia si fermò e si voltò.
+
+Delia era in fondo al corridoio, davanti al piccolo lavandino. Si lavava le mani con gesti lenti e metodici: il sapone sui palmi, tra le dita, sul dorso, fino ai polsi. Poi l'acqua, a lungo. Erano gli stessi gesti di suo padre. Identici. Ephram li aveva visti centinaia di volte, da ragazzo, senza mai farci caso.
+
+«Comunque sei identica a lui» disse.
+
+Delia chiuse il rubinetto e si voltò. Non chiese a chi si riferisse. Non ce n'era bisogno.
+
+«Devo prenderlo come un complimento?»
+
+Ephram la guardò, con un sorriso che solo lei poteva capire.
+
+«Ancora non lo so.»
+
+E uscì.
 
 ---
 
@@ -388,7 +358,7 @@ Poi salì sul furgone e partì.
 
 Ephram guidava piano verso la scuola, con il riscaldamento al massimo e la radio spenta.
 
-Sul sedile del passeggero c'era il portabicchieri di cartone, con l'ultimo caffè, quello di Harold, ormai freddo. Il suo era finito sul pavimento dello studio, in una macchia scura sulle vecchie assi della stazione.
+Sul sedile del passeggero c'era il portabicchieri di cartone, con l'ultimo caffè, quello di Neil, mai toccato e ormai freddo. Il suo era finito sul pavimento dello studio, in una macchia scura sulle vecchie assi della stazione.
 
 Alle due aveva lezione. Teoria Avanzata, terzo anno. Avrebbe dovuto parlare di armonia, di cadenze e di risoluzioni, a una classe di diciassettenni che probabilmente non lo avrebbero ascoltato. Danny Kowalski sarebbe stato al secondo banco, forse, con la lingua gonfia e i genitori furiosi. E Lily al terzo, a prendere appunti senza alzare lo sguardo.
 
