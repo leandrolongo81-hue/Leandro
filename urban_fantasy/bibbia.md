@@ -1,6 +1,6 @@
 # Cronache di una Kitsune: bibbia del mondo
 
-Versione di lavoro: 17 dicembre 2026 (ventesima versione: i portali a Lecce).
+Versione di lavoro: 17 dicembre 2026 (ventunesima versione: le tre porte).
 
 È la quarta idea di romanzo, distinta da **Còrya**, **Progetto Graviton**, **Armonie** e dal racconto romano.
 
@@ -133,8 +133,11 @@ Legenda:
   - **Il cimitero monumentale**, con l'abbazia normanna dei Santi Niccolò e Cataldo: il luogo dei morti per eccellenza, per uno Yomotsu più antico e più potente, magari per un volume avanzato.
 - **Torii:**
   - **La facciata di Santa Croce**, completata a metà Seicento, proprio negli anni dell'antenata. È il Torii da cui lei arrivò, ed è per questo che tra i fregi sono nascosti i volti di volpe: forse chi la scolpì sapeva. Oggi è spento.
-  - **Le tre porte della città**, Porta Napoli, Porta Rudiae e Porta San Biagio: porte vere che sono anche porte tra i mondi.
   - **Piazza del Duomo**, la piazza chiusa con un solo ingresso, come un santuario.
+- **Le tre porte della città** [deciso]: **Porta Napoli**, **Porta Rudiae** e **Porta San Biagio** sono i **portali più grandi**. Per aprirle servono **incantesimi di altissimo livello** e **grandi sacrifici**; da lì possono passare **interi eserciti**. Si vedranno in azione **nei volumi successivi**.
+  - [proposta] **Ironia della storia:** le porte nate per difendere la città sono quelle da cui possono entrare gli eserciti di un altro mondo. Porta Napoli, poi, è un arco di trionfo eretto per Carlo V nel Cinquecento: un arco fatto apposta per far passare un esercito.
+  - [proposta] **Una porta per ogni regno.** **Porta Napoli** porta al regno delle Zenko. **Porta Rudiae**, rivolta verso l'antica città messapica di Rudiae e le sue tombe, porta a Yomi. **Porta San Biagio** non porta a nessun regno conosciuto: è chiusa da quando la prima sorella, Izanagi, se ne è andata. Un mistero per gli ultimi volumi.
+  - [proposta] **Il prezzo.** Per le Zenko aprire una grande porta costa delle **code**: chi la apre perde parte del suo potere, in un mondo dove le code sono tutto. Per Yomi costa **anime**: moltissimi Oni che cedono un frammento di sé, come per i talismani ma su scala enorme.
 - **Un luogo dove i mondi si toccano:** il **Museo Faggiano**, la casa in cui un proprietario, scavando per riparare una fogna, scoprì strati di storia uno sotto l'altro, dai Messapi ai Templari. Potrebbe essere il punto in cui tutti e tre i regni sono più vicini.
 - **Per il primo volume** bastano due portali: lo **Yomotsu dell'anfiteatro**, da cui arriva la minaccia, e il **Torii di Santa Croce**, la strada verso le Zenko che il sangue di Celeste riaccende. Gli altri si scoprono volume dopo volume.
 
