@@ -228,7 +228,21 @@ Da lontano, sempre più vicina, arrivò la sirena.
 
 ---
 
-I paramedici entrarono in due, poi in tre, e la sala d'attesa si riempì di divise blu, di una barella, di voci rapide che si scambiavano numeri e sigle. Delia parlò con loro come si parla tra colleghi, asciutta, precisa. Emily consegnò il tracciato del defibrillatore. In meno di cinque minuti Walt era sulla barella, con la maschera dell'ossigeno sul viso e una flebo nel braccio, e lo stavano portando fuori.
+I paramedici entrarono in due, con la barella, e subito dietro di loro arrivarono due vigili del fuoco volontari, ancora con il giaccone da intervento. In un attimo la sala d'attesa si riempì di divise, di attrezzature, di voci rapide che si scambiavano numeri e sigle.
+
+Delia alzò gli occhi verso il primo dei paramedici, un uomo sulla quarantina con le spalle larghe e i capelli a spazzola.
+
+«Ciao, Mark.»
+
+«Ciao, Delia.»
+
+Nessuna sorpresa, nessuna cerimonia. Il tono di due persone che si erano già incontrate troppe volte in situazioni come quella. Delia gli riassunse tutto in poche frasi asciutte, precise, come si parla tra colleghi. Emily consegnò il tracciato del defibrillatore.
+
+«Lo lascio a voi» disse Delia alla fine. «Mi raccomando.»
+
+Mark si stava già chinando sulla barella. «Come sempre, Delia. Non c'è bisogno di dirlo.»
+
+In meno di cinque minuti Walt era sulla barella, con la maschera dell'ossigeno sul viso e una flebo nel braccio, e lo stavano portando fuori.
 
 Neil li seguì fino alla porta. Si fermò sulla soglia, con il giaccone ancora aperto, a guardare l'ambulanza che ripartiva a sirene spiegate verso l'ospedale. Restò lì anche dopo che il suono si era spento, immobile, con le mani lungo i fianchi.
 
