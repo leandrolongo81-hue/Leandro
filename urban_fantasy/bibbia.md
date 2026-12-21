@@ -1,6 +1,6 @@
 # Cronache di una Kitsune: bibbia del mondo
 
-Versione di lavoro: 17 dicembre 2026 (diciannovesima versione: la copertura di Livia).
+Versione di lavoro: 17 dicembre 2026 (ventesima versione: i portali a Lecce).
 
 È la quarta idea di romanzo, distinta da **Còrya**, **Progetto Graviton**, **Armonie** e dal racconto romano.
 
@@ -104,7 +104,7 @@ Legenda:
   - *Esposito*: cognome comunissimo, soprattutto a Napoli, dato in origine ai trovatelli, i bambini "esposti". Richiama le yako come esuli.
   - [deciso, su proposta] Copertura: una ragazza appena trasferita da Napoli a fine anno per il lavoro di un genitore.
   - **Tutta la sua storia è finta.** [deciso] Livia non viene da Napoli: è entrata nel nostro mondo da uno **Yomotsu a Lecce**.
-  - [proposta] **Le crepe nella copertura**, piccoli indizi per il lettore attento: nessuno ha mai visto i suoi genitori; il suo napoletano è un po' "sbagliato"; non sa cose che una ragazza di Napoli saprebbe; la sua iscrizione a fine anno è passata senza intoppi, e nessuno in segreteria ricorda bene come. La sua magia di illusione regge la maschera, ma non i dettagli.
+  - [deciso, su proposta] **Le crepe nella copertura**, piccoli indizi per il lettore attento: nessuno ha mai visto i suoi genitori; il suo napoletano è un po' "sbagliato"; non sa cose che una ragazza di Napoli saprebbe; la sua iscrizione a fine anno è passata senza intoppi, e nessuno in segreteria ricorda bene come. La sua magia di illusione regge la maschera, ma non i dettagli.
 - [deciso, su proposta] **Il talismano** resta dopo lo scontro, spezzato. Celeste lo tiene, e la nonna riconosce in quella testa da Oni qualcosa che ha già visto nei racconti di famiglia.
 - [deciso, su proposta] **Chi comanda Yomi** resta un mistero per tutto il primo volume. Il lettore penserà a Izanami, perché è la creatrice di Yomi e la regina dei morti nel mito, ma potrebbe esserci qualcun altro a regnare in suo nome.
 
@@ -124,6 +124,19 @@ Legenda:
 ### Gli Yomotsu [deciso]
 - I portali si chiamano **Yomotsu**, dallo *Yomotsu Hirasaka*, il "pendio di Yomi" del mito.
 - [deciso, su proposta] In giapponese *yomotsu* vuol dire "di Yomi". Il nome starebbe quindi bene ai soli portali che vengono da Yomi. I portali verso il regno delle Zenko potrebbero chiamarsi **Torii**, come i portali rossi dei santuari di Inari (a Fushimi Inari, a Kyoto, ce ne sono migliaia): i portali di Inari per il regno di Inari.
+
+### I portali a Lecce [proposta]
+- **Una regola di geografia:** gli **Yomotsu** stanno **sotto**, nei luoghi sotterranei e nei luoghi dei morti, perché Yomi è "sotto" la città. I **Torii** stanno **in superficie o in alto**: porte, facciate, piazze, la Lecce dorata che ha il suo doppio nel regno delle Zenko.
+- **Yomotsu:**
+  - **I passaggi sotterranei dell'anfiteatro romano** di piazza Sant'Oronzo. È lo Yomotsu da cui entra Livia, nel luogo dove i gladiatori morivano. È lo stesso luogo della copertina: la scena d'apertura si svolge sopra il portale.
+  - **Gli ipogei e i frantoi sotterranei** del centro storico: una rete di passaggi sotto la città, per i volumi successivi.
+  - **Il cimitero monumentale**, con l'abbazia normanna dei Santi Niccolò e Cataldo: il luogo dei morti per eccellenza, per uno Yomotsu più antico e più potente, magari per un volume avanzato.
+- **Torii:**
+  - **La facciata di Santa Croce**, completata a metà Seicento, proprio negli anni dell'antenata. È il Torii da cui lei arrivò, ed è per questo che tra i fregi sono nascosti i volti di volpe: forse chi la scolpì sapeva. Oggi è spento.
+  - **Le tre porte della città**, Porta Napoli, Porta Rudiae e Porta San Biagio: porte vere che sono anche porte tra i mondi.
+  - **Piazza del Duomo**, la piazza chiusa con un solo ingresso, come un santuario.
+- **Un luogo dove i mondi si toccano:** il **Museo Faggiano**, la casa in cui un proprietario, scavando per riparare una fogna, scoprì strati di storia uno sotto l'altro, dai Messapi ai Templari. Potrebbe essere il punto in cui tutti e tre i regni sono più vicini.
+- **Per il primo volume** bastano due portali: lo **Yomotsu dell'anfiteatro**, da cui arriva la minaccia, e il **Torii di Santa Croce**, la strada verso le Zenko che il sangue di Celeste riaccende. Gli altri si scoprono volume dopo volume.
 
 ### Le pesche [deciso: spunto da sviluppare]
 - Nel mito Izanagi respinge gli inseguitori di Yomi lanciando tre **pesche**.
