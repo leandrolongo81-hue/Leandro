@@ -1,13 +1,13 @@
 # Cronache di una Kitsune: bibbia del mondo
 
-Versione di lavoro: 17 dicembre 2026 (ventiquattresima versione: l'arco della saga).
+Versione di lavoro: 17 dicembre 2026 (venticinquesima versione: approvati cronologia e Creatore).
 
 È la quarta idea di romanzo, distinta da **Còrya**, **Progetto Graviton**, **Armonie** e dal racconto romano.
 
 Legenda:
 - **[deciso]**: scelto dall'autore
 - **[deciso, su proposta]**: idea emersa nella discussione e approvata dall'autore
-- **[proposta]**: idea emersa nella discussione, non ancora confermata dall'autore
+- **[proposta]**: idea emersa nella discussione, non ancora confermata dall'autore (al momento nessuna)
 
 ---
 
@@ -28,8 +28,8 @@ Legenda:
 
 - **Nove libri**, uno per coda, tutti ambientati **nell'arco dell'ultimo anno di liceo** di Celeste.
 - **Finale della saga:** i tre regni tornano a vivere **ognuno nel proprio spazio**. Celeste conduce una **vita tranquilla**: è arrivata al **diploma** e pensa all'**università**.
-- [proposta] **Un libro per mese di scuola.** Da settembre a maggio i mesi sono nove, come le code e come i libri. La maturità di giugno è l'epilogo. Ogni libro avrebbe la sua stagione e le sue feste leccesi: per esempio dicembre con la fiera di Santa Lucia, quella dei pupi e dei presepi, e la primavera con i riti della Settimana Santa.
-- [proposta] **Il ritmo:** nove libri in un anno scolastico sono una storia fitta, quasi un libro al mese. È un vantaggio, perché la tensione non cala mai, ma serve un calendario preciso per non perdere il filo tra scuola, famiglia e battaglie.
+- [deciso, su proposta] **Un libro per mese di scuola.** Da settembre a maggio i mesi sono nove, come le code e come i libri. La maturità di giugno è l'epilogo. Ogni libro avrebbe la sua stagione e le sue feste leccesi: per esempio dicembre con la fiera di Santa Lucia, quella dei pupi e dei presepi, e la primavera con i riti della Settimana Santa.
+- [deciso, su proposta] **Il ritmo:** nove libri in un anno scolastico sono una storia fitta, quasi un libro al mese. È un vantaggio, perché la tensione non cala mai, ma serve un calendario preciso per non perdere il filo tra scuola, famiglia e battaglie.
 
 ## 2. La mitologia: le tre dee sorelle [deciso]
 
@@ -110,7 +110,7 @@ Legenda:
   - *Livia*: secondo un'etimologia tradizionale viene dal latino *livor*, "livido", ma anche "invidia, rancore". È il peccato da cui nasce Yomi.
   - *Esposito*: cognome comunissimo, soprattutto a Napoli, dato in origine ai trovatelli, i bambini "esposti". Richiama le yako come esuli.
   - [deciso, su proposta] Copertura: una ragazza appena trasferita da Napoli per il lavoro di un genitore.
-  - [proposta] **Nota sui tempi:** avevamo detto "a fine anno", ma con nove libri in un solo anno scolastico il primo deve stare all'inizio. Livia arriva quindi a **settembre**, all'inizio della quinta: un trasferimento a inizio anno è anche più credibile.
+  - [deciso, su proposta] **Nota sui tempi:** avevamo detto "a fine anno", ma con nove libri in un solo anno scolastico il primo deve stare all'inizio. Livia arriva quindi a **settembre**, all'inizio della quinta: un trasferimento a inizio anno è anche più credibile.
   - **Tutta la sua storia è finta.** [deciso] Livia non viene da Napoli: è entrata nel nostro mondo da uno **Yomotsu a Lecce**.
   - [deciso, su proposta] **Le crepe nella copertura**, piccoli indizi per il lettore attento: nessuno ha mai visto i suoi genitori; il suo napoletano è un po' "sbagliato"; non sa cose che una ragazza di Napoli saprebbe; la sua iscrizione a fine anno è passata senza intoppi, e nessuno in segreteria ricorda bene come. La sua magia di illusione regge la maschera, ma non i dettagli.
 - [deciso, su proposta] **Il talismano** resta dopo lo scontro, spezzato. Celeste lo tiene, e la nonna riconosce in quella testa da Oni qualcosa che ha già visto nei racconti di famiglia.
@@ -153,8 +153,8 @@ Legenda:
     - [deciso, su proposta] **Prepararla fin dal primo volume.** Porta San Biagio compare già nel primo libro come un dettaglio silenzioso: la nonna allunga la strada pur di non passarci sotto, o le mani di Celeste lì diventano più fredde che altrove. Nessuno ci fa caso fino all'ultimo libro.
     - [deciso, su proposta] **Il sacrificio più grande** va deciso più avanti, ma deve toccare Celeste da vicino. Per esempio: rinunciare a tutte e nove le code e restare solo umana, cioè perdere la metà di sé che ha imparato ad accettare per tutta la saga. Oppure qualcosa di ancora più caro.
     - **Il Creatore** [deciso]: sopra le tre sorelle c'è un **creatore**, che **non interviene mai** a riparare i danni delle sorelle. Il sacrificio più grande potrebbe spingerlo, per la prima e unica volta, a farlo.
-    - [proposta] **Per evitare il "deus ex machina"** serve una regola posta presto: nei miti delle Zenko il Creatore è "colui che non interviene mai", tranne davanti a un sacrificio dato liberamente, l'unica cosa a cui la magia più antica del mondo non può non rispondere. Il lettore conosce la regola da volumi prima: quando accade, non è un miracolo regalato ma una conseguenza.
-    - [proposta] **Ripara i mondi, non Celeste.** Il Creatore sana i danni delle sorelle, per esempio l'invidia che corrompe Yomi, la frattura tra i regni, le yako. Il sacrificio di Celeste però resta: lei non riavrà le sue code. Il finale è insieme una vittoria e una perdita.
+    - [deciso, su proposta] **Per evitare il "deus ex machina"** serve una regola posta presto: nei miti delle Zenko il Creatore è "colui che non interviene mai", tranne davanti a un sacrificio dato liberamente, l'unica cosa a cui la magia più antica del mondo non può non rispondere. Il lettore conosce la regola da volumi prima: quando accade, non è un miracolo regalato ma una conseguenza.
+    - [deciso, su proposta] **Ripara i mondi, non Celeste.** Il Creatore sana i danni delle sorelle, per esempio l'invidia che corrompe Yomi, la frattura tra i regni, le yako. Il sacrificio di Celeste però resta: lei non riavrà le sue code. Il finale è insieme una vittoria e una perdita.
 - **Un luogo dove i mondi si toccano:** il **Museo Faggiano**, la casa in cui un proprietario, scavando per riparare una fogna, scoprì strati di storia uno sotto l'altro, dai Messapi ai Templari. Potrebbe essere il punto in cui tutti e tre i regni sono più vicini.
 - **Per il primo volume** bastano due portali: lo **Yomotsu dell'anfiteatro**, da cui arriva la minaccia, e il **Torii di Santa Croce**, la strada verso le Zenko che il sangue di Celeste riaccende. Gli altri si scoprono volume dopo volume.
 
