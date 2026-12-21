@@ -1,6 +1,6 @@
 # Cronache di una Kitsune: bibbia del mondo
 
-Versione di lavoro: 17 dicembre 2026 (ventitreesima versione: il Creatore).
+Versione di lavoro: 17 dicembre 2026 (ventiquattresima versione: l'arco della saga).
 
 È la quarta idea di romanzo, distinta da **Còrya**, **Progetto Graviton**, **Armonie** e dal racconto romano.
 
@@ -23,6 +23,13 @@ Legenda:
 - **Urban fantasy** ambientato in una città reale: **Lecce**. [deciso]
 - La protagonista scopre di discendere da una razza di volpi antropomorfe, le **Zenko**, e affronta le minacce che arrivano dal regno di **Yomi**. [deciso]
 - [deciso, su proposta] Le code come crescita interiore: ogni coda nuova arriva per una ragione emotiva (una perdita, una scelta difficile, un'accettazione di sé), non per allenamento. La crescita magica coincide con la crescita del personaggio. Le code possibili sono nove: il primo romanzo potrebbe coprirne solo le prime, lasciando le altre ai seguiti.
+
+## 1b. L'arco della saga [deciso]
+
+- **Nove libri**, uno per coda, tutti ambientati **nell'arco dell'ultimo anno di liceo** di Celeste.
+- **Finale della saga:** i tre regni tornano a vivere **ognuno nel proprio spazio**. Celeste conduce una **vita tranquilla**: è arrivata al **diploma** e pensa all'**università**.
+- [proposta] **Un libro per mese di scuola.** Da settembre a maggio i mesi sono nove, come le code e come i libri. La maturità di giugno è l'epilogo. Ogni libro avrebbe la sua stagione e le sue feste leccesi: per esempio dicembre con la fiera di Santa Lucia, quella dei pupi e dei presepi, e la primavera con i riti della Settimana Santa.
+- [proposta] **Il ritmo:** nove libri in un anno scolastico sono una storia fitta, quasi un libro al mese. È un vantaggio, perché la tensione non cala mai, ma serve un calendario preciso per non perdere il filo tra scuola, famiglia e battaglie.
 
 ## 2. La mitologia: le tre dee sorelle [deciso]
 
@@ -98,11 +105,12 @@ Legenda:
 - [deciso, su proposta] **La trappola provoca il risveglio.** La yako sente il potere ma non sa con precisione chi lo porta. La ragazza maledetta è un'esca: il pericolo costringe il sangue latente a manifestarsi e smaschera Celeste. Così il piano della yako causa proprio il risveglio, la prima coda (Celeste protegge qualcuno) e la percezione del consiglio, tutto in un'unica scena.
 - [deciso, su proposta] **Un frammento d'anima, non un Oni intero.** Spiega la mutazione a metà e lascia una speranza: la ragazza si può salvare, e il fuoco blu di Celeste può bruciare il frammento senza ferirla.
 - [deciso, su proposta] **Chi è la ragazza maledetta.** Una compagna di scuola con cui Celeste non va d'accordo, una rivale. Proteggere chi non ti piace è un atto di coraggio più forte, e dopo la ragazza può diventare un'alleata inattesa, con qualche ricordo confuso di quella notte.
-- [deciso, su proposta] **La maschera della yako.** Si presenta come una **nuova compagna di classe** arrivata a fine anno, per cercare da vicino la fonte del potere che sente nella scuola.
+- [deciso, su proposta] **La maschera della yako.** Si presenta come una **nuova compagna di classe** arrivata a inizio anno (vedi la nota sotto), per cercare da vicino la fonte del potere che sente nella scuola.
 - **Il nome della maschera umana** è **Livia Esposito**. [deciso] Il vero nome della yako per ora non conta: arriverà allo smascheramento o più avanti nella saga.
   - *Livia*: secondo un'etimologia tradizionale viene dal latino *livor*, "livido", ma anche "invidia, rancore". È il peccato da cui nasce Yomi.
   - *Esposito*: cognome comunissimo, soprattutto a Napoli, dato in origine ai trovatelli, i bambini "esposti". Richiama le yako come esuli.
-  - [deciso, su proposta] Copertura: una ragazza appena trasferita da Napoli a fine anno per il lavoro di un genitore.
+  - [deciso, su proposta] Copertura: una ragazza appena trasferita da Napoli per il lavoro di un genitore.
+  - [proposta] **Nota sui tempi:** avevamo detto "a fine anno", ma con nove libri in un solo anno scolastico il primo deve stare all'inizio. Livia arriva quindi a **settembre**, all'inizio della quinta: un trasferimento a inizio anno è anche più credibile.
   - **Tutta la sua storia è finta.** [deciso] Livia non viene da Napoli: è entrata nel nostro mondo da uno **Yomotsu a Lecce**.
   - [deciso, su proposta] **Le crepe nella copertura**, piccoli indizi per il lettore attento: nessuno ha mai visto i suoi genitori; il suo napoletano è un po' "sbagliato"; non sa cose che una ragazza di Napoli saprebbe; la sua iscrizione a fine anno è passata senza intoppi, e nessuno in segreteria ricorda bene come. La sua magia di illusione regge la maschera, ma non i dettagli.
 - [deciso, su proposta] **Il talismano** resta dopo lo scontro, spezzato. Celeste lo tiene, e la nonna riconosce in quella testa da Oni qualcosa che ha già visto nei racconti di famiglia.
