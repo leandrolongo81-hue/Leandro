@@ -1,6 +1,6 @@
 # Cronache di una Kitsune: bibbia del mondo
 
-Versione di lavoro: 17 dicembre 2026 (ventunesima versione: le tre porte).
+Versione di lavoro: 17 dicembre 2026 (ventiduesima versione: Porta San Biagio).
 
 È la quarta idea di romanzo, distinta da **Còrya**, **Progetto Graviton**, **Armonie** e dal racconto romano.
 
@@ -125,7 +125,7 @@ Legenda:
 - I portali si chiamano **Yomotsu**, dallo *Yomotsu Hirasaka*, il "pendio di Yomi" del mito.
 - [deciso, su proposta] In giapponese *yomotsu* vuol dire "di Yomi". Il nome starebbe quindi bene ai soli portali che vengono da Yomi. I portali verso il regno delle Zenko potrebbero chiamarsi **Torii**, come i portali rossi dei santuari di Inari (a Fushimi Inari, a Kyoto, ce ne sono migliaia): i portali di Inari per il regno di Inari.
 
-### I portali a Lecce [proposta]
+### I portali a Lecce [deciso, su proposta]
 - **Una regola di geografia:** gli **Yomotsu** stanno **sotto**, nei luoghi sotterranei e nei luoghi dei morti, perché Yomi è "sotto" la città. I **Torii** stanno **in superficie o in alto**: porte, facciate, piazze, la Lecce dorata che ha il suo doppio nel regno delle Zenko.
 - **Yomotsu:**
   - **I passaggi sotterranei dell'anfiteatro romano** di piazza Sant'Oronzo. È lo Yomotsu da cui entra Livia, nel luogo dove i gladiatori morivano. È lo stesso luogo della copertina: la scena d'apertura si svolge sopra il portale.
@@ -135,9 +135,15 @@ Legenda:
   - **La facciata di Santa Croce**, completata a metà Seicento, proprio negli anni dell'antenata. È il Torii da cui lei arrivò, ed è per questo che tra i fregi sono nascosti i volti di volpe: forse chi la scolpì sapeva. Oggi è spento.
   - **Piazza del Duomo**, la piazza chiusa con un solo ingresso, come un santuario.
 - **Le tre porte della città** [deciso]: **Porta Napoli**, **Porta Rudiae** e **Porta San Biagio** sono i **portali più grandi**. Per aprirle servono **incantesimi di altissimo livello** e **grandi sacrifici**; da lì possono passare **interi eserciti**. Si vedranno in azione **nei volumi successivi**.
-  - [proposta] **Ironia della storia:** le porte nate per difendere la città sono quelle da cui possono entrare gli eserciti di un altro mondo. Porta Napoli, poi, è un arco di trionfo eretto per Carlo V nel Cinquecento: un arco fatto apposta per far passare un esercito.
-  - [proposta] **Una porta per ogni regno.** **Porta Napoli** porta al regno delle Zenko. **Porta Rudiae**, rivolta verso l'antica città messapica di Rudiae e le sue tombe, porta a Yomi. **Porta San Biagio** non porta a nessun regno conosciuto: è chiusa da quando la prima sorella, Izanagi, se ne è andata. Un mistero per gli ultimi volumi.
-  - [proposta] **Il prezzo.** Per le Zenko aprire una grande porta costa delle **code**: chi la apre perde parte del suo potere, in un mondo dove le code sono tutto. Per Yomi costa **anime**: moltissimi Oni che cedono un frammento di sé, come per i talismani ma su scala enorme.
+  - [deciso, su proposta] **Ironia della storia:** le porte nate per difendere la città sono quelle da cui possono entrare gli eserciti di un altro mondo. Porta Napoli, poi, è un arco di trionfo eretto per Carlo V nel Cinquecento: un arco fatto apposta per far passare un esercito.
+  - [deciso, su proposta] **Una porta per ogni regno.** **Porta Napoli** porta al regno delle Zenko. **Porta Rudiae**, rivolta verso l'antica città messapica di Rudiae e le sue tombe, porta a Yomi. **Porta San Biagio** non porta a nessun regno conosciuto: è chiusa da quando la prima sorella, Izanagi, se ne è andata. Un mistero per gli ultimi volumi.
+  - [deciso, su proposta] **Il prezzo.** Per le Zenko aprire una grande porta costa delle **code**: chi la apre perde parte del suo potere, in un mondo dove le code sono tutto. Per Yomi costa **anime**: moltissimi Oni che cedono un frammento di sé, come per i talismani ma su scala enorme.
+  - **Porta San Biagio** [deciso]: è l'**ultimo mistero dell'ultimo libro**. È la porta verso qualcosa che nessuno conosce: il **sacro regno degli dèi**.
+    - Nel mondo esistono **pochissimi** portali come questo.
+    - Si aprono solo con una **magia più antica del mondo**, che richiede **il sacrificio più grande**.
+    - [proposta] **Izanagi è lì.** La prima sorella non è scomparsa: è tornata nel regno degli dèi e si è chiusa la porta alle spalle. È il motivo per cui non ha mai protetto la Terra, e la risposta alla domanda "che fine ha fatto la prima sorella".
+    - [proposta] **Prepararla fin dal primo volume.** Porta San Biagio compare già nel primo libro come un dettaglio silenzioso: la nonna allunga la strada pur di non passarci sotto, o le mani di Celeste lì diventano più fredde che altrove. Nessuno ci fa caso fino all'ultimo libro.
+    - [proposta] **Il sacrificio più grande** va deciso più avanti, ma deve toccare Celeste da vicino. Per esempio: rinunciare a tutte e nove le code e restare solo umana, cioè perdere la metà di sé che ha imparato ad accettare per tutta la saga. Oppure qualcosa di ancora più caro.
 - **Un luogo dove i mondi si toccano:** il **Museo Faggiano**, la casa in cui un proprietario, scavando per riparare una fogna, scoprì strati di storia uno sotto l'altro, dai Messapi ai Templari. Potrebbe essere il punto in cui tutti e tre i regni sono più vicini.
 - **Per il primo volume** bastano due portali: lo **Yomotsu dell'anfiteatro**, da cui arriva la minaccia, e il **Torii di Santa Croce**, la strada verso le Zenko che il sangue di Celeste riaccende. Gli altri si scoprono volume dopo volume.
 
@@ -179,7 +185,8 @@ Legenda:
 
 - Nomi e caratteri della madre, del padre e della nonna; l'amico o l'amica del cuore.
 - Chi era l'antenata della protagonista e chi amò a Lecce.
-- Che fine ha fatto la prima sorella.
+- Che fine ha fatto la prima sorella (proposta: è nel regno degli dèi, oltre Porta San Biagio).
+- Il sacrificio più grande che apre Porta San Biagio.
 - Perché la magia dei portali andò perduta.
 - Chi comanda Yomi (rivelazione per i volumi successivi?).
 - Vero nome e aspetto della yako; nome della ragazza maledetta.
