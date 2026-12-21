@@ -107,7 +107,8 @@ Legenda:
 - In nome del **loro signore** accettano di **rinchiudere una parte della propria anima nei talismani**.
 - Lo fanno perché le **yako** sono **tra le poche creature di Yomi capaci di praticare la magia**: con quei talismani possono **eseguire le possessioni**.
 - [proposta] **Il prezzo dei frammenti.** Quando Celeste brucia il frammento nella ragazza maledetta, da qualche parte in Yomi un Oni sente strapparsi una parte di sé. Ogni possessione sventata crea a Celeste un nemico personale: l'Oni del primo talismano può tornare a cercarla in un volume successivo.
-- [proposta] **Solo le yako aprono i portali.** Se in Yomi la magia è rara, sono le yako ad aprire i portali verso la Terra: ogni incursione ha bisogno di una yako. Per questo il signore di Yomi le tiene in gran conto, e per questo la yako della prima incursione è così preziosa e pericolosa.
+- **Non solo le yako.** Le yako sono *tra le poche* creature di Yomi capaci di praticare la magia: ce ne sono altre, alcune più potenti e più in alto nella gerarchia. [deciso]
+- Per popolare la gerarchia di Yomi vedi il dossier `ricerca_creature_yomi.md`.
 - [proposta] **Lealtà e sacrificio.** Che gli Oni accettino di mutilarsi l'anima per il loro signore dice quanto sia temuto o venerato. Un altro indizio su chi comanda Yomi.
 
 ## 5. La protagonista
