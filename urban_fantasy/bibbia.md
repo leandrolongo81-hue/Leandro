@@ -1,13 +1,13 @@
 # Cronache di una Kitsune: bibbia del mondo
 
-Versione di lavoro: 17 dicembre 2026 (quattordicesima versione: le yako esuli).
+Versione di lavoro: 17 dicembre 2026 (quindicesima versione: la yako della prima incursione).
 
 È la quarta idea di romanzo, distinta da **Còrya**, **Progetto Graviton**, **Armonie** e dal racconto romano.
 
 Legenda:
 - **[deciso]**: scelto dall'autore
 - **[deciso, su proposta]**: idea emersa nella discussione e approvata dall'autore
-- **[proposta]**: idea emersa nella discussione, non ancora confermata dall'autore (al momento nessuna)
+- **[proposta]**: idea emersa nella discussione, non ancora confermata dall'autore
 
 ---
 
@@ -89,6 +89,19 @@ Legenda:
 - Sentono il risveglio del sangue nella protagonista e da lì scoprono anche loro **come accedere alla Terra**.
 - [deciso, su proposta] L'incursione e il risveglio sono un unico evento: la yako mascherata si avvicina alla protagonista (una nuova compagna, un vicino, uno sconosciuto gentile), lei è in pericolo e il sangue si accende per difenderla. Compare la prima coda, e nello stesso istante il consiglio lo percepisce. È la scena d'apertura naturale del romanzo.
 
+### La yako della prima incursione [deciso]
+- È **inviata da chi comanda Yomi**. Chi sia, al lettore **non è ancora dato saperlo**.
+- **Sente un potere latente** nel nostro mondo.
+- Usa un **incantesimo** che maschera i suoi tratti di kitsune antropomorfa e la fa sembrare **umana**.
+- Vuole **catturare Celeste**, perché sa che nella sua **eredità genetica** è conservata la **posizione dei portali** verso il regno delle Zenko.
+- Per **attirare la sua attenzione** maledice **un'altra ragazza** con un **talismano con la testa da Oni**. La ragazza muta in un **misto tra umana e Oni**, posseduta da un Oni o da un frammento della sua anima.
+- [proposta] **La trappola provoca il risveglio.** La yako sente il potere ma non sa con precisione chi lo porta. La ragazza maledetta è un'esca: il pericolo costringe il sangue latente a manifestarsi e smaschera Celeste. Così il piano della yako causa proprio il risveglio, la prima coda (Celeste protegge qualcuno) e la percezione del consiglio, tutto in un'unica scena.
+- [proposta] **Un frammento d'anima, non un Oni intero.** Spiega la mutazione a metà e lascia una speranza: la ragazza si può salvare, e il fuoco blu di Celeste può bruciare il frammento senza ferirla.
+- [proposta] **Chi è la ragazza maledetta.** Una compagna di scuola con cui Celeste non va d'accordo, una rivale. Proteggere chi non ti piace è un atto di coraggio più forte, e dopo la ragazza può diventare un'alleata inattesa, con qualche ricordo confuso di quella notte.
+- [proposta] **La maschera della yako.** Si presenta come una **nuova compagna di classe** arrivata a fine anno, per cercare da vicino la fonte del potere che sente nella scuola.
+- [proposta] **Il talismano** resta dopo lo scontro, spezzato. Celeste lo tiene, e la nonna riconosce in quella testa da Oni qualcosa che ha già visto nei racconti di famiglia.
+- [proposta] **Chi comanda Yomi** resta un mistero per tutto il primo volume. Il lettore penserà a Izanami, perché è la creatrice di Yomi e la regina dei morti nel mito, ma potrebbe esserci qualcun altro a regnare in suo nome.
+
 ## 5. La protagonista
 
 ### Nome [deciso]
@@ -122,6 +135,8 @@ Legenda:
 - Chi era l'antenata della protagonista e chi amò a Lecce.
 - Che fine ha fatto la prima sorella.
 - Perché la magia dei portali andò perduta.
-- Chi è la yako della prima incursione, sotto quale maschera si presenta, e quale legame ha con la protagonista.
+- Chi comanda Yomi (rivelazione per i volumi successivi?).
+- Nome e aspetto della yako; nome della ragazza maledetta.
+- Come mai gli umani non si accorgono di nulla: l'incursione avviene di notte e senza testimoni, o chi vede trova una spiegazione razionale?
 - Quali luoghi di Lecce ospitano i portali e quali sono i loro "doppi" nel regno delle Zenko.
 - Personaggi di contorno: alleati, mentori, antagonisti.
