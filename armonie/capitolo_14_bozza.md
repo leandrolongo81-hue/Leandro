@@ -230,17 +230,19 @@ Da lontano, sempre più vicina, arrivò la sirena.
 
 I paramedici entrarono in due, con la barella, e subito dietro di loro arrivarono due vigili del fuoco volontari, ancora con il giaccone da intervento. In un attimo la sala d'attesa si riempì di divise, di attrezzature, di voci rapide che si scambiavano numeri e sigle.
 
-Delia alzò gli occhi verso il primo dei paramedici, un uomo sulla quarantina con le spalle larghe e i capelli a spazzola.
+Delia riassunse tutto ai paramedici in poche frasi asciutte, precise, come si parla tra colleghi. Emily consegnò il tracciato del defibrillatore.
+
+Poi Delia alzò gli occhi verso uno dei due vigili del fuoco, un uomo sulla quarantina con le spalle larghe e i capelli a spazzola, che in un altro giorno qualunque Ephram avrebbe potuto incontrare dietro il bancone della ferramenta in piazza.
 
 «Ciao, Mark.»
 
 «Ciao, Delia.»
 
-Nessuna sorpresa, nessuna cerimonia. Il tono di due persone che si erano già incontrate troppe volte in situazioni come quella. Delia gli riassunse tutto in poche frasi asciutte, precise, come si parla tra colleghi. Emily consegnò il tracciato del defibrillatore.
+Nessuna sorpresa, nessuna cerimonia. Il tono di due persone dello stesso paese che si erano già incontrate troppe volte in situazioni come quella.
 
-«Lo lascio a voi» disse Delia alla fine. «Mi raccomando.»
+«Lo lascio a voi» disse Delia. «Mi raccomando.»
 
-Mark si stava già chinando sulla barella. «Come sempre, Delia. Non c'è bisogno di dirlo.»
+Mark stava già aiutando a sollevare la barella. «Come sempre, Delia. Non c'è bisogno di dirlo.»
 
 In meno di cinque minuti Walt era sulla barella, con la maschera dell'ossigeno sul viso e una flebo nel braccio, e lo stavano portando fuori.
 
