@@ -120,33 +120,33 @@ Non erano affari suoi. Lily aveva sedici anni, una sorella che era un medico e u
 
 Bevve un sorso di caffè. Era ancora troppo caldo.
 
----
+Ma il pensiero non se ne andò del tutto.
 
-La campanella della porta suonò di nuovo, e Ephram si girò.
+«Senti, Danny» disse Ephram, con un tono che voleva essere distratto e non lo era per niente. «A quella festa… c'era tanta gente? Della vostra classe, intendo.»
 
-Entrarono due uomini. Il primo era Neil Carter, con il giaccone da lavoro aperto, la polvere di cantiere sui jeans e l'aria di chi ha vinto una discussione lunga e faticosa. Il secondo era un uomo più anziano, sulla sessantina, alto e massiccio, con una barba grigia corta e un cappello di lana calcato sulla fronte. Camminava con passo lento, una mano infilata sotto il giaccone, all'altezza dello sterno.
+Danny lo guardò, sospettoso. Aprì la bocca per rispondere.
 
-«Ephram!» Neil sembrò sorpreso e sollevato insieme. «Che ci fai qui?»
+La campanella della porta suonò con violenza, e la porta sbatté contro il muro.
 
-«Porto caffè.» Ephram indicò il portabicchieri sul tavolino. «Ne ho uno di troppo, se lo vuoi.»
+Neil Carter entrò di corsa, con il giaccone da lavoro aperto e la polvere di cantiere sui jeans. Teneva per il braccio un uomo più anziano, sulla sessantina, alto e massiccio, con una barba grigia corta e un cappello di lana calcato sulla fronte, che camminava piano, una mano premuta sullo sterno. Neil andò dritto alla reception senza guardarsi intorno.
 
-«Lo prendo volentieri.» Neil si voltò verso l'uomo anziano. «Walt, questo è Ephram Brown, il professore di musica. Quello dell'organo. Ephram, Walt Hennessy. Il miglior carpentiere della contea, e il più testardo.»
+«Karen, la dottoressa. È urgente. Non abbiamo appuntamento, ma non sta bene da due giorni e stamattina…»
 
-Walt fece un cenno con la testa. Aveva una stretta di mano ruvida, ma debole. Troppo debole, per un uomo di quella taglia.
+«Te l'ho detto, è il chili di mia moglie» brontolò l'uomo, con un mezzo sorriso che non gli arrivava agli occhi.
 
-«Ho un peso qui» disse Walt, battendosi due dita sul petto, con un mezzo sorriso imbarazzato. «Da due giorni. Neil dice che è il caso di farlo vedere. Io dico che è il chili di mia moglie.»
+Karen era già in piedi, con la cornetta del telefono interno in mano.
 
-«È da due giorni che lo dice» intervenne Neil. «E da due giorni io gli dico che sua moglie cucina benissimo.»
+Ephram riconobbe la voce e lasciò Danny a metà della risposta. Si avvicinò alla reception. «Neil? Tutto a posto?»
 
-Walt rise, ma la risata gli si fermò a metà. Si portò di nuovo la mano al petto, e per un attimo il suo viso si contrasse.
+Neil si voltò, sorpreso di vederlo lì. «Ehi, Ephram. Sì… sì. Sono solo venuto a portare il mio collaboratore per un consiglio medico. Ieri ha finito di…»
 
-Fu un istante. Ephram non ci avrebbe fatto caso, se non avesse visto il colore della sua pelle. Grigiastro. E una goccia di sudore che scendeva dalla tempia, nonostante il freddo che entrava ancora dalla porta.
+Non terminò la frase.
 
-«Karen» disse Neil, voltandosi verso la scrivania, «la dottoressa può…»
+Fu allora che Ephram vide il colore della pelle dell'uomo. Grigiastro. E una goccia di sudore che gli scendeva dalla tempia, nonostante il freddo che entrava ancora dalla porta aperta.
 
-Non finì la frase.
+L'uomo si portò la mano al petto, più forte, con le dita contratte sulla stoffa del giaccone. Il viso si contrasse in una smorfia. Poi le gambe gli cedettero di colpo, senza nessun altro preavviso, e crollò a terra davanti alla reception come un albero tagliato. Il cappello di lana rotolò sul pavimento. Il corpo colpì le assi di legno con un rumore sordo, pesante, che Ephram non avrebbe più dimenticato.
 
-Walt Hennessy fece un passo verso la panca, come per sedersi. Poi le gambe gli cedettero di colpo, senza nessun preavviso, e cadde in avanti come un albero tagliato. Il cappello di lana rotolò sul pavimento. Il corpo colpì le assi di legno con un rumore sordo, pesante, che Ephram non avrebbe più dimenticato.
+«Walt!» gridò Neil.
 
 Per un secondo nessuno si mosse.
 
@@ -176,7 +176,7 @@ Non capì subito che era stata Delia a chiamarlo.
 
 «Ephram, qui.» Lei non alzò lo sguardo e non smise di spingere. «Devo liberare le mani per le piastre. Mettiti in ginocchio. Adesso.»
 
-Lui posò il bicchiere sul pavimento. Non si accorse di averlo rovesciato. Si inginocchiò accanto al corpo di quell'uomo che fino a un minuto prima rideva del chili di sua moglie.
+Lui posò il bicchiere sul pavimento. Non si accorse di averlo rovesciato. Si inginocchiò accanto al corpo di quell'uomo che fino a un minuto prima scherzava sul chili di sua moglie.
 
 «Mani qui» disse Delia. Gli prese le mani e gliele mise, una sopra l'altra, al centro del petto di Walt. Il torace era caldo e immobile sotto i suoi palmi. «Braccia dritte. Spingi forte, più forte di quanto pensi. Cinque centimetri. Non avere paura di fargli male. Conta con me. Uno, due, tre…»
 
@@ -218,7 +218,7 @@ La scacciò. Uno, due, tre, quattro.
 
 Ephram si fermò. Delia aveva di nuovo le dita sul collo di Walt. Gli occhi fissi, le labbra che si muovevano appena, contando.
 
-Poi Walt Hennessy tossì.
+Poi Walt tossì.
 
 Fu un suono rauco, orribile e meraviglioso. Il torace sotto le mani di Ephram si sollevò da solo, una volta, poi un'altra. L'uomo aprì gli occhi, li richiuse, mosse le labbra senza voce.
 
@@ -282,7 +282,7 @@ Lei sollevò un sopracciglio. «Devo chiamare i genitori, lo sai.»
 
 «Lo so.» Ephram sospirò. «Povero Danny.»
 
-Si alzò anche lui. Le gambe, adesso, lo reggevano. Raccolse il portabicchieri dal tavolino, con l'ultimo caffè rimasto, quello che aveva offerto a Neil e che nel caos nessuno aveva toccato, e si avviò verso la porta. Sulla soglia si fermò e si voltò.
+Si alzò anche lui. Le gambe, adesso, lo reggevano. Raccolse il portabicchieri dal tavolino, con l'ultimo caffè rimasto, quello in più, che nel caos nessuno aveva toccato, e si avviò verso la porta. Sulla soglia si fermò e si voltò.
 
 Delia era in fondo al corridoio, davanti al piccolo lavandino. Si lavava le mani con gesti lenti e metodici: il sapone sui palmi, tra le dita, sul dorso, fino ai polsi. Poi l'acqua, a lungo. Erano gli stessi gesti di suo padre. Identici. Ephram li aveva visti centinaia di volte, da ragazzo, senza mai farci caso.
 
@@ -358,7 +358,7 @@ Poi salì sul furgone e partì.
 
 Ephram guidava piano verso la scuola, con il riscaldamento al massimo e la radio spenta.
 
-Sul sedile del passeggero c'era il portabicchieri di cartone, con l'ultimo caffè, quello di Neil, mai toccato e ormai freddo. Il suo era finito sul pavimento dello studio, in una macchia scura sulle vecchie assi della stazione.
+Sul sedile del passeggero c'era il portabicchieri di cartone, con l'ultimo caffè, quello in più, che nessuno aveva bevuto, ormai freddo. Il suo era finito sul pavimento dello studio, in una macchia scura sulle vecchie assi della stazione.
 
 Alle due aveva lezione. Teoria Avanzata, terzo anno. Avrebbe dovuto parlare di armonia, di cadenze e di risoluzioni, a una classe di diciassettenni che probabilmente non lo avrebbero ascoltato. Danny Kowalski sarebbe stato al secondo banco, forse, con la lingua gonfia e i genitori furiosi. E Lily al terzo, a prendere appunti senza alzare lo sguardo.
 
