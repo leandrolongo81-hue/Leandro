@@ -1,6 +1,6 @@
 # Cronache di una Kitsune: bibbia del mondo
 
-Versione di lavoro: 17 dicembre 2026 (quindicesima versione: la yako della prima incursione).
+Versione di lavoro: 17 dicembre 2026 (sedicesima versione: gli Oni e i talismani).
 
 È la quarta idea di romanzo, distinta da **Còrya**, **Progetto Graviton**, **Armonie** e dal racconto romano.
 
@@ -95,12 +95,20 @@ Legenda:
 - Usa un **incantesimo** che maschera i suoi tratti di kitsune antropomorfa e la fa sembrare **umana**.
 - Vuole **catturare Celeste**, perché sa che nella sua **eredità genetica** è conservata la **posizione dei portali** verso il regno delle Zenko.
 - Per **attirare la sua attenzione** maledice **un'altra ragazza** con un **talismano con la testa da Oni**. La ragazza muta in un **misto tra umana e Oni**, posseduta da un Oni o da un frammento della sua anima.
-- [proposta] **La trappola provoca il risveglio.** La yako sente il potere ma non sa con precisione chi lo porta. La ragazza maledetta è un'esca: il pericolo costringe il sangue latente a manifestarsi e smaschera Celeste. Così il piano della yako causa proprio il risveglio, la prima coda (Celeste protegge qualcuno) e la percezione del consiglio, tutto in un'unica scena.
-- [proposta] **Un frammento d'anima, non un Oni intero.** Spiega la mutazione a metà e lascia una speranza: la ragazza si può salvare, e il fuoco blu di Celeste può bruciare il frammento senza ferirla.
-- [proposta] **Chi è la ragazza maledetta.** Una compagna di scuola con cui Celeste non va d'accordo, una rivale. Proteggere chi non ti piace è un atto di coraggio più forte, e dopo la ragazza può diventare un'alleata inattesa, con qualche ricordo confuso di quella notte.
-- [proposta] **La maschera della yako.** Si presenta come una **nuova compagna di classe** arrivata a fine anno, per cercare da vicino la fonte del potere che sente nella scuola.
-- [proposta] **Il talismano** resta dopo lo scontro, spezzato. Celeste lo tiene, e la nonna riconosce in quella testa da Oni qualcosa che ha già visto nei racconti di famiglia.
-- [proposta] **Chi comanda Yomi** resta un mistero per tutto il primo volume. Il lettore penserà a Izanami, perché è la creatrice di Yomi e la regina dei morti nel mito, ma potrebbe esserci qualcun altro a regnare in suo nome.
+- [deciso, su proposta] **La trappola provoca il risveglio.** La yako sente il potere ma non sa con precisione chi lo porta. La ragazza maledetta è un'esca: il pericolo costringe il sangue latente a manifestarsi e smaschera Celeste. Così il piano della yako causa proprio il risveglio, la prima coda (Celeste protegge qualcuno) e la percezione del consiglio, tutto in un'unica scena.
+- [deciso, su proposta] **Un frammento d'anima, non un Oni intero.** Spiega la mutazione a metà e lascia una speranza: la ragazza si può salvare, e il fuoco blu di Celeste può bruciare il frammento senza ferirla.
+- [deciso, su proposta] **Chi è la ragazza maledetta.** Una compagna di scuola con cui Celeste non va d'accordo, una rivale. Proteggere chi non ti piace è un atto di coraggio più forte, e dopo la ragazza può diventare un'alleata inattesa, con qualche ricordo confuso di quella notte.
+- [deciso, su proposta] **La maschera della yako.** Si presenta come una **nuova compagna di classe** arrivata a fine anno, per cercare da vicino la fonte del potere che sente nella scuola.
+- [deciso, su proposta] **Il talismano** resta dopo lo scontro, spezzato. Celeste lo tiene, e la nonna riconosce in quella testa da Oni qualcosa che ha già visto nei racconti di famiglia.
+- [deciso, su proposta] **Chi comanda Yomi** resta un mistero per tutto il primo volume. Il lettore penserà a Izanami, perché è la creatrice di Yomi e la regina dei morti nel mito, ma potrebbe esserci qualcun altro a regnare in suo nome.
+
+### Gli Oni e i talismani [deciso]
+- Gli **Oni** di Yomi sono creature **senzienti e intelligenti**, non semplici bestie.
+- In nome del **loro signore** accettano di **rinchiudere una parte della propria anima nei talismani**.
+- Lo fanno perché le **yako** sono **tra le poche creature di Yomi capaci di praticare la magia**: con quei talismani possono **eseguire le possessioni**.
+- [proposta] **Il prezzo dei frammenti.** Quando Celeste brucia il frammento nella ragazza maledetta, da qualche parte in Yomi un Oni sente strapparsi una parte di sé. Ogni possessione sventata crea a Celeste un nemico personale: l'Oni del primo talismano può tornare a cercarla in un volume successivo.
+- [proposta] **Solo le yako aprono i portali.** Se in Yomi la magia è rara, sono le yako ad aprire i portali verso la Terra: ogni incursione ha bisogno di una yako. Per questo il signore di Yomi le tiene in gran conto, e per questo la yako della prima incursione è così preziosa e pericolosa.
+- [proposta] **Lealtà e sacrificio.** Che gli Oni accettino di mutilarsi l'anima per il loro signore dice quanto sia temuto o venerato. Un altro indizio su chi comanda Yomi.
 
 ## 5. La protagonista
 
