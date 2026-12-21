@@ -1,6 +1,6 @@
 # Cronache di una Kitsune: bibbia del mondo
 
-Versione di lavoro: 17 dicembre 2026 (sedicesima versione: gli Oni e i talismani).
+Versione di lavoro: 17 dicembre 2026 (diciassettesima versione: gerarchia di Yomi, Yomotsu, pesche).
 
 È la quarta idea di romanzo, distinta da **Còrya**, **Progetto Graviton**, **Armonie** e dal racconto romano.
 
@@ -108,7 +108,22 @@ Legenda:
 - Lo fanno perché le **yako** sono **tra le poche creature di Yomi capaci di praticare la magia**: con quei talismani possono **eseguire le possessioni**.
 - [proposta] **Il prezzo dei frammenti.** Quando Celeste brucia il frammento nella ragazza maledetta, da qualche parte in Yomi un Oni sente strapparsi una parte di sé. Ogni possessione sventata crea a Celeste un nemico personale: l'Oni del primo talismano può tornare a cercarla in un volume successivo.
 - **Non solo le yako.** Le yako sono *tra le poche* creature di Yomi capaci di praticare la magia: ce ne sono altre, alcune più potenti e più in alto nella gerarchia. [deciso]
-- Per popolare la gerarchia di Yomi vedi il dossier `ricerca_creature_yomi.md`.
+- Per le creature vedi il dossier `ricerca_creature_yomi.md`.
+
+### La gerarchia di Yomi [deciso]
+- La gerarchia completa proposta nel dossier diventa la **struttura politica di Yomi**. Le creature si **distribuiscono in tutta la saga**, non tutte nel primo volume.
+- Dall'alto verso il basso: il **signore di Yomi** (nascosto); le **otto divinità del tuono**; le **maghe** (Hannya, Jorōgumo, nekomata); le **yako**; i **Tengu**; gli **Oni**, guidati da **Shuten-dōji**; le **Yomotsu-shikome**; gli **spiriti dei morti** (onryō, gaki, gashadokuro).
+- [proposta] **Nove gradini, nove code.** Con il signore in cima i livelli sono otto più uno, come le code. Ogni volume, cioè ogni coda, porta Celeste a scontrarsi con un livello più alto; la nona coda la mette davanti al signore di Yomi. L'ordine si può adattare alla trama: il primo volume ha già yako e Oni.
+
+### Gli Yomotsu [deciso]
+- I portali si chiamano **Yomotsu**, dallo *Yomotsu Hirasaka*, il "pendio di Yomi" del mito.
+- [proposta] In giapponese *yomotsu* vuol dire "di Yomi". Il nome starebbe quindi bene ai soli portali che vengono da Yomi. I portali verso il regno delle Zenko potrebbero chiamarsi **Torii**, come i portali rossi dei santuari di Inari (a Fushimi Inari, a Kyoto, ce ne sono migliaia): i portali di Inari per il regno di Inari.
+
+### Le pesche [deciso: spunto da sviluppare]
+- Nel mito Izanagi respinge gli inseguitori di Yomi lanciando tre **pesche**.
+- [proposta] Nel folklore giapponese la pesca è nemica degli Oni anche in **Momotarō**, il bambino nato da una pesca che sconfigge gli Oni, una delle fiabe più famose del Giappone. In Cina il legno di pesco scaccia gli spiriti.
+- [proposta] Nella famiglia Pellegrino la pesca è una **superstizione tramandata** dall'antenata: un pesco nel giardino della nonna, noccioli di pesca sui davanzali "contro il malocchio". Nessuno sa più perché. Nel romanzo si scopre che funziona davvero contro le creature di Yomi.
+- [proposta] **Il limite:** la pesca respinge, non uccide. Protegge una casa o fa fuggire un Oni, ma non basta contro una yako o i livelli più alti. Celeste non può affidarsi solo a quella.
 - [proposta] **Lealtà e sacrificio.** Che gli Oni accettino di mutilarsi l'anima per il loro signore dice quanto sia temuto o venerato. Un altro indizio su chi comanda Yomi.
 
 ## 5. La protagonista
