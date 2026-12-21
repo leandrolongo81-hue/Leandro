@@ -196,12 +196,12 @@ Legenda:
 
 - Nomi e caratteri della madre, del padre e della nonna; l'amico o l'amica del cuore.
 - Chi era l'antenata della protagonista e chi amò a Lecce.
-- Che fine ha fatto la prima sorella (proposta: è nel regno degli dèi, oltre Porta San Biagio).
 - Il sacrificio più grande che apre Porta San Biagio.
 - Che cosa ripara il Creatore, in concreto.
 - Perché la magia dei portali andò perduta.
-- Chi comanda Yomi (rivelazione per i volumi successivi?).
+- Chi comanda Yomi, e in quale libro si rivela.
 - Vero nome e aspetto della yako; nome della ragazza maledetta.
 - Come mai gli umani non si accorgono di nulla: l'incursione avviene di notte e senza testimoni, o chi vede trova una spiegazione razionale?
-- Quali luoghi di Lecce ospitano i portali e quali sono i loro "doppi" nel regno delle Zenko.
+- Come sono i "doppi" dei luoghi di Lecce nel regno delle Zenko.
 - Personaggi di contorno: alleati, mentori, antagonisti.
+- La trama dei nove libri, mese per mese, a partire dal primo (settembre).
