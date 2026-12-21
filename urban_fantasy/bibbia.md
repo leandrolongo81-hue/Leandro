@@ -1,6 +1,6 @@
 # Cronache di una Kitsune: bibbia del mondo
 
-Versione di lavoro: 17 dicembre 2026 (diciassettesima versione: gerarchia di Yomi, Yomotsu, pesche).
+Versione di lavoro: 17 dicembre 2026 (diciottesima versione: Livia Esposito).
 
 È la quarta idea di romanzo, distinta da **Còrya**, **Progetto Graviton**, **Armonie** e dal racconto romano.
 
@@ -99,6 +99,10 @@ Legenda:
 - [deciso, su proposta] **Un frammento d'anima, non un Oni intero.** Spiega la mutazione a metà e lascia una speranza: la ragazza si può salvare, e il fuoco blu di Celeste può bruciare il frammento senza ferirla.
 - [deciso, su proposta] **Chi è la ragazza maledetta.** Una compagna di scuola con cui Celeste non va d'accordo, una rivale. Proteggere chi non ti piace è un atto di coraggio più forte, e dopo la ragazza può diventare un'alleata inattesa, con qualche ricordo confuso di quella notte.
 - [deciso, su proposta] **La maschera della yako.** Si presenta come una **nuova compagna di classe** arrivata a fine anno, per cercare da vicino la fonte del potere che sente nella scuola.
+- **Il nome della maschera umana** è **Livia Esposito**. [deciso] Il vero nome della yako per ora non conta: arriverà allo smascheramento o più avanti nella saga.
+  - *Livia*: secondo un'etimologia tradizionale viene dal latino *livor*, "livido", ma anche "invidia, rancore". È il peccato da cui nasce Yomi.
+  - *Esposito*: cognome comunissimo, soprattutto a Napoli, dato in origine ai trovatelli, i bambini "esposti". Richiama le yako come esuli.
+  - [proposta] Copertura: una ragazza appena trasferita da Napoli a fine anno per il lavoro di un genitore.
 - [deciso, su proposta] **Il talismano** resta dopo lo scontro, spezzato. Celeste lo tiene, e la nonna riconosce in quella testa da Oni qualcosa che ha già visto nei racconti di famiglia.
 - [deciso, su proposta] **Chi comanda Yomi** resta un mistero per tutto il primo volume. Il lettore penserà a Izanami, perché è la creatrice di Yomi e la regina dei morti nel mito, ma potrebbe esserci qualcun altro a regnare in suo nome.
 
@@ -160,7 +164,7 @@ Legenda:
 - Che fine ha fatto la prima sorella.
 - Perché la magia dei portali andò perduta.
 - Chi comanda Yomi (rivelazione per i volumi successivi?).
-- Nome e aspetto della yako; nome della ragazza maledetta.
+- Vero nome e aspetto della yako; nome della ragazza maledetta.
 - Come mai gli umani non si accorgono di nulla: l'incursione avviene di notte e senza testimoni, o chi vede trova una spiegazione razionale?
 - Quali luoghi di Lecce ospitano i portali e quali sono i loro "doppi" nel regno delle Zenko.
 - Personaggi di contorno: alleati, mentori, antagonisti.
