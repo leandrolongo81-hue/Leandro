@@ -1,6 +1,6 @@
 # Cronache di una Kitsune: bibbia del mondo
 
-Versione di lavoro: 17 dicembre 2026 (ventiduesima versione: Porta San Biagio).
+Versione di lavoro: 17 dicembre 2026 (ventitreesima versione: il Creatore).
 
 È la quarta idea di romanzo, distinta da **Còrya**, **Progetto Graviton**, **Armonie** e dal racconto romano.
 
@@ -141,9 +141,12 @@ Legenda:
   - **Porta San Biagio** [deciso]: è l'**ultimo mistero dell'ultimo libro**. È la porta verso qualcosa che nessuno conosce: il **sacro regno degli dèi**.
     - Nel mondo esistono **pochissimi** portali come questo.
     - Si aprono solo con una **magia più antica del mondo**, che richiede **il sacrificio più grande**.
-    - [proposta] **Izanagi è lì.** La prima sorella non è scomparsa: è tornata nel regno degli dèi e si è chiusa la porta alle spalle. È il motivo per cui non ha mai protetto la Terra, e la risposta alla domanda "che fine ha fatto la prima sorella".
-    - [proposta] **Prepararla fin dal primo volume.** Porta San Biagio compare già nel primo libro come un dettaglio silenzioso: la nonna allunga la strada pur di non passarci sotto, o le mani di Celeste lì diventano più fredde che altrove. Nessuno ci fa caso fino all'ultimo libro.
-    - [proposta] **Il sacrificio più grande** va deciso più avanti, ma deve toccare Celeste da vicino. Per esempio: rinunciare a tutte e nove le code e restare solo umana, cioè perdere la metà di sé che ha imparato ad accettare per tutta la saga. Oppure qualcosa di ancora più caro.
+    - [deciso, su proposta] **Izanagi è lì.** La prima sorella non è scomparsa: è tornata nel regno degli dèi e si è chiusa la porta alle spalle. È il motivo per cui non ha mai protetto la Terra, e la risposta alla domanda "che fine ha fatto la prima sorella".
+    - [deciso, su proposta] **Prepararla fin dal primo volume.** Porta San Biagio compare già nel primo libro come un dettaglio silenzioso: la nonna allunga la strada pur di non passarci sotto, o le mani di Celeste lì diventano più fredde che altrove. Nessuno ci fa caso fino all'ultimo libro.
+    - [deciso, su proposta] **Il sacrificio più grande** va deciso più avanti, ma deve toccare Celeste da vicino. Per esempio: rinunciare a tutte e nove le code e restare solo umana, cioè perdere la metà di sé che ha imparato ad accettare per tutta la saga. Oppure qualcosa di ancora più caro.
+    - **Il Creatore** [deciso]: sopra le tre sorelle c'è un **creatore**, che **non interviene mai** a riparare i danni delle sorelle. Il sacrificio più grande potrebbe spingerlo, per la prima e unica volta, a farlo.
+    - [proposta] **Per evitare il "deus ex machina"** serve una regola posta presto: nei miti delle Zenko il Creatore è "colui che non interviene mai", tranne davanti a un sacrificio dato liberamente, l'unica cosa a cui la magia più antica del mondo non può non rispondere. Il lettore conosce la regola da volumi prima: quando accade, non è un miracolo regalato ma una conseguenza.
+    - [proposta] **Ripara i mondi, non Celeste.** Il Creatore sana i danni delle sorelle, per esempio l'invidia che corrompe Yomi, la frattura tra i regni, le yako. Il sacrificio di Celeste però resta: lei non riavrà le sue code. Il finale è insieme una vittoria e una perdita.
 - **Un luogo dove i mondi si toccano:** il **Museo Faggiano**, la casa in cui un proprietario, scavando per riparare una fogna, scoprì strati di storia uno sotto l'altro, dai Messapi ai Templari. Potrebbe essere il punto in cui tutti e tre i regni sono più vicini.
 - **Per il primo volume** bastano due portali: lo **Yomotsu dell'anfiteatro**, da cui arriva la minaccia, e il **Torii di Santa Croce**, la strada verso le Zenko che il sangue di Celeste riaccende. Gli altri si scoprono volume dopo volume.
 
@@ -187,6 +190,7 @@ Legenda:
 - Chi era l'antenata della protagonista e chi amò a Lecce.
 - Che fine ha fatto la prima sorella (proposta: è nel regno degli dèi, oltre Porta San Biagio).
 - Il sacrificio più grande che apre Porta San Biagio.
+- Che cosa ripara il Creatore, in concreto.
 - Perché la magia dei portali andò perduta.
 - Chi comanda Yomi (rivelazione per i volumi successivi?).
 - Vero nome e aspetto della yako; nome della ragazza maledetta.
