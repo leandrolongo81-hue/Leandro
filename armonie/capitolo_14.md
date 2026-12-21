@@ -1,4 +1,4 @@
-# Capitolo 14: Mani
+# Capitolo 14: Un martedì qualunque
 
 Il martedì Ephram aveva lezione solo nel pomeriggio, e per la prima volta da quando era tornato a Everwood non sapeva cosa farsene della mattina.
 

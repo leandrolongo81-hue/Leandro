@@ -1,4 +1,4 @@
-# Capitolo 14: Mani
+# Capitolo 14: Un martedì qualunque
 
 *(bozza)*
 

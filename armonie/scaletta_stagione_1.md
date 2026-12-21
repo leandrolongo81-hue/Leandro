@@ -24,7 +24,7 @@ Capitoli già scritti: 1–10 pubblicati; 11 «Le cose non dette» pronto (vener
 - 👧 A cena Ephram prova a sondare Lily sui suoi «amici», e lei lo smonta con sarcasmo.
 - 📱 Un piccolo tocco: Ephram guarda Jeremy e pensa a quanti anni ha Owen.
 
-### Cap. 14: Mani (martedì, lo studio di Delia)
+### Cap. 14: Un martedì qualunque (lo studio di Delia)
 - 🏠 Ephram, libero la mattina, porta i caffè dell'Everbrew allo studio. In sala d'attesa c'è Danny Kowalski, suo studente del terzo anno, con un piercing alla lingua infetto fatto a una festa; Ephram promette di non dire niente a scuola e pensa a Lily, poi scaccia il pensiero.
 - 🏠 Walt Hennessy, carpentiere della squadra di Neil, ha un arresto cardiaco in sala d'attesa. Delia fa fare le compressioni a Ephram («Mani qui. Conta con me»), Emily usa il defibrillatore. Walt si salva.
 - 🏠 Il ricordo: il parto di Nina nel diner, distesa su una panca (serie, 1x03 «Friendly Fire»), i lacci delle scarpe, la frusta e la bacinella, «E la frusta?» (solo le battute della serie). Delia si lava le mani con i gesti di Andy: «Sei identica a lui.» «Devo prenderlo come un complimento?» «Non lo so ancora.»
