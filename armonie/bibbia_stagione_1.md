@@ -134,6 +134,7 @@ Jeremy sparisce. Ephram intuisce dove è andato: il **teatro del concorso**. Lì
   - Tra casa (o l'Everbrew) e il centro ci si sposta **in macchina**: Ephram con la station wagon, Delia con la sua utilitaria. A piedi solo dentro il centro o dentro il quartiere.
   - Non fissare comunque direzioni cardinali («lato est» e simili).
 - **La prima settimana:** domenica sera l'arrivo, lunedì il primo giorno di scuola, mercoledì il giorno libero, venerdì il consiglio (vedi la cronologia in `personaggi_e_legami.md`).
+- **Lo studio di Delia:** Karen è la segretaria, Emily l'infermiera professionale. La «faccenda» tra Delia ed Emily (cap. 7) è una cosa interna di lavoro, non una trama: non svilupparla. Nel cap. 14 Ephram se ne chiede il motivo; se servisse, basta una riga in un capitolo futuro per chiuderla (per esempio, turni o assicurazioni).
 - **Prima di consegnare ogni capitolo nuovo** va fatto un controllo di coerenza con i capitoli 1–11.
 
 ## 13. Da decidere

@@ -26,7 +26,7 @@ Scheda ricavata dalla rilettura dei capitoli pubblicati. Il riferimento tra pare
 - Ha in casa con sé Lily. È il collante della famiglia: «Non perdo mai una cena in famiglia» (cap. 3), ma il lavoro comincia a risucchiarla, come succedeva al padre.
 - Crede in Ephram più di quanto ci creda lui: «Mio fratello ha bisogno di riacquistare la sua stabilità» (cap. 3); «solo tu hai la capacità di farle capire che… è nostra sorella» (cap. 9).
 - Occhi verdi (cap. 1), chioma bionda (cap. 2).
-- In studio ha una «faccenda» in sospeso con Emily (cap. 7).
+- In studio ha una «faccenda» con Emily (cap. 7): solo una questione interna di lavoro, da non sviluppare.
 
 ### Lily Brown
 - 16 anni, figlia di Andy e Nina. Frequenta il terzo anno, sezione H (capp. 1, 4).
@@ -102,7 +102,8 @@ Scheda ricavata dalla rilettura dei capitoli pubblicati. Il riferimento tra pare
 - **Wendell Mackie:** vecchio amico di Ephram, oggi sceriffo. È burlone e ama le entrate a sorpresa. Sua sorella è la preside del liceo (cap. 5), ed è stato lui a portare Ephram dai Carter (cap. 6). Scherza sulla nuova sinagoga: «Non hai più scuse per saltare le funzioni» (cap. 6). Al consiglio è in uniforme con due agenti.
 - **Caroline Turner:** sindaca, 49 anni a dicembre, anche se ne dimostra molti meno. Informale («mi chiami Caroline»), pragmatica, ha letto di Ephram sul giornale locale. Durante l'incontro guarda soprattutto Ephram, e lui la trova «quasi magnetica» (cap. 9). Possibile interesse.
 - **Karen:** segretaria dello studio di Delia, giovane e solare. Suo fratello parlava del «newyorkese strano» (cap. 7).
-- **Emily:** sulla quarantina, con qualche filo d'argento nei capelli. Lavora nello studio con Delia, brusca e sempre di corsa. Ha una «faccenda» in sospeso con Delia (cap. 7).
+- **Emily:** sulla quarantina, con qualche filo d'argento nei capelli. **Infermiera professionale** dello studio, brusca e sempre di corsa; nell'emergenza del cap. 14 è glaciale e infallibile (defibrillatore). La «faccenda» con Delia (cap. 7) è solo una questione interna allo studio, una frase per rendere credibile la scena: **non va sviluppata**.
+- **Karen:** la segretaria dello studio, solare e chiacchierona (capp. 7, 14).
 - **Al consiglio (cap. 10):** Martha Klein (ex bibliotecaria), Mr. Rothman (ferramenta), Mrs. Talbot (la sciarpa), Harriet, Mr. Wheeler (i parcheggi), la moglie del meccanico.
 - **Il poliziotto di ronda** che ferma Ephram (cap. 5).
 - **Il parroco di St. Mary e il Rabbino:** un tempo cristiani ed ebrei condividevano lo stesso edificio. Oggi c'è una sinagoga nuova dietro la biblioteca (capp. 6, 10).
