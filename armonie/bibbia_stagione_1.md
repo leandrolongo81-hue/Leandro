@@ -88,6 +88,16 @@ Jeremy sparisce. Ephram intuisce dove è andato: il **teatro del concorso**. Lì
 - **Owen** in fondo alla chiesa. Apre domande, non dà risposte: è il ponte verso la seconda stagione.
 - **Gancio possibile:** Owen ha visto suo padre suonare con un altro ragazzo, con un legame che lui non ha mai avuto con il padre. Orgoglio, gelosia, o tutte e due.
 
+## 9-bis. L'organo e Frank Kovač
+- **Chi fa cosa.** Neil: la struttura (impalcature, muratura, legno), come volontario. Ephram: la **direzione musicale**, non il restauro: è un pianista e un insegnante, conosce l'organo da musicista ma non sa ripararlo né suonarne bene la pedaliera. Il restauro vero (mantici, somiere, valvole, canne da raddrizzare e accordare) è il lavoro di un **organaro**.
+- **Perché l'organo è muto:** i mantici sono crepati e l'aria non arriva alle canne. Le canne però ci sono quasi tutte, e battute con le nocche suonano ancora (cap. 15).
+- **Frank Kovač,** l'organaro. Sulla settantina, di famiglia slovena di Leadville (terza generazione), mani enormi, voce bassa, burbero. Diffida dell'elettronica.
+  - Ephram lo ha conosciuto **quando viveva a Leadville**, da giovane insegnante, mentre Frank restaurava qualcosa in una vecchia chiesa del posto (chiesa generica, mai una reale). Sono diventati amici, come con Harold: un uomo più vecchio che lo ha visto negli anni in cui è andato in pezzi.
+  - **Segreto per il secondo arco:** è a Leadville, in quegli stessi anni, che Ephram ha conosciuto la donna che è diventata sua moglie, e Frank c'era. Ha visto nascere quella storia (e forse Owen piccolo). **In questa stagione non lo dice:** al massimo un'occhiata, un silenzio, una domanda su Owen che Ephram chiude subito. Il lettore lo capirà rileggendo.
+  - È Ephram a portarlo nel progetto («Conosco una persona»): il suo contributo concreto.
+- **Perché serve l'elettro-organo:** Frank dice chiaro che per far suonare l'organo per intero servono mesi. Il concerto si fa quindi con l'organo restaurato in parte più le canne sane registrate una per una da Jeremy. L'elettro-organo non è una trovata: è l'unica soluzione, e unisce il vecchio e il nuovo. All'inizio Frank e Jeremy si scontrano, poi Frank se ne innamora.
+- **Tempi:** nel cap. 15 Frank si sente solo al telefono («Ephram Brown. Pensavo fossi sparito dalla faccia della terra»). Arriva di persona nel cap. 17.
+
 ---
 
 ## 10. Motivi ricorrenti
@@ -132,6 +142,8 @@ Jeremy sparisce. Ephram intuisce dove è andato: il **teatro del concorso**. Lì
 - Il **nome dell'ex moglie** di Ephram, e se nominarla in questa stagione.
 - **Quando** si tiene il concerto: a Natale, magari un concerto per Natale e Hanukkah, che riprende il discorso di Ephram al consiglio sulla chiesa condivisa, oppure in primavera.
 - **Come Owen viene a sapere del concerto,** e chi gliel'ha detto (domanda per la seconda stagione).
-- **Il preside:** il «Dottor Davies» del cap. 2 o la sorella di Wendell? Da chiarire in un capitolo nuovo.
+- **La preside:** deciso nel cap. 14: è la sorella di Wendell (cap. 5). Nel cap. 2 va corretto «il Dottor Davies» in «la Dottoressa Davies».
 - **Il nome del concerto.**
+- **Il nome del parroco** di St. Mary (finora solo «il parroco»).
+- **La chiesa di Leadville** dove Ephram ha conosciuto Frank, e se conterà nel secondo arco (per esempio, è lì che ha conosciuto la moglie).
 - **Cap. 11:** la correzione del pianoforte verticale «addossato alla parete».

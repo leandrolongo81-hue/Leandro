@@ -31,11 +31,12 @@ Capitoli già scritti: 1–10 pubblicati; 11 «Le cose non dette» pronto (vener
 - 🎹 Fuori, Neil: Walt ha finito le impalcature a St. Mary. «Domani si lavora in chiesa.» «Ma ho lezione.» «No che non ce l'hai. Sei di riposo.» Scambio di favori con la preside, sorella di Wendell.
 - Chiusura a metà giornata: Ephram guida verso la scuola, scosso.
 
-### Cap. 15: l'organo (il cantiere a St. Mary)
-- 🎹 Ephram e Neil visitano l'organo tra le impalcature. Il parroco, i tubi muti, la polvere. Ephram da ragazzo passava lì davanti (cap. 10).
-- 🎹 Neil porta Jeremy «per dare una mano». Davanti all'organo Jeremy è curioso: non è un pianoforte. Ephram ha un'idea: campionare le canne una per una. Nasce l'**elettro-organo**.
-- 👧 Lily messa alle strette da Ephram: «Ma chi lo conosce quel tipo strano? L'ho visto entrare in casa una volta mentre ero all'Everbrew.» E poi: «Appunto, lo vedo in giro, mica ci parlo!»
-- 🏠 Breve: Delia ed Emily, la «faccenda» allo studio, come trama secondaria leggera (facoltativa).
+### Cap. 15: l'organo (mercoledì, il primo giorno a St. Mary)
+- 🎹 Mattina. Ephram è «di riposo»; Neil lo aspetta sul sagrato con i caffè («Ieri ne hai portati cinque»). Walt è stabile. Il parroco. Ricordo della chiesa condivisa da cristiani ed ebrei (cap. 10). Ephram sale sulle impalcature di Walt.
+- 🎹 **Prima valutazione da musicista:** l'organo è muto perché i mantici sono crepati; le canne ci sono quasi tutte. Ephram capisce che serve un organaro vero: «Conosco una persona.»
+- 🎹 Pomeriggio, dopo la scuola: arriva Jeremy (il supplente delle nove: «un documentario sui Beatles, un'ora intera»). Davanti alla consolle si irrigidisce, come davanti al giradischi, e va verso le canne. Picchietta una canna smontata, ne esce una nota; registra con il telefono. Nasce, abbozzata, l'idea dell'**elettro-organo**. Jeremy, di sfuggita: «Giovedì. Dopo la scuola. Porto il registratore.»
+- 👧 Lily messa alle strette da Ephram (in macchina, tornando a casa): «Ma chi lo conosce quel tipo strano? L'ho visto entrare in casa una volta mentre ero all'Everbrew.» E poi: «Appunto, lo vedo in giro, mica ci parlo!» Frecciata su Danny Kowalski: Ephram mantiene la promessa.
+- 📞 La sera, telefonata a **Frank Kovač** a Leadville: «Ephram Brown. Pensavo fossi sparito dalla faccia della terra.» Una pausa in cui nessuno dei due dice quello che pensa.
 
 ### Cap. 16: l'Everbrew (il caffè promesso)
 - 🎹 Neil mantiene la promessa del caffè e parla di sé: la sua infanzia a Everwood, il padre che andava in municipio, il lavoro, la fatica di crescere un figlio da solo. Quando Ephram chiede della madre di Jeremy, Neil si chiude: «Non è qui. È una storia lunga.» Cambia discorso. **Nessun dettaglio**: Denver, il concorso e la partenza restano tutti per la scena al teatro.
@@ -43,6 +44,7 @@ Capitoli già scritti: 1–10 pubblicati; 11 «Le cose non dette» pronto (vener
 - 👧 Nello stesso locale Ephram vede Lily seduta con un ragazzo, e non è Jeremy. **La falsa pista crolla.** Al suo posto nasce la gelosia vera. Ephram, tra sé o a Delia: «Era meglio se avesse avuto un segreto con Jeremy.»
 
 ### Cap. 17: le canne d'organo (le serate in chiesa)
+- 🎹 **Arriva Frank Kovač** da Leadville con il suo furgone: restaurare tutto richiede mesi, quindi l'elettro-organo diventa il progetto vero. Frank diffida dell'elettronica e si scontra con Jeremy, poi se ne innamora. Al massimo un'occhiata o una domanda su Owen, che Ephram chiude subito.
 - 🎹 Le sere in chiesa a campionare le canne. Jeremy, per la prima volta, ride. Il rapporto diventa complicità. Jeremy parla di sfuggita del pianoforte («non è per me»), e ancora una volta se ne va.
 - 🏠 Ephram toglie il telo al pianoforte verticale e lo fa accordare: una tappa della rinascita, perché si sente di nuovo a casa.
 - 📱 Una telefonata breve e impacciata con Owen, o un messaggio a cui Owen risponde con un monosillabo.
