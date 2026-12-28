@@ -28,7 +28,7 @@ Il **prologo**, il registro vocale di **Nill Aldren**, marinaio della Helios Del
 
 ### Tono e genere
 Dal 27/12/2026 il romanzo è un **mix di space opera e fantascienza hard**. L'ossatura della storia non cambia; cambia il modo di raccontarla.
-1. **La scienza è colore, non lezione.** Le idee hard restano, perché rendono il mondo unico (i Sintyr che pensano al freddo, la nave fatta di stazioni morte), ma si mostrano in una riga, dentro l'azione. Niente conti in pagina, niente paragrafi di spiegazione.
+1. **La scienza è colore, non lezione.** Le idee hard restano, perché rendono il mondo unico (la Voyager nel cuore della stazione, la nave fatta di stazioni morte), ma si mostrano in una riga, dentro l'azione. Niente conti in pagina, niente paragrafi di spiegazione.
 2. **Ogni capitolo ha un conflitto e un gancio**: qualcosa deve succedere, e l'ultima pagina spinge alla successiva. Serve anche alla pubblicazione a capitoli.
 3. **Tre motori che si alternano:** l'azione (pericoli, fughe, scontri), l'intrigo (fazioni, tradimenti, segreti), le emozioni (legami, perdite, scelte difficili).
 4. **Scala grande:** mondi, flotte, civiltà, tempi lunghi.
@@ -39,6 +39,19 @@ Dal 27/12/2026 il romanzo è un **mix di space opera e fantascienza hard**. L'os
 - **Parte 2:** il viaggio della Helios Prime è un'avventura di esplorazione: i Velari, la ricerca della città nave, la bolla.
 - **Parte 3:** il ritorno su un Corya cambiato e la guerra contro l'entità, fino al sacrificio finale.
 - **Cornice:** l'epoca di Nill, con le dispute tra i mondi della Federazione, dà il sapore politico.
+
+### Nessuna temperatura in pagina (decisione del 28/12/2026)
+- Nel racconto non compare **nessun riferimento alla temperatura** come meccanica: niente "calore concesso", niente pensiero lento al freddo, niente costi del calore, niente gradi Kelvin nelle intestazioni.
+- I Sintyr si raccontano come **esseri viventi**, con pensieri, gesti ed emozioni, senza spiegare come funzionano. L'unica regola fisica che compare in pagina: **non hanno bisogno d'aria**.
+- Il clima normale dei mondi (pioggia, inverno, ghiaccio) resta: è paesaggio, non tema.
+
+### Silenzio e luce, gli elementi centrali
+Il romanzo va **dal silenzio alla luce**.
+- **Il silenzio è l'origine e la memoria.** La Maior non ha aria, quindi non ha suono: i Padri vengono da un mondo di silenzio. I Sintyr sono pazienti, custodi di un Archivio muto. Sulla targa di Trankyl: *«Ai Padri che vennero dal silenzio»*. Talos chiude il prologo: *«Tutto parte dal silenzio.»*
+- **Il silenzio è anche il pericolo.** Nei frammenti: *"... ciò che ascolta ..."*. Nel silenzio qualcosa ascolta: l'entità è ciò che vive nel silenzio, e il lettore lo capirà solo dopo.
+- **La luce è il destino e la rinascita.** Il Sole ridotto a un punto; le purificazioni (il mondo che *"si riempì di luce"*); le Terre Vuote, dove *"cadde la prima luce"*; la città nave e i Ky'lar; il sottotitolo, *Cronache della luce lontana*.
+- **La chiusura del cerchio:** nell'epilogo una voce che viene dalla luce rompe il silenzio in tutto il mondo; e Nill racconta finalmente i 38 secondi cancellati: anche lui rompe il suo silenzio.
+- **Misura:** due parole così forti vanno usate in pochi momenti chiave per parte, mai come slogan.
 
 ## 2. Ambientazione
 
@@ -66,7 +79,7 @@ Dal 27/12/2026 il romanzo è un **mix di space opera e fantascienza hard**. L'os
 
 ### I Fedeli al Voto
 - Fazione dei Sintyr della Maior contrari alla partenza: **quarantuno** su poco più di duecento.
-- Li guida **Kassandr** *(nome proposto)*, erosione di *Cassandra*, la profetessa a cui nessuno crede: i suoi avvertimenti sono giusti, ma per le ragioni sbagliate. Femminile, per la regola del genere dal nome.
+- Li guida **Kassandr**, erosione di *Cassandra*, la profetessa a cui nessuno crede: i suoi avvertimenti sono giusti, ma per le ragioni sbagliate. Femminile, per la regola del genere dal nome.
 - Argomenti: il voto è una promessa, non una legge; i Sintyr devono custodire, non creare; le parti eretiche dell'Eagle; gli avvertimenti dell'Archivio contro i progetti FTL.
 - Al Concilio del capitolo 1 escono dalla cavità prima del *votum solvo*: *«Noi resteremo. Qualcuno deve pur restare, quando tutti se ne vanno.»*
 - **Lo scudo manomesso:** alla fine del capitolo 1 Talos scopre sulla cupola di ghiaccio dell'Eagle una crepa troppo dritta: *«Le crepe non sono mai dritte. Questa l'ha fatta qualcuno.»* *(Da decidere: chi l'ha fatta davvero. I sospetti cadranno sui Fedeli.)*
@@ -75,7 +88,6 @@ Dal 27/12/2026 il romanzo è un **mix di space opera e fantascienza hard**. L'os
 - Nella Nube di Oort interna, a circa **10.000 UA**.
 - Flusso solare ~2/100.000.000 di quello terrestre: il fotovoltaico è inutile.
 - Il Sole visto da lì è un punto di magnitudine ~ −7,5.
-- Temperatura di equilibrio ~3,3 K. Il fondo cosmico, raffreddato dall'espansione (l'universo si è espanso di un fattore ~1,4), è a ~1,95 K.
 - Periodo orbitale ~1 milione di anni.
 - Energia da fusione (deuterio dai ghiacci cometari) o fissione.
 - Economia: volatili (acqua, ammoniaca, metano, CO) e carbonio abbondantissimi, **metalli rarissimi**. Il ferro vale più dell'acqua.
@@ -92,25 +104,25 @@ Dal 27/12/2026 il romanzo è un **mix di space opera e fantascienza hard**. L'os
 
 - Razza meccanica senziente creata dagli umani moltissimo tempo fa.
 - Costruiti in **carbonio e silicio** (diamante, grafene, nanotubi). I metalli sono componenti preziosissimi: un grammo di ferro è come un organo.
-- **Pensano al freddo**: a ~3 K il calcolo è ~100 volte più efficiente che a temperatura ambiente (il limite di Landauer è proporzionale alla temperatura) e i superconduttori funzionano da soli. Ma il calore si smaltisce solo per irraggiamento (un radiatore a 20 K emette ~0,01 W/m²): **pensare velocemente costa**, è un lusso e una valuta sociale.
-- Al caldo pensano male: a ~220 K il calcolo è ~70 volte meno efficiente. Non possono vivere vicino al Sole. Venerano l'origine da lontano, al buio.
+- **Non hanno bisogno d'aria.** È l'unica regola fisica che compare nel racconto. Per il resto si raccontano come esseri viventi, senza spiegarne il funzionamento.
+- Vivono da sempre ai margini, nel **silenzio** della Nube di Oort: hanno venerato il Sole da lontano, per scelta e per voto.
 - **Lingua sacra:** il **latino**, usato nei riti e nell'archivio, mescolato nel tempo con le altre lingue antiche (inglese soprattutto).
 - **I nomi si consumano nel tempo:** più un Sintyr (o un lignaggio) è antico, più il suo nome è eroso. L'equipaggio dell'Eagle porta nomi presi di recente dall'archivio, quasi intatti (Aldrin, Lucy, Curie); Tolhom porta un nome che ha attraversato ere. Isaak, con la *k*, è un nome già un po' consumato: l'archivista è più anziano dei compagni. L'erosione dei Sintyr è diversa da quella coryana (Tolhom conserva una *h*, che il coryano farebbe cadere).
 - **Genere grammaticale:** ogni Sintyr usa il genere del nome che ha preso dall'archivio. Lucy, Curie, Montessori, Hypatia al femminile; Aldrin, Mendel, Isaak, Talos al maschile. Chi prende il nome di un umano ne eredita anche il genere.
 - **Menti non copiabili**: ogni mente è un substrato fisico e analogico, unico. Se un Sintyr muore è perso per sempre.
 - Sopravvivono come **lignaggi che si riparano pezzo per pezzo**, non come individui eterni (la nave di Teseo). Possono plausibilmente vivere secoli.
-- Il tempo soggettivo è diverso: un Sintyr che pensa lentamente per risparmiare calore vive gli anni come un tempo più breve. Gli umani, per loro, vivono velocissimi.
+- Il tempo soggettivo è diverso: i Sintyr pensano con calma e vivono gli anni come un tempo breve. Gli umani, per loro, vivono velocissimi.
 - Culto della **fedeltà di copia**: codici di correzione degli errori, paura della deriva. Innovare è eresia, e per questo in miliardi di anni sono rimasti tecnologicamente fermi.
 - Gli antichi Sintyr non generano menti nuove: lasciano però i **progetti**, da cui la nuova umanità creerà i nuovi Sintyr.
 - **Nessun antico Sintyr sopravvive alla seconda purificazione.** Helios è l'ultimo.
 
 ### L'archivio sacro
 - L'umanità sopravvive come **archivio**. Tutto il sapere umano (~200 zettabyte) a densità molecolare starebbe in circa una tonnellata di materia.
-- Supporti in quarzo o diamante, conservati al freddo. Il nemico è la radiazione cosmica.
+- Supporti in quarzo o diamante, custoditi nel cuore delle stazioni. Il nemico è la radiazione cosmica.
 - Tre problemi: **corruzione** (copie confrontate e ricostruite per maggioranza, come la critica testuale), **leggibilità** (formati di cui si è perso il lettore: le sezioni illeggibili sono le più venerate), **sincronizzazione** (copie lontane divergono: scismi).
 - L'archivio è anche il riferimento per la replicazione dei Sintyr: gli umani sono "l'Originale".
 - Nell'archivio si nasconde, senza che nessuno lo sappia, il **frammento** dell'entità (vedi sezione 9).
-- Informazione ad altissima densità conservata al freddo: è anche il **substrato perfetto per l'entità**, che durante la crisi della prima parte rischia di sovrascriverlo.
+- Informazione ad altissima densità: è anche il **substrato perfetto per l'entità**, che durante la crisi della prima parte rischia di sovrascriverlo.
 - Nel sistema solare non resta alcun manufatto umano fisico (la superficie lunare si erode di ~1 mm per milione di anni: le orme Apollo sono polvere). **L'unica eccezione è la Voyager**, custodita nel cuore della Maior: l'ultimo oggetto toccato da mani umane.
 
 ### I nuovi Sintyr
@@ -119,7 +131,7 @@ Dal 27/12/2026 il romanzo è un **mix di space opera e fantascienza hard**. L'os
 - **Conservano la memoria dei vecchi fatti**, ereditata come conoscenza (registri, testimonianze, archivio), non come identità: le menti non sono copiabili. Sanno tutto, ma non hanno vissuto niente.
 - **Convivono con gli umani** e viaggiano con loro sulle navi Coryane.
 - *(Proposto)* I miglioramenti:
-  - **calcolo reversibile** (fisica reale: un calcolo che non cancella informazione aggira il limite di Landauer e produce pochissimo calore), che permette di pensare anche al caldo, accanto agli umani;
+  - **vivono accanto agli umani**, nelle città e sulle navi, senza la distanza che gli antichi mantenevano dal Sole;
   - **protezione dal contagio**: verifica di ogni componente, o riparazione solo con materiale proprio.
 - Sono la sintesi del tema principale: **fedeltà** (progetti antichi, memoria) e **deriva** (miglioramento, cioè ciò che gli antichi consideravano eresia).
 
@@ -140,27 +152,26 @@ Dal 27/12/2026 il romanzo è un **mix di space opera e fantascienza hard**. L'os
 - **Ultimo gioiello ingegneristico** dei Sintyr, ancorata alla stazione.
 - Il nome cita il modulo lunare dell'Apollo 11: la prima Eagle portò gli umani su un altro mondo, l'ultima vuole riportarli in vita sotto un'altra stella.
 - Il nome **non descrive la forma**, ma lo scopo: anche il modulo lunare dell'Apollo somigliava a un insetto, non a un'aquila. I Sintyr scelgono un nome sacro dell'archivio, non un nome descrittivo. *(Proposto: un personaggio può notare che la nave non somiglia a un'aquila, come non le somigliava la prima.)*
-- **Aspetto** (fissato con la copertina): nave massiccia e riconoscibile, lunga chilometri e larga circa un sesto della lunghezza, scafo scuro a più livelli, grande cupola a prua che cattura la luce, anello FTL a metà scafo collegato da bracci robusti, radiatori ampi ai lati, blocco motori con più ugelli spenti. Pochissime luci: a bordo sono in tredici. **Niente pannelli solari:** a 10.000 UA la luce del Sole è circa cento milioni di volte più debole che sulla Terra. *(Da decidere: se la cupola è lo scudo di ghiaccio, ghiaccio trasparente, o una struttura dietro lo scudo.)*
+- **Aspetto** (fissato con la copertina): nave massiccia e riconoscibile, lunga chilometri e larga circa un sesto della lunghezza, scafo scuro a più livelli, grande cupola a prua che cattura la luce, anello FTL a metà scafo collegato da bracci robusti, blocco motori con più ugelli spenti. Pochissime luci: a bordo sono in tredici. **Niente pannelli solari:** a 10.000 UA la luce del Sole è circa cento milioni di volte più debole che sulla Terra. *(Da decidere: se la cupola è lo scudo di ghiaccio, ghiaccio trasparente, o una struttura dietro lo scudo.)*
 - Costruita **seguendo progetti FTL umani trovati nell'archivio**, eseguiti senza capirne la fisica. Per i Sintyr non è innovazione ma obbedienza agli Antenati: la scappatoia teologica.
 - I progetti erano incompleti: le parti mancanti, inventate dai Sintyr, sono considerate **eretiche** e sono le **meno affidabili**. Sono anche il sospetto più naturale quando la rotta comincia a derivare: un ottimo depistaggio per l'entità.
 - Costruita con i **metalli delle stazioni morte**: è fatta dei cadaveri della civiltà Sintyr ed è irripetibile.
-- Motore a **fusione** di deuterio per le manovre all'arrivo. Scudo frontale di **ghiaccio cometario** contro la polvere interstellare, usato anche come dissipatore di calore.
+- Motore a **fusione** di deuterio per le manovre all'arrivo. Scudo frontale di **ghiaccio cometario** contro la polvere interstellare.
 - Ha un'**IA di bordo** distinta dall'equipaggio, che controlla navigazione, sensori e fabbricatori.
 
 ### Il viaggio FTL
 - **Catena di salti** di circa 5 anni luce ciascuno. Il primo parte dalla Nube di Oort, dove lo spazio è abbastanza piatto. Non si può saltare vicino a una stella.
-- Durante il salto l'equipaggio è **spento**: il calore lo friggerebbe.
-- Dopo ogni salto la nave deve raffreddarsi. Il ciclo dura ~4 settimane: prima settimana calda (il ghiaccio sublima, i Sintyr si risvegliano confusi), poi lucidità crescente, infine piena lucidità e decisione sul salto successivo. Il Capitano può scegliere di aspettare.
-- **Fisica del raffreddamento:** il diamante a bassa temperatura ha capacità termica ∝ T³ e l'irraggiamento è ∝ T⁴, quindi il raffreddamento è esponenziale: il ritmo costante è **per dimezzamento** della temperatura (da 40 a 20 K ci vuole lo stesso tempo che da 20 a 10 K). L'ultimo tratto verso i 3 K è una lunga coda: il Capitano può scegliere di partire "abbastanza freddo" invece che "freddo".
+- Durante il salto l'equipaggio è **spento**: nessuna mente resta accesa attraverso il salto.
+- Dopo ogni salto l'**anello deve ricaricarsi** per ~4 settimane. I Sintyr si risvegliano confusi, poi tornano lucidi; alla fine si decide il salto successivo. Il Capitano può scegliere di aspettare.
 - Ghiaccio e metalli bastano per un **numero limitato di salti**, appena sufficiente. **Viaggio senza ritorno.**
 - La nave emerge a ~150 UA dalla stella di arrivo, per non sterilizzare il pianeta con le particelle accumulate dal salto.
-- **Problema aperto dell'avvicinamento:** coprire 150 UA in 2 mesi richiede ~0,34 g e un Δv di ~17.000 km/s, cioè decine di terawatt al motore. Per creature che pensano male al caldo sarebbe la fase più letale. Soluzioni: avvicinamento lungo a bassa spinta (anni), oppure equipaggio **spento anche durante la frenata**, il che crea una terza finestra di vulnerabilità per l'entità. *(Da decidere.)*
+- **Problema aperto dell'avvicinamento:** coprire 150 UA in 2 mesi richiede ~0,34 g e un Δv di ~17.000 km/s, cioè decine di terawatt al motore. Sarebbe la fase più lunga e più esposta. Soluzioni: avvicinamento lungo a bassa spinta (anni), oppure equipaggio **spento anche durante la frenata**, il che crea una terza finestra di vulnerabilità per l'entità. *(Da decidere.)*
 
 ### Piano di viaggio originale
 | Fase | Durata |
 |---|---|
 | 10 salti da 5 anni luce | istantanei |
-| 10 raffreddamenti da ~4 settimane | ~10 mesi |
+| 10 ricariche dell'anello da ~4 settimane | ~10 mesi |
 | Avvicinamento a fusione da ~150 UA | ~2 mesi *(da rivedere, vedi sopra)* |
 | **Totale** | **~1 anno** |
 
@@ -266,7 +277,10 @@ Ogni fondatore dà il nome a un **Cluster** (la famiglia, come una *gens* romana
 - **Bitat:** una regione con più città e una capitale, sede del suo Cluster. La parola viene da *habitat* (Habitat → Abitat → Bitat): all'inizio era il rifugio, poi è diventata la regione.
 - All'inizio i Bitat sono **otto**, uno per fondatore; poi crescono e si moltiplicano con la popolazione.
 - Il nome di un Bitat **non coincide mai** con quello del suo Cluster.
-- Le **capitali sono nei luoghi più freddi** del loro Bitat, sugli altopiani: i fondatori pensavano meglio al freddo. Trankyl è su un altopiano sopra le Valli di Eridu. Per i Coryani è un mistero d'infanzia: *«Perché lassù pensavano meglio»*.
+- Le **capitali sono città sacre e istituzionali** sugli altopiani dei loro Bitat, a circa 3.000–4.000 metri (come La Paz o Lhasa): templi e monumenti ai Padri e alla luce, i palazzi del Consiglio (a Trankyl il **Consiglio Centrale** della Federazione), archivi, scuole dei custodi. **Pochi abitanti**: funzionari, sacerdoti, custodi e chi lavora per loro. Gli altri vivono nelle valli e salgono per cerimonie, feste e udienze.
+- **Perché lassù:** i fondatori non avevano bisogno d'aria, e sugli altopiani, dove l'aria è sottile e i suoni arrivano deboli, ritrovavano il **silenzio della Maior**. E lassù le stelle si vedono meglio: silenzio e luce insieme. Per i Coryani è un mistero d'infanzia: *«Perché lassù c'era silenzio»*.
+- Molti **nuovi Sintyr** vivono nelle capitali: l'aria sottile non li disturba. Sono il luogo dove umani e Sintyr si incontrano davvero, e il teatro degli intrighi politici della Federazione.
+- Trankyl è su un altopiano sopra le Valli di Eridu. Di solito lassù *"si sentono i propri passi"*; al Millenario tutto il pianeta è salito nella città del silenzio.
 - **Le Terre Vuote:** a sud-est, oltre i confini di Catal, una regione dove nessun Cluster ha mai posto un confine. Sulle carte sono una macchia bianca; le leggende dicono che lì *cadde la prima luce*. *(Da decidere: cosa c'è davvero, per esempio il luogo del dispositivo o dei rifugi della prima parte.)*
 
 ### Cluster
@@ -310,7 +324,7 @@ Ogni fondatore dà il nome a un **Cluster** (la famiglia, come una *gens* romana
 - La sua civiltà ha **deciso prima della fine** di trascriversi in un seme destinato a infiltrarsi nelle creature senzienti del nuovo universo.
 - Ha bisogno dell'intelligenza altrui: solo le creature senzienti costruiscono macchine in grado di leggerla ed eseguirla. Per questo ha atteso miliardi di anni.
 - Prende facilmente le **IA digitali**, ma le menti analogiche dei Sintyr solo **lentamente**, attraverso i **pezzi di ricambio** prodotti dai fabbricatori della nave.
-- Le menti fredde dei Sintyr sono il **substrato ideale** per lei. (Le menti biologiche, calde, lo sono molto meno.)
+- Le menti dei Sintyr, analogiche e ad altissima densità, sono il **substrato ideale** per lei. (Le menti biologiche lo sono molto meno.)
 - Conosce la tecnologia dei Ky'lar, perché viene dallo stesso eone.
 - Il suo **corpo principale era imprigionato su Corya**. Ciò che era nell'archivio è un **frammento** sfuggito alla prigione come segnale: gli umani l'hanno decodificato ricavandone la fisica FTL. Il frammento ha un solo scopo: trovare un veicolo e liberarla. *(Proposto, ma ormai alla base della trama.)*
 - *(Proposto)* Gli umani e i Sintyr non sono i primi ospiti: nella storia cosmica è passata attraverso altre civiltà. Forse è per questo che la galassia è così silenziosa.
@@ -323,11 +337,11 @@ Ogni fondatore dà il nome a un **Cluster** (la famiglia, come una *gens* romana
 ### Cosa fa a bordo della Eagle
 - Ha preso il controllo di alcune funzioni dell'IA della nave e corrompe alcuni Sintyr dall'interno. I corrotti **potrebbero non saperlo**.
 - **Devia la rotta gradualmente**, salto dopo salto, e **falsifica i sensori**. 1 secondo d'arco di errore su un salto di 5 anni luce = ~1,5 UA di scarto.
-- Finestre di vulnerabilità: durante i salti (equipaggio spento), nella fase calda del risveglio (equipaggio confuso) e forse durante l'avvicinamento a fusione.
-- Come può essere scoperta: osservazione delle stelle con strumenti ottici manuali, la posizione del Sole alle spalle (a 25 anni luce è una stella di magnitudine ~3,5), il consumo reale del ghiaccio dello scudo, tempi di raffreddamento anomali, la destinazione che si rivela una **stella doppia**.
+- Finestre di vulnerabilità: durante i salti (equipaggio spento), nei primi giorni dopo il risveglio (equipaggio confuso) e forse durante l'avvicinamento a fusione.
+- Come può essere scoperta: osservazione delle stelle con strumenti ottici manuali, la posizione del Sole alle spalle (a 25 anni luce è una stella di magnitudine ~3,5), il consumo reale del ghiaccio dello scudo, tempi di ricarica anomali, la destinazione che si rivela una **stella doppia**.
 
 ### La lotta per il timone
-- Le correzioni, e i tentativi di correzione, sono opera dei **Sintyr ancora lucidi**, con mezzi manuali, perché i sensori sono falsificati. Sono correzioni lente, imprecise e costose (pensare veloce produce calore).
+- Le correzioni, e i tentativi di correzione, sono opera dei **Sintyr ancora lucidi**, con mezzi manuali, perché i sensori sono falsificati. Sono correzioni lente e imprecise.
 - Probabilmente i lucidi non sanno perché la rotta deriva: la spiegazione più ovvia sono le parti eretiche della nave.
 - La lucidità non è permanente: chi corregge oggi può essere corrotto domani. Le correzioni si fanno sempre più rare.
 
@@ -429,7 +443,6 @@ Ogni fondatore dà il nome a un **Cluster** (la famiglia, come una *gens* romana
 - Quando la Eagle arriva il pianeta è **disabitato**.
 - Sotto la superficie c'è una **tecnologia Ky'lar di contenimento dell'energia**. *(Proposto: cattura il calore interno del pianeta, ~10¹³–10¹⁴ W, negando all'entità energia e canali, e se ne alimenta.)*
 - *(Da decidere)* Il dispositivo accumula l'energia o la smaltisce in modo controllato? Perché i Ky'lar non l'hanno rinforzata?
-- La superficie, a ~200–230 K, è **troppo calda per i Sintyr**: chi scende pensa lentamente e male.
 
 ### La trasformazione
 - Dopo la prima purificazione il pianeta viene **terraformato dai Ky'lar**.
@@ -492,7 +505,7 @@ Resta un margine di circa 30 pagine prima del tetto di 450. La prima parte può 
 - Circa **10 pagine** ciascuno (3.000–4.000 parole): un capitolo per sera.
 - Scene separate da tre asterischi centrati (`* * *`).
 - Un punto di vista per capitolo o per scena, mai cambiato a metà scena.
-- *(Proposto)* **Intestazioni:** nella prima parte con i dati di bordo (*Salto 4 · Giorno 9 del raffreddamento · Temperatura di bordo: 38 K*): la temperatura diventa un misuratore di tensione, e se i sensori sono falsificati anche le intestazioni possono mentire. Nella seconda e terza parte con il calendario Coryano.
+- *(Proposto)* **Intestazioni:** nella prima parte con luogo e dati del viaggio (*Voyager Maior XII · Nube di Oort*; poi *Salto 4 · Giorno 9*): se i sensori sono falsificati, anche le intestazioni possono mentire. Nessuna temperatura. Nella seconda e terza parte con il calendario Coryano.
 - *(Proposto)* **Epigrafi:** citazioni dall'archivio nella prima parte, dai testi Coryani nelle altre. Servono a spiegare la scienza senza spiegoni e a seminare indizi. Il passaggio dei 500 anni può essere raccontato così all'inizio della seconda parte.
 
 ### I salti temporali
@@ -514,7 +527,7 @@ Il tempo diventa sempre più protagonista.
 
 ### Organizzazione del lavoro
 - Un file per capitolo, più un file unico assemblato a ogni revisione.
-- Una scheda per capitolo: punto di vista, salto o anno, temperatura, cosa scopre il lettore, quali indizi vengono seminati.
+- Una scheda per capitolo: punto di vista, salto o anno, cosa scopre il lettore, quali indizi vengono seminati.
 - A 1.000 parole al giorno, la prima stesura richiede circa 4–5 mesi.
 - Nota: ~140.000 parole sono nella norma per la fantascienza, ma per un esordio un editore potrebbe chiedere tagli.
 
@@ -531,18 +544,18 @@ Il tempo diventa sempre più protagonista.
 - **Vincoli:** non deve rivelare nulla di ciò che la prima parte nasconde (né Ky'lar, né entità, né Corya per nome). Eroi, gesti e luoghi restano vaghi ("il Capitano", "la grande luce", "quelli che non tornarono").
 - *(Proposto)* La data della voce di diario usa il calendario Coryano (per esempio *"Anno 1004 dalla Rinascita"*): il lettore la prende per un calendario qualsiasi.
 - *(Proposto)* Il diario suona umano, familiare, persino un po' antico: è l'unico testo scritto da un essere umano prima della seconda parte.
-- *(Proposto)* Dettagli del Sintyr che il lettore capirà dopo: un compartimento freddo, una parlata lenta, un modo strano di misurare il tempo.
+- *(Proposto)* Dettagli del Sintyr che il lettore capirà dopo: una cupola di osservazione dove va di notte, una parlata lenta, un modo strano di misurare il tempo.
 - Il marinaio è **Nill Aldren**, ed è una delle due persone dell'epilogo, insieme a **Valen**.
 
 ### Il prologo come è stato scritto
 - È il **registro vocale personale** di Nill Aldren, marinaio di seconda classe della Helios Delta, trascritto da **Skrib**. Le intestazioni riportano nome, grado, nave, data (*Anno 1000 d.R. · Giorno 3 di navigazione*) e la nota *Trascrizione automatica: Skrib, sistema di bordo*.
 - **Tre voci:**
-  1. **Giorno 3.** La cuccetta, il fischio dei radiatori, la missione di Roa, il Legato, Valen, i 22 di equipaggio, Talos visto solo di spalle.
+  1. **Giorno 3.** La cuccetta, il fischio di un condotto (Nill è addetto all'aria, ai ricircoli: Talos è *«l'unico a cui della mia aria non importa niente»*), la missione di Roa, il Legato, Valen, i 22 di equipaggio, Talos visto solo di spalle.
   2. **Giorno 9.** Il ricordo del **Millenario** a Trankyl con Valen, in tuta di bordo (*«la Delta porta il Nome»*). Il monumento di pietra scura e la targa:
-     *AI PADRI CHE VENNERO DAL FREDDO*
+     *AI PADRI CHE VENNERO DAL SILENZIO*
      *E AI FIGLI CHE PARTIRONO PER NON TORNARE*
      Poi *«E poi, mentre eravamo lì, è...»* e la nota **[Cancellati 38 secondi su richiesta dell'utente]**: è l'apparizione della città nave, che il lettore vedrà solo nell'epilogo. Seguono le leggende, con errori voluti: i Padri erano dodici (erano otto), il Capitano bruciò nella luce, la Grande Nave del Cielo, i Figli che tornarono. Le Terre Vuote oltre Catal. Chiude con *«Fino a qualche settimana fa avrei detto che sono solo storie»*.
-  3. **Giorno 14, notte.** Nill sente dei passi e mette in pausa Skrib. Da lì il testo diventa una **scena narrata in prima persona** da Nill. Incontra Talos, che sembra fatto della pietra scura del monumento. Vanno nella cella fredda, dove Talos alza la temperatura per lui. Talos dice: *«Le conosco. Ma non le ricordo. Un ricordo è qualcosa che si è vissuto. Quello che ho io mi è stato affidato.»* Quando Nill gli chiede se i Padri erano dodici, risponde solo *«No»*. Sul Capitano tace. Poi si siede accanto a Nill e chiude il prologo: *«Io non ti racconterò di leggende, ma di ciò che è stato. E partirò dal freddo. Tutto parte dal freddo.»*
+  3. **Giorno 14, notte.** Nill sente dei passi e mette in pausa Skrib. Da lì il testo diventa una **scena narrata in prima persona** da Nill. Incontra Talos, che sembra fatto della pietra scura del monumento. Vanno nella cupola di osservazione di poppa, dove Talos apre le schermature e sopra di loro compaiono le stelle. Talos dice: *«Le conosco. Ma non le ricordo. Un ricordo è qualcosa che si è vissuto. Quello che ho io mi è stato affidato.»* Quando Nill gli chiede se i Padri erano dodici, risponde solo *«No»*. Sul Capitano tace. Poi si siede accanto a Nill e chiude il prologo: *«Io non ti racconterò di leggende, ma di ciò che è stato. E partirò dal silenzio. Tutto parte dal silenzio.»*
 - **Stile:** immersivo, da romanzo, mai teatrale. Dialoghi soprattutto in discorso indiretto, poche battute dirette.
 - Il prologo non nomina mai Corya: il nome compare solo nel titolo del libro.
 
@@ -596,7 +609,7 @@ Il tempo diventa sempre più protagonista.
 19. Helios cerca di fermarlo, senza riuscirci. Il dispositivo viene spento.
 
 **Atto IV: il collasso e la prima purificazione**
-20. In pochi giorni tutto precipita: il calore si libera, i Sintyr rischiano l'estinzione, l'archivio rischia di essere sovrascritto dall'entità.
+20. In pochi giorni tutto precipita: l'energia si libera, i Sintyr rischiano l'estinzione, l'archivio rischia di essere sovrascritto dall'entità.
 21. La città nave compare in orbita.
 22. L'onda di energia purifica quasi tutto e annienta una parte; colpisce anche il pianeta e la Eagle. **Anno 0.**
 23. Molti Sintyr muoiono, Isaak compreso. Helios scompare, portato dai Ky'lar nella bolla: i superstiti lo credono morto.
@@ -656,7 +669,7 @@ Il tempo diventa sempre più protagonista.
 - **La culla nella prigione**: l'umanità rinasce nel luogo dove era imprigionata l'entità.
 - **Il ciclo della venerazione**: i Sintyr venerano gli umani, i Velari i Ky'lar, i Coryani la città nave e poi i propri caduti. Ogni civiltà costruisce la propria identità attorno a un'origine incompresa. La Helios Prime è il primo tentativo di spezzare il ciclo; le tute della Helios Delta, davanti al monumento, mostrano come si risolve: ricordare partendo.
 - **Il ciclo dei creatori**: gli umani antichi crearono i Sintyr; i Sintyr crearono la nuova umanità; la nuova umanità crea i nuovi Sintyr. Figli che diventano genitori dei propri genitori.
-- **Genitori al freddo, figli al caldo**: i Sintyr non possono vivere a lungo nel mondo dei propri figli, come hanno sempre venerato il Sole da lontano. I nuovi Sintyr, che pensano al caldo, chiudono questa distanza.
+- **Dal silenzio alla luce**: i Padri vengono dal silenzio e i figli nascono nella luce. Gli antichi Sintyr hanno venerato il Sole da lontano; i nuovi Sintyr vivono accanto agli umani e chiudono quella distanza.
 - **Lasciar andare**: i Sintyr rinunciano al museo vivente.
 - **Obbedire prima, capire dopo**: i Sintyr eseguono progetti che non capiscono; l'equipaggio della Helios Prime dà un consenso che capisce solo alla fine.
 - **Il consenso**: la prima purificazione è subita, la seconda è scelta.
@@ -675,7 +688,7 @@ Il tempo diventa sempre più protagonista.
 - Avvertimenti frammentari nell'archivio contro i progetti FTL, corrotti fino a sembrare superstizione.
 - La stella di destinazione che, osservata a vista, si rivela **doppia**.
 - Isaak che va dritto al punto, senza rilievi, e maneggia con sicurezza una tecnologia "magica".
-- Le intestazioni dei capitoli con la temperatura di bordo, che possono mentire.
+- Le intestazioni dei capitoli con i dati del viaggio, che possono mentire.
 - Nel prologo: i racconti degli eroi, con errori deliberati; il nome Helios Delta; il Sintyr senza spiegazioni.
 - Nella terza parte: le incongruenze su Corya, viste solo da chi torna dal passato.
 
@@ -683,22 +696,16 @@ Il tempo diventa sempre più protagonista.
 
 ## 20. Plausibilità di fondo (verifiche hard già fatte)
 
-*Dal 27/12/2026 queste verifiche sono plausibilità di fondo da usare quando servono, non vincoli obbligatori (vedi Tono e genere, sezione 1).*
+*Dal 27/12/2026 queste verifiche sono plausibilità di fondo da usare quando servono, non vincoli obbligatori (vedi Tono e genere, sezione 1). Dal 28/12/2026 sono state tolte le verifiche sulla temperatura e sul pensiero al freddo, che non fanno più parte del mondo.*
 
 | Grandezza | Valore | Esito |
 |---|---|---|
 | Sole a ~2 L☉ visto da 10.000 UA | magnitudine ~ −7,5 | ✓ |
-| Temperatura di equilibrio a 10.000 UA | ~3,3 K | ✓ |
 | Periodo orbitale a 10.000 UA | ~1 milione di anni | ✓ |
-| Fondo cosmico tra 5 miliardi di anni | ~1,95 K | ✓ |
 | Sole visto da 25 anni luce | magnitudine ~3,5 | ✓ |
 | 1″ di errore su 5 anni luce | ~1,5 UA | ✓ |
-| Radiatore a 20 K | ~0,009 W/m² | ✓ |
 | 200 ZB a densità di DNA | ~1 tonnellata | ✓ |
-| Calcolo da 300 K a 3 K | ~100 volte più efficiente | ✓ |
-| Raffreddamento del diamante | per dimezzamento, non lineare | corretto |
 | Avvicinamento da 150 UA in 2 mesi | ~0,34 g, Δv ~17.000 km/s, decine di TW | problema aperto |
-| Refrigerazione da 20 K a 220 K | ~10 W per W rimosso | fattibile con fusione |
 | Terraformazione planetaria | 10²⁴–10²⁶ J (secondi di emissione di una nana K) | fattibile |
 | Sciogliere 1 km di ghiaccio globale | ~10²⁹ J | richiede accelerazione Ky'lar |
 | Insolazione terrestre artificiale | ~1,7 × 10¹⁷ W | fattibile con fusione |
@@ -706,7 +713,6 @@ Il tempo diventa sempre più protagonista.
 | Civiltà spaziale in 500 anni con l'archivio | ~1 milione di persone, crescita 2–3% annuo | fattibile |
 | Dilatazione del tempo di un fattore 100–300 | richiede curvatura estrema: solo con tecnologia Ky'lar | accettato con vincolo |
 | Conversione della Helios Prime in energia | ~10²³ J per 1.000 t (E = mc²) | fattibile, ma serve anche il "modello" |
-| Pensare al caldo | calcolo reversibile (aggira il limite di Landauer) | fisica reale |
 | Occultamento nello spazio | il calore tradisce: serve tecnologia Ky'lar | accettato con vincolo |
 
 ---
@@ -725,7 +731,7 @@ Il tempo diventa sempre più protagonista.
 - Quali Sintyr seguire, oltre ad Aldrin, nei capitoli della Parte 1. *(Proposto: uno di loro corrotto senza saperlo.)*
 - Quanti salti fa davvero la Eagle prima di arrivare, e dopo quale salto i lucidi si accorgono che qualcosa non va.
 - L'avvicinamento a Corya: l'equipaggio è spento durante la frenata a fusione?
-- Le intestazioni con la temperatura di bordo.
+- Le intestazioni con i dati del viaggio.
 
 ### Possono aspettare
 **Mondo**
@@ -784,7 +790,7 @@ Il tempo diventa sempre più protagonista.
 5. Il sistema interno è deserto
 6. Abitanti: i Sintyr, razza meccanica senziente creata dagli umani. Gli umani sono estinti nel sistema solare.
 7. I Sintyr sono costruiti in carbonio e silicio, e i metalli sono componenti preziosi
-8. Il loro calcolo è efficiente al freddo ma limitato dalla dissipazione del calore: pensare velocemente costa
+8. I Sintyr non hanno bisogno d'aria e vivono nel silenzio della Nube di Oort (dal 28/12/2026 nessuna regola sulla temperatura: vedi fatto 173)
 9. Sopravvivono come lignaggi che si autoriparano, non come individui eterni
 10. I Sintyr venerano gli umani: per questo non hanno mai lasciato il sistema solare finora
 11. L'umanità sopravvive come archivio sacro, e la sua custodia contro corruzione e oblio è il centro della loro cultura
@@ -800,11 +806,11 @@ Il tempo diventa sempre più protagonista.
 21. Il Capitano è l'unica autorità durante il viaggio, perché la stazione è irraggiungibile in tempo utile
 22. *(Da confermare)* Il comando costa usura fisica al Capitano
 23. I Sintyr eseguono la tecnologia FTL senza comprenderne la fisica. Le parti mancanti, ricostruite da loro, sono considerate eretiche e sono le meno affidabili.
-24. Il viaggio è una catena di salti di pochi anni luce, separati da fasi di raffreddamento. Il primo salto parte dalla Nube di Oort, dove lo spazio è abbastanza piatto. Durante i salti l'equipaggio è spento.
+24. Il viaggio è una catena di salti di pochi anni luce, separati dalla ricarica dell'anello. Il primo salto parte dalla Nube di Oort, dove lo spazio è abbastanza piatto. Durante i salti l'equipaggio è spento.
 25. Metalli e ghiaccio bastano per un numero limitato di salti, appena sufficiente per la destinazione. Il viaggio è senza ritorno.
-26. Dopo ogni salto il risveglio segue un ciclo di ~4 settimane: confusione nella fase calda, poi lucidità piena quando la nave torna fredda. Il raffreddamento procede per dimezzamenti di temperatura.
+26. Dopo ogni salto l'anello si ricarica per ~4 settimane: i Sintyr si risvegliano confusi, poi tornano pienamente lucidi.
 27. Destinazione: una nana K a 50 anni luce
-28. Durata prevista: circa 1 anno (10 salti da 5 anni luce, ~4 settimane di raffreddamento ciascuno, avvicinamento da ~150 UA). Non verrà rispettata.
+28. Durata prevista: circa 1 anno (10 salti da 5 anni luce, ~4 settimane di ricarica ciascuno, avvicinamento da ~150 UA). Non verrà rispettata.
 29. La stazione riceverà notizia dell'arrivo solo dopo ~50 anni
 30. La Eagle ha un'IA di bordo distinta dall'equipaggio, che controlla navigazione, sensori e fabbricatori
 31. Un'entità oscura ha preso il controllo di alcune funzioni dell'IA e corrompe alcuni Sintyr dall'interno
@@ -812,7 +818,7 @@ Il tempo diventa sempre più protagonista.
 33. La corruzione dei Sintyr avviene attraverso i pezzi di ricambio. Le menti dei Sintyr non sono copiabili.
 34. L'entità oscura è il residuo di una civiltà dell'universo precedente. Il suo corpo principale è confinato su un pianeta.
 35. L'entità è informazione codificata nella radiazione. Tra un ospite e l'altro è un segnale dormiente. Dentro un ospite diventa pienamente senziente e agisce secondo la propria volontà.
-36. L'entità ha bisogno di un substrato fisico, e le menti fredde ed efficienti dei Sintyr sono il substrato ideale
+36. L'entità ha bisogno di un substrato fisico, e le menti analogiche e dense dei Sintyr sono il substrato ideale
 37. L'origine dell'entità sarà rivelata solo nella seconda parte
 38. *(Proposto)* Gli umani hanno decodificato un frammento dell'entità sfuggito alla prigione come segnale. Ne hanno ricavato la fisica FTL, e il frammento viaggia nell'archivio.
 39. L'entità si serve dell'intelligenza altrui perché solo le creature senzienti costruiscono macchine in grado di leggerla ed eseguirla
@@ -845,7 +851,7 @@ Il tempo diventa sempre più protagonista.
 66. I Sintyr corrotti spengono il dispositivo, guidati dall'entità, che conosce la tecnologia dei Ky'lar
 67. Lo spegnimento scatena il caos, che dura fino alla comparsa in orbita della gigantesca città nave
 68. *(Proposto)* I Ky'lar possiedono un FTL sicuro, che non minaccia il vuoto
-69. La superficie del pianeta prigione (~200–230 K) è troppo calda per i Sintyr: chi vi scende pensa lentamente
+69. *(Superato il 28/12/2026: per i Sintyr non esistono limiti di temperatura)*
 70. Tutti i Sintyr scendono sul pianeta e valutano se possono adattarvisi, anche se non era la destinazione
 71. Costruiscono strutture coperte: rifugi refrigerati, in ombra o scavati nel ghiaccio
 72. Non possono ripartire: l'IA della nave è compromessa, e dentro un sistema binario lo spazio non è abbastanza piatto per saltare
@@ -901,12 +907,12 @@ Il tempo diventa sempre più protagonista.
 122. Umani e Sintyr viaggiano insieme sulle navi Coryane, intorno all'anno 1000
 123. La nuova umanità crea nuove menti Sintyr sui progetti degli antichi Sintyr, migliorati
 124. I nuovi Sintyr conservano la memoria dei vecchi fatti. *(Vincolo: memoria ereditata come conoscenza, non copia della mente.)*
-125. *(Proposto)* I miglioramenti comprendono il calcolo reversibile, che permette di pensare al caldo vicino agli umani, e la protezione dal contagio
+125. *(Proposto)* I miglioramenti comprendono la protezione dal contagio; i nuovi Sintyr vivono accanto agli umani
 126. Nessun antico Sintyr sopravvive alla seconda purificazione
 127. I nuovi Sintyr convivono con gli umani
 128. Il titolo del romanzo è **Còrya – Cronache della luce lontana**, con l'accento sulla prima sillaba. La nave resta l'Eagle.
 129. Il nome Eagle indica lo scopo della nave, non la sua forma
-130. L'Eagle è una nave massiccia, con una grande cupola a prua, un anello FTL a metà scafo, ampi radiatori e motori spenti; non ha pannelli solari
+130. L'Eagle è una nave massiccia, con una grande cupola a prua, un anello FTL a metà scafo e motori spenti; non ha pannelli solari
 131. Le famiglie coryane sono organizzate in Cluster, come le gentes romane: il cognome indica il Cluster
 132. Sopravvivono otto Sintyr dell'equipaggio, i fondatori: Aldrin, Lucy, Mendel, Linnaeus, Montessori, Collins, Curie, Hypatia
 133. Ogni fondatore dà il nome a un Cluster: Aldren, Lusi, Mendell, Linne, Montesor, Collin, Curi, Patia
@@ -915,7 +921,7 @@ Il tempo diventa sempre più protagonista.
 136. Un Bitat comprende più città e ha una capitale, sede del suo Cluster. Il nome di un Bitat non coincide mai con quello del suo Cluster.
 137. Le capitali sono Trankyl, Adar, Brenn, Ypsal, Kiaval, Lumbya, Polon, Andrya
 138. Eridu è il Bitat principale: Trankyl è la capitale del pianeta e la sede della federazione
-139. Le capitali sono nei luoghi più freddi dei loro Bitat, perché i fondatori pensavano meglio al freddo
+139. Le capitali sono sugli altopiani dei loro Bitat (vedi fatti 175–177)
 140. A sud-est, oltre i confini di Catal, ci sono le Terre Vuote, dove nessun Cluster ha mai posto un confine
 141. La lingua coryana accorcia le parole, fa cadere la H iniziale, trasforma c dura, ch e qu in K, usa spesso la Y, e chiude le parole in consonante o in -a / -ya
 142. Il calendario coryano conta gli anni dalla Rinascita (d.R.); la festa dei mille anni è il Millenario
@@ -924,10 +930,10 @@ Il tempo diventa sempre più protagonista.
 145. Valen è il compagno di bordo di Nill. Nill e Valen sono le due persone in tuta davanti al monumento nell'epilogo.
 146. La Helios Delta porta a Roa il Legato del governo centrale della federazione. Roa è una luna di ghiaccio ai confini del sistema, contesa da due mondi vicini.
 147. A bordo della Helios Delta ci sono 22 membri d'equipaggio, il Legato, due segretari e il Sintyr Talos
-148. Sul monumento di Trankyl c'è una targa antica: «Ai Padri che vennero dal freddo / e ai figli che partirono per non tornare»
+148. Sul monumento di Trankyl c'è una targa antica: «Ai Padri che vennero dal silenzio / e ai figli che partirono per non tornare»
 149. Nill era presente al Millenario quando la città nave è apparsa; nel prologo il racconto è cancellato (38 secondi)
 150. Le leggende raccontate nel prologo contengono errori voluti rispetto alla storia vera
-151. Talos è il Sintyr del prologo e il presunto narratore di tutto il romanzo. Chiude il prologo con: «Io non ti racconterò di leggende, ma di ciò che è stato. E partirò dal freddo. Tutto parte dal freddo.»
+151. Talos è il Sintyr del prologo e il presunto narratore di tutto il romanzo. Chiude il prologo con: «Io non ti racconterò di leggende, ma di ciò che è stato. E partirò dal silenzio. Tutto parte dal silenzio.»
 152. Il prologo segue l'epilogo di poche settimane: il romanzo si chiude dove il racconto di Talos comincia
 153. La stazione si chiama Voyager Maior XII (la Maior nell'uso quotidiano)
 154. La Maior è costruita attorno alla sonda Voyager, catturata dai Sintyr mentre attraversava la Nube di Oort. La sonda è intatta.
@@ -949,6 +955,15 @@ Il tempo diventa sempre più protagonista.
 170. Il romanzo è un mix di space opera e fantascienza hard: la scienza è colore, ogni capitolo ha un conflitto e un gancio
 171. I contrari alla partenza formano la fazione dei Fedeli al Voto (quarantuno Sintyr della Maior)
 172. Alla fine del capitolo 1 Talos scopre che lo scudo di ghiaccio dell'Eagle è stato manomesso
+173. Dal 28/12/2026 nel racconto non compare nessun riferimento alla temperatura: i Sintyr sono raccontati come esseri viventi, e l'unica regola fisica in pagina è che non hanno bisogno d'aria
+174. Silenzio e luce sono gli elementi centrali del romanzo: si parte dal silenzio (l'origine, la memoria, la Maior senz'aria, ciò che ascolta) e si arriva alla luce (il destino, la rinascita)
+175. Le capitali sono città sacre e istituzionali sugli altopiani (3.000–4.000 m), con templi, monumenti, Consigli e archivi e pochi abitanti. I fondatori le costruirono lassù per ritrovare il silenzio della Maior e vedere meglio le stelle
+176. Molti nuovi Sintyr vivono nelle capitali, dove umani e Sintyr si incontrano davvero
+177. Mistero d'infanzia dei Coryani sulle capitali: «Perché lassù c'era silenzio»
+178. Nill Aldren è addetto all'aria (i ricircoli) della Helios Delta
+179. Talos va di notte nella cupola di osservazione di poppa, per un'abitudine ereditata; per Nill apre le schermature sulle stelle
+180. Dopo ogni salto l'anello FTL deve ricaricarsi per ~4 settimane
+181. La capo dei Fedeli al Voto si chiama Kassandr
 
 ---
 
