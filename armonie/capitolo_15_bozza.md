@@ -58,17 +58,11 @@ Ephram rise. Padre Herrera gli piacque subito.
 
 «Il suo predecessore non ci ha mai provato?» chiese Ephram.
 
-«Padre Gallagher? Era un sant'uomo, ma aveva altre priorità. Il tetto, il riscaldamento, il catechismo.» Herrera sorrise. «E poi, a quanto ho capito, per un certo periodo questa chiesa la divideva con la comunità ebraica. Immagino che decidere a chi spettasse un organo sarebbe stato un problema teologico che nessuno voleva affrontare.»
+«Padre Patrick? Era un sant'uomo, ma aveva altre priorità. Il tetto, il riscaldamento, il catechismo.» Herrera sorrise. «E poi, quando una cosa tace per trent'anni, smetti di sentirne il silenzio. Diventa un mobile. Ci vuole uno che arriva da fuori per accorgersene.»
 
-Ephram sentì un piccolo sorriso salirgli alle labbra.
+Ephram sentì un piccolo sorriso salirgli alle labbra. Uno che arriva da fuori. Lo sapeva bene, cosa voleva dire.
 
-Lo ricordava, quel periodo. Il parroco che portava via la croce dall'altare con una naturalezza disarmante, e il rabbino che arrivava con la sua Stella di David grande quanto un tostapane. E lui, quindicenne, con le cuffie e il broncio, che entrava sempre quando i cristiani stavano uscendo. E sopra tutti loro, sempre, quell'organo. Immobile. Spento. Come un vecchio che dorme in un angolo durante una festa.
-
-«Io c'ero» disse. «In quel periodo. Venivo qui il venerdì sera.»
-
-Herrera lo guardò con interesse genuino. «Davvero? Allora un giorno me lo deve raccontare. Nell'archivio della parrocchia ci sono solo i registri e qualche fotografia. Ma i registri non dicono com'era.»
-
-«Com'era?» Ephram ci pensò. «Un po' buffo. E freddo. Proprio come adesso.»
+Anche lui se lo ricordava così, quell'organo. Da ragazzo, le poche volte che era entrato a St. Mary, con le cuffie al collo e il broncio di chi è stato trascinato lì, aveva alzato gli occhi verso la cantoria e l'aveva visto lassù, sempre uguale. Immobile. Spento. Come un vecchio che dorme in un angolo durante una festa.
 
 ---
 
@@ -132,9 +126,47 @@ Poi tolse le mani e si alzò.
 
 ---
 
+A mezzogiorno mangiarono sui gradini della chiesa, con due panini comprati da Sam e un sole pallido che non scaldava quasi niente.
+
+La piazza era tranquilla. Un furgone delle consegne davanti alla ferramenta, due signore con le borse della spesa, un cane che annusava i lampioni. Neil masticò in silenzio per un po', con i gomiti sulle ginocchia, guardando davanti a sé.
+
+Poi disse: «Senti, è da venerdì che te lo voglio chiedere.»
+
+«Spara.»
+
+«Al consiglio. Quella storia della chiesa, delle funzioni ebraiche.» Si pulì le mani sui jeans. «Io quegli anni lì dentro ci ho passato metà delle mie domeniche, tra la messa e il resto. E non mi ricordo di averti mai visto.»
+
+Ephram rimase un momento con il panino a mezz'aria. Poi rise, piano, e abbassò lo sguardo sui gradini.
+
+«Il rabbino saliva da Denver per le feste grandi. Due, tre volte l'anno. Qui non c'era nient'altro, e il vostro parroco prestava la chiesa.» Fece una pausa. «E io non c'ero nemmeno tutte quelle volte.»
+
+«E la croce? La Stella di David grande quanto un tostapane?»
+
+«La croce la toglievano davvero.» Un'altra pausa. «Il tostapane era un po' più piccolo.»
+
+Neil lo guardò, a metà tra il divertito e lo scandalizzato. «Quindi hai abbellito. Davanti a tutto il consiglio comunale.»
+
+«Mi serviva una bella storia. Avevo davanti mezza città che mi guardava come un alieno.» Ephram alzò le spalle. «Noi musicisti lo chiamiamo arrangiamento.»
+
+«Noi appaltatori lo chiamiamo preventivo gonfiato.»
+
+Risero tutti e due, e una delle signore con le borse si voltò a guardarli. Poi Neil tornò serio, con gli occhi sul portone della chiesa.
+
+«Comunque ha funzionato. Il voto l'abbiamo vinto anche per quella storia.»
+
+«Lo so.»
+
+Neil annuì. Accartocciò la carta del panino, la girò un paio di volte tra le dita.
+
+«Ho detto a Jeremy di venire, dopo la scuola» disse, senza guardarlo. «Non so se verrà.»
+
+Lo disse con il tono di chi si prepara già alla delusione, come se l'avesse provata così tante volte da conoscerne a memoria la forma.
+
+---
+
 Jeremy arrivò alle tre e mezza.
 
-Ephram non se l'aspettava. Neil glielo aveva detto, a pranzo, davanti a due panini mangiati sui gradini della chiesa: *Gli ho detto di venire dopo la scuola. Non so se verrà.* Lo aveva detto con il tono di chi si prepara già alla delusione, come se l'avesse provata così tante volte da conoscerne a memoria la forma.
+Ephram non se l'aspettava, e forse nemmeno Neil.
 
 Invece il portone si aprì, e sulla soglia comparve una figura in felpa grigia, il cappuccio alzato e lo zaino su una spalla.
 

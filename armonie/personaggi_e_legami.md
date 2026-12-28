@@ -158,3 +158,5 @@ Scheda ricavata dalla rilettura dei capitoli pubblicati. Il riferimento tra pare
 - **Venerdì alle 16:** consiglio cittadino, l'organo approvato, Harold, il nome di Amy; la sera in famiglia, il messaggio a Owen (capp. 10–11).
 - **Sabato:** il mercato (cap. 12).
 - *Nota:* la cronologia torna grazie alla correzione del cap. 7, dove «Tra quattro giorni» è diventato «Venerdì».
+- **Padre Tomás Herrera:** parroco di St. Mary, sulla cinquantina, da Albuquerque, a Everwood da quattro anni. Caldo, pratico, ironico. È lui ad aver chiesto a Neil di salvare l'organo (cap. 15). Il predecessore era padre Patrick.
+- **Frank Kovač:** organaro di Leadville, vecchio amico di Ephram (vedi bibbia §9-bis).
