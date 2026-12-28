@@ -1,6 +1,6 @@
 # CÒRYA – Cronache della luce lontana · Bibbia del mondo
 
-*Romanzo hard sci-fi generazionale e circolare. Documento di riferimento con tutto ciò che è stato deciso finora.*
+*Romanzo di fantascienza generazionale e circolare: un mix di space opera e fantascienza hard (decisione del 27/12/2026). Documento di riferimento con tutto ciò che è stato deciso finora.*
 *Titolo definitivo: **Còrya – Cronache della luce lontana** (accento sulla prima sillaba: Còrya). La nave dei Sintyr si chiama ancora **Eagle**: titolo del romanzo e nome della nave sono due cose separate.*
 *Metodo di lavoro: l'autore propone un elemento alla volta, che viene analizzato in chiave hard sci-fi e aggiunto ai "fatti stabiliti", controllando la coerenza con quelli precedenti.*
 
@@ -26,6 +26,20 @@ Il **prologo**, il registro vocale di **Nill Aldren**, marinaio della Helios Del
 
 ---
 
+### Tono e genere
+Dal 27/12/2026 il romanzo è un **mix di space opera e fantascienza hard**. L'ossatura della storia non cambia; cambia il modo di raccontarla.
+1. **La scienza è colore, non lezione.** Le idee hard restano, perché rendono il mondo unico (i Sintyr che pensano al freddo, la nave fatta di stazioni morte), ma si mostrano in una riga, dentro l'azione. Niente conti in pagina, niente paragrafi di spiegazione.
+2. **Ogni capitolo ha un conflitto e un gancio**: qualcosa deve succedere, e l'ultima pagina spinge alla successiva. Serve anche alla pubblicazione a capitoli.
+3. **Tre motori che si alternano:** l'azione (pericoli, fughe, scontri), l'intrigo (fazioni, tradimenti, segreti), le emozioni (legami, perdite, scelte difficili).
+4. **Scala grande:** mondi, flotte, civiltà, tempi lunghi.
+5. Le verifiche della sezione 20 sono **plausibilità di fondo**: si usano quando servono, non sono più un obbligo.
+
+**Nelle tre parti:**
+- **Parte 1:** i contrari alla partenza sono una vera fazione, i **Fedeli al Voto**, pronta al sabotaggio. È anche un depistaggio: quando a bordo cominceranno guasti e deriva, tutti sospetteranno i Fedeli e non l'entità. La lotta per il timone tra lucidi e corrotti diventa un thriller di ammutinamento.
+- **Parte 2:** il viaggio della Helios Prime è un'avventura di esplorazione: i Velari, la ricerca della città nave, la bolla.
+- **Parte 3:** il ritorno su un Corya cambiato e la guerra contro l'entità, fino al sacrificio finale.
+- **Cornice:** l'epoca di Nill, con le dispute tra i mondi della Federazione, dà il sapore politico.
+
 ## 2. Ambientazione
 
 ### Il Sole
@@ -48,7 +62,14 @@ Il **prologo**, il registro vocale di **Nill Aldren**, marinaio della Helios Del
 - La Maior è guidata da **Tolhom**, che porta il titolo religioso di **Custode del Voto**.
 - Il nome è un'erosione di *Tolomeo*: l'astronomo del sistema geocentrico, in cui tutto ruota attorno a casa (l'immagine stessa del voto di non lasciare il Sole), e il nome dei re che fondarono la Biblioteca di Alessandria (eco con Hypatia). Il doppio senso va recuperato con un solo accenno nel testo, per esempio un ricordo di Aldrin.
 - È lui ad **autorizzare la partenza**: l'ultimo atto di un guardiano che tradisce la propria fede per salvarla. Poi **resta indietro**, sulla stazione che muore lentamente.
-- *(Proposto)* Dà voce ai Sintyr contrari alla partenza prima di cedere: il dubbio entra nel romanzo dalla prima pagina e torna nei Sintyr contrari della Parte 2.
+- Lascia parlare i contrari prima di cedere: il dubbio entra nel romanzo dalla prima pagina e torna nei Sintyr contrari della Parte 2.
+
+### I Fedeli al Voto
+- Fazione dei Sintyr della Maior contrari alla partenza: **quarantuno** su poco più di duecento.
+- Li guida **Kassandr** *(nome proposto)*, erosione di *Cassandra*, la profetessa a cui nessuno crede: i suoi avvertimenti sono giusti, ma per le ragioni sbagliate. Femminile, per la regola del genere dal nome.
+- Argomenti: il voto è una promessa, non una legge; i Sintyr devono custodire, non creare; le parti eretiche dell'Eagle; gli avvertimenti dell'Archivio contro i progetti FTL.
+- Al Concilio del capitolo 1 escono dalla cavità prima del *votum solvo*: *«Noi resteremo. Qualcuno deve pur restare, quando tutti se ne vanno.»*
+- **Lo scudo manomesso:** alla fine del capitolo 1 Talos scopre sulla cupola di ghiaccio dell'Eagle una crepa troppo dritta: *«Le crepe non sono mai dritte. Questa l'ha fatta qualcuno.»* *(Da decidere: chi l'ha fatta davvero. I sospetti cadranno sui Fedeli.)*
 
 ### Posizione e fisica della stazione
 - Nella Nube di Oort interna, a circa **10.000 UA**.
@@ -660,7 +681,9 @@ Il tempo diventa sempre più protagonista.
 
 ---
 
-## 20. Verifiche hard già fatte
+## 20. Plausibilità di fondo (verifiche hard già fatte)
+
+*Dal 27/12/2026 queste verifiche sono plausibilità di fondo da usare quando servono, non vincoli obbligatori (vedi Tono e genere, sezione 1).*
 
 | Grandezza | Valore | Esito |
 |---|---|---|
@@ -716,7 +739,7 @@ Il tempo diventa sempre più protagonista.
 
 **Eagle ed equipaggio**
 - La Eagle porta l'archivio originale o una copia?
-- Tutti i Sintyr sono d'accordo con la partenza?
+- Chi ha manomesso lo scudo dell'Eagle? Che cosa fanno i Fedeli al Voto dopo la partenza?
 - Chi è Helios (lignaggio, posizione)?
 - Il comando costa usura fisica al Capitano?
 - Isaak sa di essere corrotto? Qualcuno lo segue per fede?
@@ -923,6 +946,9 @@ Il tempo diventa sempre più protagonista.
 167. La Parte 1 è narrata in terza persona e al passato remoto; la voce di Talos affiora raramente
 168. I dialoghi usano i caporali « »
 169. Il capitolo 1 segue il punto di vista di Aldrin
+170. Il romanzo è un mix di space opera e fantascienza hard: la scienza è colore, ogni capitolo ha un conflitto e un gancio
+171. I contrari alla partenza formano la fazione dei Fedeli al Voto (quarantuno Sintyr della Maior)
+172. Alla fine del capitolo 1 Talos scopre che lo scudo di ghiaccio dell'Eagle è stato manomesso
 
 ---
 

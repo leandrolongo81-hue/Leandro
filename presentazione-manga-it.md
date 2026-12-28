@@ -22,4 +22,3 @@ Ma non tutto ciò che li attende è scritto nei progetti degli antichi. Sarà l'
 ### Note dell'autore (facoltative)
 
 - La copertina è stata realizzata con l'aiuto di un'intelligenza artificiale.
-- Il romanzo è un'opera originale di fantascienza "hard": la scienza che vi compare è il più possibile realistica.
