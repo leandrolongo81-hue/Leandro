@@ -64,9 +64,11 @@ La **rinascita di Ephram**, la **ciclicità delle cose** e la **commistione tra 
 ---
 
 ## 7. La crisi a doppio fronte
-- **La causa.** Una **leggerezza di Ephram**: entusiasta del campione di Jeremy, lo fa ascoltare o lo lascia sul computer dell'aula senza permesso. Uno studente lo registra e lo pubblica.
+- **La causa.** Una **leggerezza di Ephram**: nel cap. 13 trascina il file di Jeremy sul desktop del computer della cattedra («Domani lo sposto sul mio portatile», e non lo fa), su un computer che non usa solo lui. Gli aveva promesso «non farlo sentire a nessuno».
+- **Come esce davvero (la verità, cap. 21).** Il **supplente** che prende le classi di Ephram nei suoi giorni liberi (il primo è nel cap. 15: il documentario sui Beatles) trova il file, lo ascolta, non resiste e lo fa sentire a un'altra classe come esempio di «musica elettronica fatta da un ragazzo come voi», convinto che sia materiale didattico. Uno studente lo registra con il telefono e lo pubblica sui social. Nessun cattivo: un incidente a catena. Il supplente è ingenuo, non colpevole; **la colpa vera è di Ephram**, che ha lasciato il file lì.
+- **Il sospettato sbagliato (nella mente di Ephram).** Il **ragazzo di Lily**: compagno di classe di Lily, studente di Ephram in Teoria Avanzata (con Danny Kowalski), e della comitiva dell'Everbrew. Ephram è convinto che abbia visto il file per caso e non abbia resistito alla bravata. Il sospetto ha una logica: la lavagna interattiva proietta lo schermo della cattedra, e durante una lezione sul desktop si è vista l'icona del file (tipo «Jeremy_demo») davanti a tutta la classe, con il ragazzo in prima fila. Ma è soprattutto gelosia travestita da sospetto. Il nome del ragazzo si decide con la struttura del cap. 16.
 - **Fronte Jeremy.** Jeremy si sente tradito: la sua musica, con dentro il frammento di pianoforte, viene esposta davanti a tutti, come al concorso. Neil interrompe la collaborazione, l'organo è a rischio, la preside convoca Ephram, Jeremy smette di venire a scuola. In paese il pezzo piace, e questo ferisce Jeremy ancora di più.
-- **Fronte Lily.** Ephram, geloso, accusa ingiustamente il ragazzo e gli amici di Lily. Lei si richiude e lo chiama «fratellastro».
+- **Fronte Lily.** Ephram, geloso e convinto di avere una prova, accusa ingiustamente il ragazzo e gli amici di Lily. Lei si richiude e lo chiama «fratellastro».
 - **La consapevolezza.** Delia gli dice: «Sai chi mi ricordi? Papà.» Ephram va a Brown Street a «parlare» con Andy, come Andy parlava con Julia.
 - **I riavvicinamenti.** Prima Lily («fratello»), che gli dà un elemento per capire Jeremy. Poi Jeremy, a Denver.
 

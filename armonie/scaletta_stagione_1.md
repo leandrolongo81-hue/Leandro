@@ -39,9 +39,10 @@ Capitoli già scritti: 1–10 pubblicati; 11 «Le cose non dette» pronto (vener
 - 📞 La sera, telefonata a **Frank Kovač** a Leadville: «Ephram Brown. Pensavo fossi sparito dalla faccia della terra.» Una pausa in cui nessuno dei due dice quello che pensa.
 
 ### Cap. 16: l'Everbrew (il caffè promesso)
+- 🎹 Seme da piantare (in Teoria Avanzata, prima o dopo l'Everbrew): durante una lezione Ephram apre qualcosa sulla lavagna interattiva e sul desktop proiettato si vede per un attimo l'icona del file di Jeremy. Il ragazzo di Lily è in prima fila. Ephram non ci fa caso; se ne ricorderà nel cap. 19.
 - 🎹 Neil mantiene la promessa del caffè e parla di sé: la sua infanzia a Everwood, il padre che andava in municipio, il lavoro, la fatica di crescere un figlio da solo. Quando Ephram chiede della madre di Jeremy, Neil si chiude: «Non è qui. È una storia lunga.» Cambia discorso. **Nessun dettaglio**: Denver, il concorso e la partenza restano tutti per la scena al teatro.
 - 🎹 Ephram riconosce in Neil un padre che fatica a raggiungere il figlio, come Andy, senza dirlo.
-- 👧 Nello stesso locale Ephram vede Lily seduta con un ragazzo, e non è Jeremy. **La falsa pista crolla.** Al suo posto nasce la gelosia vera. Ephram, tra sé o a Delia: «Era meglio se avesse avuto un segreto con Jeremy.»
+- 👧 Nello stesso locale Ephram vede Lily seduta con un ragazzo, e non è Jeremy. Lo riconosce: è un compagno di classe di Lily, suo studente in Teoria Avanzata, della comitiva dell'Everbrew. **La falsa pista crolla.** Al suo posto nasce la gelosia vera, che per ora tiene dentro. Ephram, tra sé o a Delia: «Era meglio se avesse avuto un segreto con Jeremy.» (Nome del ragazzo da decidere.)
 
 ### Cap. 17: le canne d'organo (le serate in chiesa)
 - 🎹 **Arriva Frank Kovač** da Leadville con il suo furgone: restaurare tutto richiede mesi, quindi l'elettro-organo diventa il progetto vero. Frank diffida dell'elettronica e si scontra con Jeremy, poi se ne innamora. Al massimo un'occhiata o una domanda su Owen, che Ephram chiude subito.
@@ -52,13 +53,13 @@ Capitoli già scritti: 1–10 pubblicati; 11 «Le cose non dette» pronto (vener
 ## Parte seconda: la caduta (capp. 18–22)
 
 ### Cap. 18: troppo entusiasmo
-- 🎹 Il progetto avanza. La sindaca Caroline vuole una presentazione, e Ephram, entusiasta del talento di Jeremy, **fa ascoltare il campione** (a un collega come Sarah Jenkins, in classe come esempio, o lo lascia sul computer dell'aula) senza chiedergli il permesso. **È un gesto a fin di bene.**
+- 🎹 Il progetto avanza. La sindaca Caroline vuole una presentazione, Frank e Jeremy lavorano bene insieme, ed Ephram, preso dall'entusiasmo, passa sempre più tempo in chiesa. Un altro giorno libero, e di nuovo il supplente nella sua aula. Il file di Jeremy è ancora sul desktop della cattedra: Ephram non l'ha mai spostato. (Il lettore non vede il supplente ascoltarlo: al massimo un dettaglio ambiguo.)
 - 🏠 Sembra tutto perfetto: il momento più alto prima della caduta.
 - Chiusura: qualcuno, all'Everbrew, fa partire dal telefono una musica che Ephram riconosce.
 
 ### Cap. 19: in rete
 - 🎹 Il campione circola in rete e in paese piace: «chi è questo ragazzo?». Jeremy affronta Ephram: «Ti avevo detto di non farlo sentire a nessuno.» Se ne va, e stavolta non è un gesto di sfuggita: è una porta sbattuta.
-- 👧 Ephram, cercando un colpevole, sospetta il gruppo dell'Everbrew e il ragazzo di Lily. È la gelosia travestita da sospetto. Lo accusa davanti a lei.
+- 👧 Ephram, cercando un colpevole, si ricorda dell'icona proiettata sulla lavagna e del ragazzo di Lily in prima fila. Sospetta lui e la comitiva dell'Everbrew: la «bravata» di uno che ha visto il file per caso. È la gelosia travestita da sospetto, con una prova che sembra solida. Lo accusa davanti a Lily.
 
 ### Cap. 20: fratellastro
 - 👧 Lily si richiude, le cuffie tornano, e gli dice «fratellastro», apposta.
@@ -66,7 +67,7 @@ Capitoli già scritti: 1–10 pubblicati; 11 «Le cose non dette» pronto (vener
 - 📱 Ephram, solo, scrive a Owen e non invia.
 
 ### Cap. 21: sei come papà
-- 🎹 Ephram scopre che il file è uscito per colpa sua: lo studente l'ha preso dal suo computer, o l'ha registrato a lezione. Il ragazzo di Lily non c'entra niente.
+- 🎹 Ephram scopre la verità: è stato il **supplente**, che ha trovato il file sul desktop, non ha resistito e l'ha fatto ascoltare a un'altra classe come esempio, in buona fede; uno studente l'ha registrato con il telefono e pubblicato. Il ragazzo di Lily non c'entra niente. E la colpa vera è di Ephram: il file l'ha lasciato lui su un computer di tutti, dopo aver promesso «non farlo sentire a nessuno».
 - 🏠 Delia: «Sai chi mi ricordi? Papà.»
 - 🏠 Notte a **Brown Street**: Ephram parla con Andy davanti alla targa, come Andy parlava con Julia. Capisce il padre dall'interno.
 - 🏠 Facoltativo: Harold, burbero e saggio, sulla strada di Ephram.
