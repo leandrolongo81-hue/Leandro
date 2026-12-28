@@ -1,4 +1,4 @@
-# Capitolo 15: La voce delle canne
+# Capitolo 15: St. Mary
 
 Alle nove in punto, mentre a scuola qualcun altro faceva l'appello della sua classe del primo anno, Ephram parcheggiò la station wagon davanti a St. Mary.
 
