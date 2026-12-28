@@ -58,7 +58,7 @@ Ephram rise. Padre Herrera gli piacque subito.
 
 «Il suo predecessore non ci ha mai provato?» chiese Ephram.
 
-«Padre Patrick? Era un sant'uomo, ma aveva altre priorità. Il tetto, il riscaldamento, il catechismo.» Herrera sorrise. «E poi, quando una cosa tace per trent'anni, smetti di sentirne il silenzio. Diventa un mobile. Ci vuole uno che arriva da fuori per accorgersene.»
+«Padre O'Connell? Era un sant'uomo, ma aveva altre priorità. Il tetto, il riscaldamento, il catechismo.» Herrera sorrise. «E poi, quando una cosa tace per trent'anni, smetti di sentirne il silenzio. Diventa un mobile. Ci vuole uno che arriva da fuori per accorgersene.»
 
 Ephram sentì un piccolo sorriso salirgli alle labbra. Uno che arriva da fuori. Lo sapeva bene, cosa voleva dire.
 
@@ -138,7 +138,7 @@ Poi disse: «Senti, è da venerdì che te lo voglio chiedere.»
 
 Ephram rimase un momento con il panino a mezz'aria. Poi rise, piano, e abbassò lo sguardo sui gradini.
 
-«Il rabbino saliva da Denver per le feste grandi. Due, tre volte l'anno. Qui non c'era nient'altro, e il vostro parroco prestava la chiesa.» Fece una pausa. «E io non c'ero nemmeno tutte quelle volte.»
+«Il rabbino saliva da Denver per le feste grandi. Due, tre volte l'anno. Qui non c'era nient'altro, e il vecchio padre O'Connell prestava la chiesa.» Fece una pausa. «E io non c'ero nemmeno tutte quelle volte.»
 
 «E la croce? La Stella di David grande quanto un tostapane?»
 
