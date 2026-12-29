@@ -43,7 +43,13 @@ Dal 27/12/2026 il romanzo è un **mix di space opera e fantascienza hard**. L'os
 ### Nessuna temperatura in pagina (decisione del 28/12/2026)
 - Nel racconto non compare **nessun riferimento alla temperatura** come meccanica: niente "calore concesso", niente pensiero lento al freddo, niente costi del calore, niente gradi Kelvin nelle intestazioni.
 - I Sintyr si raccontano come **esseri viventi**, con pensieri, gesti ed emozioni, senza spiegare come funzionano. L'unica regola fisica che compare in pagina: **non hanno bisogno d'aria**.
-- Il clima normale dei mondi (pioggia, inverno, ghiaccio) resta: è paesaggio, non tema.
+- Il clima normale dei mondi (pioggia, inverno, neve) resta: è paesaggio, non tema.
+
+### Materiali (decisione del 29/12/2026)
+- Nel rispetto della space opera, con un po' di sospensione dell'incredulità, **il ghiaccio non è un materiale da costruzione**. La **Maior è scavata nella pietra nera** di un antico nucleo: pozzo, cavità, pareti. Le voci dei Sintyr si avvertono anche come vibrazioni nella pietra (da usare con misura, due o tre volte per capitolo).
+- La **cupola di prua dell'Eagle è lo scudo**, ed è di **cristallo**, come sulla copertina.
+- **Il ghiaccio appartiene solo a Corya**, il pianeta prigione: il mondo gelato e muto che la luce trasforma.
+- Eco voluta: il monumento di Trankyl è una lastra di **pietra scura**, e Nill vede Talos fatto della stessa pietra. I Padri vengono da una casa di pietra, e i Coryani l'hanno ricordata senza saperlo.
 
 ### Silenzio e luce, gli elementi centrali
 Il romanzo va **dal silenzio alla luce**.
@@ -82,14 +88,14 @@ Il romanzo va **dal silenzio alla luce**.
 - Li guida **Kassandr**, erosione di *Cassandra*, la profetessa a cui nessuno crede: i suoi avvertimenti sono giusti, ma per le ragioni sbagliate. Femminile, per la regola del genere dal nome.
 - Argomenti: il voto è una promessa, non una legge; i Sintyr devono custodire, non creare; le parti eretiche dell'Eagle; gli avvertimenti dell'Archivio contro i progetti FTL.
 - Al Concilio del capitolo 1 escono dalla cavità prima del *votum solvo*: *«Noi resteremo. Qualcuno deve pur restare, quando tutti se ne vanno.»*
-- **Lo scudo manomesso:** alla fine del capitolo 1 Talos scopre sulla cupola di ghiaccio dell'Eagle una crepa troppo dritta: *«Le crepe non sono mai dritte. Questa l'ha fatta qualcuno.»* *(Da decidere: chi l'ha fatta davvero. I sospetti cadranno sui Fedeli.)*
+- **Lo scudo manomesso:** alla fine del capitolo 1 Talos scopre sulla cupola di cristallo dell'Eagle una crepa troppo dritta: *«Le crepe non sono mai dritte. Questa l'ha fatta qualcuno.»* *(Da decidere: chi l'ha fatta davvero. I sospetti cadranno sui Fedeli.)*
 
 ### Posizione e fisica della stazione
 - Nella Nube di Oort interna, a circa **10.000 UA**.
 - Flusso solare ~2/100.000.000 di quello terrestre: il fotovoltaico è inutile.
 - Il Sole visto da lì è un punto di magnitudine ~ −7,5.
 - Periodo orbitale ~1 milione di anni.
-- Energia da fusione (deuterio dai ghiacci cometari) o fissione.
+- Energia da fusione o fissione.
 - Economia: volatili (acqua, ammoniaca, metano, CO) e carbonio abbondantissimi, **metalli rarissimi**. Il ferro vale più dell'acqua.
 
 ### Il cielo
@@ -152,18 +158,18 @@ Il romanzo va **dal silenzio alla luce**.
 - **Ultimo gioiello ingegneristico** dei Sintyr, ancorata alla stazione.
 - Il nome cita il modulo lunare dell'Apollo 11: la prima Eagle portò gli umani su un altro mondo, l'ultima vuole riportarli in vita sotto un'altra stella.
 - Il nome **non descrive la forma**, ma lo scopo: anche il modulo lunare dell'Apollo somigliava a un insetto, non a un'aquila. I Sintyr scelgono un nome sacro dell'archivio, non un nome descrittivo. *(Proposto: un personaggio può notare che la nave non somiglia a un'aquila, come non le somigliava la prima.)*
-- **Aspetto** (fissato con la copertina): nave massiccia e riconoscibile, lunga chilometri e larga circa un sesto della lunghezza, scafo scuro a più livelli, grande cupola a prua che cattura la luce, anello FTL a metà scafo collegato da bracci robusti, blocco motori con più ugelli spenti. Pochissime luci: a bordo sono in tredici. **Niente pannelli solari:** a 10.000 UA la luce del Sole è circa cento milioni di volte più debole che sulla Terra. *(Da decidere: se la cupola è lo scudo di ghiaccio, ghiaccio trasparente, o una struttura dietro lo scudo.)*
+- **Aspetto** (fissato con la copertina): nave massiccia e riconoscibile, lunga chilometri e larga circa un sesto della lunghezza, scafo scuro a più livelli, grande cupola a prua che cattura la luce, anello FTL a metà scafo collegato da bracci robusti, blocco motori con più ugelli spenti. Pochissime luci: a bordo sono in tredici. **Niente pannelli solari:** a 10.000 UA la luce del Sole è circa cento milioni di volte più debole che sulla Terra. La cupola è lo scudo, di cristallo.
 - Costruita **seguendo progetti FTL umani trovati nell'archivio**, eseguiti senza capirne la fisica. Per i Sintyr non è innovazione ma obbedienza agli Antenati: la scappatoia teologica.
 - I progetti erano incompleti: le parti mancanti, inventate dai Sintyr, sono considerate **eretiche** e sono le **meno affidabili**. Sono anche il sospetto più naturale quando la rotta comincia a derivare: un ottimo depistaggio per l'entità.
 - Costruita con i **metalli delle stazioni morte**: è fatta dei cadaveri della civiltà Sintyr ed è irripetibile.
-- Motore a **fusione** di deuterio per le manovre all'arrivo. Scudo frontale di **ghiaccio cometario** contro la polvere interstellare.
+- Motore a **fusione** di deuterio per le manovre all'arrivo. Lo **scudo** è la grande **cupola di cristallo** di prua, che protegge dalla polvere interstellare.
 - Ha un'**IA di bordo** distinta dall'equipaggio, che controlla navigazione, sensori e fabbricatori.
 
 ### Il viaggio FTL
 - **Catena di salti** di circa 5 anni luce ciascuno. Il primo parte dalla Nube di Oort, dove lo spazio è abbastanza piatto. Non si può saltare vicino a una stella.
 - Durante il salto l'equipaggio è **spento**: nessuna mente resta accesa attraverso il salto.
 - Dopo ogni salto l'**anello deve ricaricarsi** per ~4 settimane. I Sintyr si risvegliano confusi, poi tornano lucidi; alla fine si decide il salto successivo. Il Capitano può scegliere di aspettare.
-- Ghiaccio e metalli bastano per un **numero limitato di salti**, appena sufficiente. **Viaggio senza ritorno.**
+- Metalli e combustibile bastano per un **numero limitato di salti**, appena sufficiente. **Viaggio senza ritorno.**
 - La nave emerge a ~150 UA dalla stella di arrivo, per non sterilizzare il pianeta con le particelle accumulate dal salto.
 - **Problema aperto dell'avvicinamento:** coprire 150 UA in 2 mesi richiede ~0,34 g e un Δv di ~17.000 km/s, cioè decine di terawatt al motore. Sarebbe la fase più lunga e più esposta. Soluzioni: avvicinamento lungo a bassa spinta (anni), oppure equipaggio **spento anche durante la frenata**, il che crea una terza finestra di vulnerabilità per l'entità. *(Da decidere.)*
 
@@ -299,7 +305,7 @@ Ogni fondatore dà il nome a un **Cluster** (la famiglia, come una *gens* romana
 - *(Proposto)* Per legge su Corya solo i Sintyr possono essere menti: nessuna IA digitale può diventarlo. È l'eredità della paura dell'entità, nascosta nella tecnologia incompresa.
 
 ### La missione di Roa (anno 1000 d.R.)
-- **Roa:** una luna di ghiaccio sporco ai confini del sistema, contesa da due mondi vicini da prima che Nill nascesse. *(Proposto: è una luna del gigante gassoso Ade.)*
+- **Roa:** una luna di **roccia grigia** ai confini del sistema, contesa da due mondi vicini da prima che Nill nascesse **per i suoi giacimenti di metalli**. Eco con i Sintyr, che smontarono le stazioni morte per gli ultimi metalli. *(Possibilità per più avanti, non decisa: gli scavi su Roa riportano alla luce qualcosa legato all'entità.)* *(Proposto: è una luna del gigante gassoso Ade.)*
 - La **Helios Delta** porta a Roa il **Legato**, delegato del governo centrale della federazione, con due segretari.
 - A bordo: 22 membri d'equipaggio, il comandante, il nostromo, il Legato e i segretari, e **Talos**, il Sintyr di bordo.
 - La nave spinge per metà viaggio e frena per l'altra metà: a bordo c'è sempre una gravità leggera.
@@ -338,7 +344,7 @@ Ogni fondatore dà il nome a un **Cluster** (la famiglia, come una *gens* romana
 - Ha preso il controllo di alcune funzioni dell'IA della nave e corrompe alcuni Sintyr dall'interno. I corrotti **potrebbero non saperlo**.
 - **Devia la rotta gradualmente**, salto dopo salto, e **falsifica i sensori**. 1 secondo d'arco di errore su un salto di 5 anni luce = ~1,5 UA di scarto.
 - Finestre di vulnerabilità: durante i salti (equipaggio spento), nei primi giorni dopo il risveglio (equipaggio confuso) e forse durante l'avvicinamento a fusione.
-- Come può essere scoperta: osservazione delle stelle con strumenti ottici manuali, la posizione del Sole alle spalle (a 25 anni luce è una stella di magnitudine ~3,5), il consumo reale del ghiaccio dello scudo, tempi di ricarica anomali, la destinazione che si rivela una **stella doppia**.
+- Come può essere scoperta: osservazione delle stelle con strumenti ottici manuali, la posizione del Sole alle spalle (a 25 anni luce è una stella di magnitudine ~3,5), l'usura reale della cupola, tempi di ricarica anomali, la destinazione che si rivela una **stella doppia**.
 
 ### La lotta per il timone
 - Le correzioni, e i tentativi di correzione, sono opera dei **Sintyr ancora lucidi**, con mezzi manuali, perché i sensori sono falsificati. Sono correzioni lente e imprecise.
@@ -730,7 +736,6 @@ Il tempo diventa sempre più protagonista.
 - Roa è una luna del gigante gassoso Ade?
 
 **Per la prima parte (e per lo stile del prologo)**
-- Se la cupola di prua dell'Eagle è lo scudo di ghiaccio o un'altra struttura.
 - Quali Sintyr seguire, oltre ad Aldrin, nei capitoli della Parte 1. *(Proposto: uno di loro corrotto senza saperlo.)*
 - Quanti salti fa davvero la Eagle prima di arrivare, e dopo quale salto i lucidi si accorgono che qualcosa non va.
 - L'avvicinamento a Corya: l'equipaggio è spento durante la frenata a fusione?
@@ -810,7 +815,7 @@ Il tempo diventa sempre più protagonista.
 22. *(Da confermare)* Il comando costa usura fisica al Capitano
 23. I Sintyr eseguono la tecnologia FTL senza comprenderne la fisica. Le parti mancanti, ricostruite da loro, sono considerate eretiche e sono le meno affidabili.
 24. Il viaggio è una catena di salti di pochi anni luce, separati dalla ricarica dell'anello. Il primo salto parte dalla Nube di Oort, dove lo spazio è abbastanza piatto. Durante i salti l'equipaggio è spento.
-25. Metalli e ghiaccio bastano per un numero limitato di salti, appena sufficiente per la destinazione. Il viaggio è senza ritorno.
+25. Metalli e combustibile bastano per un numero limitato di salti, appena sufficiente per la destinazione. Il viaggio è senza ritorno.
 26. Dopo ogni salto l'anello si ricarica per ~4 settimane: i Sintyr si risvegliano confusi, poi tornano pienamente lucidi.
 27. Destinazione: una nana K a 50 anni luce
 28. Durata prevista: circa 1 anno (10 salti da 5 anni luce, ~4 settimane di ricarica ciascuno, avvicinamento da ~150 UA). Non verrà rispettata.
@@ -856,7 +861,7 @@ Il tempo diventa sempre più protagonista.
 68. *(Proposto)* I Ky'lar possiedono un FTL sicuro, che non minaccia il vuoto
 69. *(Superato il 28/12/2026: per i Sintyr non esistono limiti di temperatura)*
 70. Tutti i Sintyr scendono sul pianeta e valutano se possono adattarvisi, anche se non era la destinazione
-71. Costruiscono strutture coperte: rifugi refrigerati, in ombra o scavati nel ghiaccio
+71. Costruiscono strutture coperte: rifugi in ombra o scavati nel ghiaccio
 72. Non possono ripartire: l'IA della nave è compromessa, e dentro un sistema binario lo spazio non è abbastanza piatto per saltare
 73. Gli infetti peggiorano dopo l'atterraggio. *(Proposto: il caldo danneggia i corpi, i pezzi di ricambio infetti aumentano e la corruzione accelera.)*
 74. Uno degli infetti, Isaak, prende l'iniziativa e sembra sapere dove andare e cosa fare: è lui a condurre i corrotti verso il dispositivo
@@ -931,7 +936,7 @@ Il tempo diventa sempre più protagonista.
 143. Skrib è il sistema di trascrizione di bordo: un sistema limitato, non una mente
 144. Il marinaio del prologo è Nill Aldren, marinaio di seconda classe della Helios Delta, nato nelle Valli del Bitat di Eridu
 145. Valen è il compagno di bordo di Nill. Nill e Valen sono le due persone in tuta davanti al monumento nell'epilogo.
-146. La Helios Delta porta a Roa il Legato del governo centrale della federazione. Roa è una luna di ghiaccio ai confini del sistema, contesa da due mondi vicini.
+146. La Helios Delta porta a Roa il Legato del governo centrale della federazione. Roa è una luna di roccia grigia ai confini del sistema, contesa da due mondi vicini per i suoi metalli.
 147. A bordo della Helios Delta ci sono 22 membri d'equipaggio, il Legato, due segretari e il Sintyr Talos
 148. Sul monumento di Trankyl c'è una targa antica: «Ai Padri che vennero dal silenzio / e ai figli che partirono per non tornare»
 149. Nill era presente al Millenario quando la città nave è apparsa; nel prologo il racconto è cancellato (38 secondi)
@@ -957,7 +962,7 @@ Il tempo diventa sempre più protagonista.
 169. Il capitolo 1 segue il punto di vista di Aldrin
 170. Il romanzo è un mix di space opera e fantascienza hard: la scienza è colore, ogni capitolo ha un conflitto e un gancio
 171. I contrari alla partenza formano la fazione dei Fedeli al Voto (quarantuno Sintyr della Maior)
-172. Alla fine del capitolo 1 Talos scopre che lo scudo di ghiaccio dell'Eagle è stato manomesso
+172. Alla fine del capitolo 1 Talos scopre che lo scudo di cristallo dell'Eagle è stato manomesso
 173. Dal 28/12/2026 nel racconto non compare nessun riferimento alla temperatura: i Sintyr sono raccontati come esseri viventi, e l'unica regola fisica in pagina è che non hanno bisogno d'aria
 174. Silenzio e luce sono gli elementi centrali del romanzo: si parte dal silenzio (l'origine, la memoria, la Maior senz'aria, ciò che ascolta) e si arriva alla luce (il destino, la rinascita)
 175. Le capitali sono città sacre e istituzionali sugli altopiani (3.000–4.000 m), con templi, monumenti, Consigli e archivi e pochi abitanti. I fondatori le costruirono lassù per ritrovare il silenzio della Maior e vedere meglio le stelle
@@ -969,7 +974,10 @@ Il tempo diventa sempre più protagonista.
 181. La capo dei Fedeli al Voto si chiama Kassandr
 182. Il capitolo 1 è stato riscritto il 29/12/2026 in terza persona ravvicinata su Aldrin, con dialoghi diretti e pochi personaggi in primo piano
 183. Nel capitolo 1 Talos lascia il Concilio prima della fine, senza che nessuno se ne accorga, e poco dopo scopre la crepa dritta nello scudo
-184. Nella Maior le voci dei Sintyr si percepiscono anche come vibrazioni nel ghiaccio delle pareti
+184. Nella Maior le voci dei Sintyr si percepiscono anche come vibrazioni nella pietra delle pareti
+185. Il ghiaccio non è un materiale da costruzione: la Maior è scavata nella pietra nera; il ghiaccio appartiene solo a Corya
+186. La cupola di prua dell'Eagle è lo scudo, ed è di cristallo
+187. Roa è contesa per i suoi giacimenti di metalli
 
 ---
 

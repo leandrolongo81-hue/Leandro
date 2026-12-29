@@ -15,7 +15,7 @@
 
 La convocazione raggiunse Aldrin mentre ripassava, per l'ennesima volta, una rotta che nessuno aveva ancora deciso di percorrere.
 
-Prima la sentì nel ghiaccio: un tremito sottile che attraversò le pareti dell'osservatorio e gli salì nel corpo. Poi arrivò il segnale, breve, una frase sola.
+Prima la sentì nella pietra: un tremito sottile che attraversò le pareti dell'osservatorio e gli salì nel corpo. Poi arrivò il segnale, breve, una frase sola.
 
 *Il Custode convoca il Concilio.*
 
@@ -39,9 +39,9 @@ Aldrin distolse i sensori dalle stelle e scese.
 
 * * *
 
-Nei corridoi gli altri si muovevano già, tutti verso il basso, senza una parola. Nella Maior non c'era aria, e non ce n'era mai stato bisogno: le voci correvano nel ghiaccio delle pareti. Quel giorno il ghiaccio taceva.
+Nei corridoi gli altri si muovevano già, tutti verso il basso, senza una parola. Nella Maior non c'era aria, e non ce n'era mai stato bisogno.
 
-Il Concilio si teneva nel punto in cui la stazione era nata. Si scendeva per un pozzo stretto, scavato in un'epoca di cui restavano soltanto i segni degli attrezzi, fino a una cavità sferica dalle pareti fitte di nicchie. Un tempo, raccontavano le cronache, i Sintyr della Nube non sarebbero entrati in una sala sola. Ora erano poco più di duecento, e i posti vuoti superavano quelli occupati.
+Il Concilio si teneva nel punto in cui la stazione era nata. Si scendeva per un pozzo stretto, scavato nella pietra nera in un'epoca di cui restavano soltanto i segni degli attrezzi, fino a una cavità sferica dalle pareti fitte di nicchie. Un tempo, raccontavano le cronache, i Sintyr della Nube non sarebbero entrati in una sala sola. Ora erano poco più di duecento, e i posti vuoti superavano quelli occupati.
 
 Al centro, sospesa nel nulla, c'era la Voyager.
 
@@ -51,7 +51,7 @@ Su un fianco brillava il Disco, con la sua mappa di quattordici stelle che da mi
 
 Aldrin prese posto nelle nicchie basse, insieme al resto dell'equipaggio.
 
-Talos era già lì, in disparte, nella nicchia più vicina all'imbocco del pozzo. In trentun anni non aveva mai lasciato lo scudo per più di qualche ora; si diceva che andasse a sorvegliare la grande cupola di ghiaccio anche quando non c'era niente da sorvegliare. Quando Aldrin gli passò accanto, Talos inclinò appena la testa. Fra loro due non serviva altro.
+Talos era già lì, in disparte, nella nicchia più vicina all'imbocco del pozzo. In trentun anni non aveva mai lasciato lo scudo per più di qualche ora; si diceva che andasse a sorvegliare la grande cupola di cristallo anche quando non c'era niente da sorvegliare. Quando Aldrin gli passò accanto, Talos inclinò appena la testa. Fra loro due non serviva altro.
 
 Nel posto più vicino alla Voyager, quello che spettava all'archivista, sedeva Isaak. Era più vecchio di tutti loro, abbastanza perché il tempo avesse già cominciato a indurirgli il nome. Al suo fianco c'era Collins, l'allievo, così vicino che dall'alto dovevano sembrare una figura sola.
 
@@ -63,7 +63,7 @@ Poi Aldrin guardò dall'altra parte, e capì che il Concilio era già cominciato
 
 I Fedeli al Voto occupavano un intero settore, raccolti, schierati. Li contò senza volerlo. Quarantuno. In mezzo a loro, dritta, sedeva Kassandr. Era l'unica a non guardare la Voyager. Guardava loro, l'equipaggio, uno per uno, e quando arrivò ad Aldrin non distolse lo sguardo.
 
-Il ghiaccio vibrò. Tolhom stava scendendo.
+La pietra vibrò. Tolhom stava scendendo.
 
 * * *
 
@@ -95,7 +95,7 @@ Il giovane aprì la sezione nella propria memoria. Erano frammenti, copie di cop
 
 *... ciò che ascolta ...*
 
-Nient'altro. Per un momento, nemmeno il ghiaccio vibrò.
+Nient'altro. Per un momento, nella sala, non si mosse niente.
 
 «Gli Antenati ci hanno avvertiti.» Adesso Kassandr parlava piano. «E noi stiamo per fare esattamente ciò che ci hanno chiesto di non fare.»
 
@@ -173,14 +173,14 @@ Aldrin lo sapeva. Lo aveva cercato una volta, molti anni prima, in una sezione c
 
 Poi tornò alla Voyager, e Aldrin capì che non c'era altro da dire.
 
-Risalì il pozzo da solo. Era quasi in cima quando il ghiaccio gli tremò intorno, forte, vicinissimo, e il segnale lo raggiunse con la brutalità di una mano che afferra una spalla.
+Risalì il pozzo da solo. Era quasi in cima quando la pietra gli tremò intorno, forte, vicinissimo, e il segnale lo raggiunse con la brutalità di una mano che afferra una spalla.
 
 *Vieni allo scudo. Subito.*
 
 Era Talos.
 
-Aldrin attraversò il braccio orientale più in fretta di quanto avesse mai fatto. Lo trovò sulla prua dell'Eagle, davanti alla grande cupola, con una mano posata sul ghiaccio. La teneva ferma lì, con cura, quasi a coprire una ferita.
+Aldrin attraversò il braccio orientale più in fretta di quanto avesse mai fatto. Lo trovò sulla prua dell'Eagle, davanti alla grande cupola, con una mano posata sul cristallo. La teneva ferma lì, con cura, quasi a coprire una ferita.
 
-Alla luce del Sole lontano, Aldrin la vide anche lui. Una linea sottile, dritta, troppo dritta, che saliva nel ghiaccio dalla base della cupola fin quasi al centro.
+Alla luce del Sole lontano, Aldrin la vide anche lui. Una linea sottile, dritta, troppo dritta, che saliva nel cristallo dalla base della cupola fin quasi al centro.
 
 «Le crepe non sono mai dritte» disse Talos. «Questa l'ha fatta qualcuno.»
