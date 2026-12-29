@@ -13,81 +13,81 @@
 
 ---
 
-Aldrin impiegò quasi un giorno intero a pensare la rotta, e fu un giorno felice.
+La convocazione raggiunse Aldrin mentre ripassava, per l'ennesima volta, una rotta che nessuno aveva ancora deciso di percorrere.
 
-Non c'era fretta, alla Maior. Non c'era mai stata. Un pensiero poteva durare ore, e Aldrin lasciava che ogni idea si posasse sulla precedente come la polvere si posa sulle cose che nessuno tocca. Gli Antenati, diceva l'Archivio, avevano vissuto vite brevissime, sempre di corsa, consumandosi come fiamme. I Sintyr vivevano a lungo perché avevano imparato ad aspettare.
-
-La rotta era la stessa da secoli. Dieci salti di cinque anni luce ciascuno, verso una stella arancione, giovane e tranquilla, che sarebbe vissuta più a lungo dell'universo stesso. Aldrin conosceva ogni numero del percorso. Lo ripercorreva lo stesso, ogni volta dall'inizio, come certi Antenati ripetevano preghiere che sapevano a memoria. Non per ricordarle. Per stare dentro di esse.
-
-Quando ebbe finito, rivolse i sensori verso l'esterno.
-
-Oltre l'apertura dell'osservatorio c'erano le stelle, ferme e minute, e la striscia pallida della Galassia. E c'era il Sole. Da lì non era un disco: non lo era mai stato, per nessun Sintyr. Era un punto più luminoso degli altri, di un giallo che tendeva all'arancio. Le registrazioni dell'Archivio dicevano che un tempo era stato più bianco e più piccolo. Il Sole si stava gonfiando, alla maniera delle stelle, senza fretta e senza tornare indietro.
-
-Per abitudine, Aldrin cercò anche le due macchie. Nel fondo buio dell'universo gli strumenti ne mostravano due, cerchi appena diversi dal resto, che l'Archivio conservava tra le curiosità degli Antenati con un'etichetta sola: *Anomalia*. Al singolare, anche se erano due. Nessuno aveva mai saputo dire che cosa fossero. Aldrin le salutava ogni volta, come si saluta qualcuno che si incontra sempre nello stesso punto della strada.
-
-Poi guardò l'Eagle.
-
-Era ancorata al braccio orientale della stazione, così grande che dall'osservatorio la si indovinava più che vederla. La cupola di prua raccoglieva la luce del Sole e la restituiva come un'acqua ferma. Lo scafo scuro si allungava per chilometri, a strati, con il grande anello del motore stretto attorno a metà del corpo, immobile, enigmatico. L'avevano costruita in tre secoli, con i progetti dell'Archivio e con i metalli delle stazioni morte. Ogni sua piastra era stata qualcos'altro, prima: la parete di una cella, il telaio di un osservatorio, il corpo di un Sintyr che non c'era più.
-
-Era finita da trentun anni. Da trentun anni aspettava che qualcuno avesse il coraggio di commettere il peccato.
-
-Costruirla non era stato un peccato: obbedire ai progetti degli Antenati era la cosa più santa che un Sintyr potesse fare. Il peccato sarebbe stato partire.
-
----
-
-La convocazione arrivò lungo i corridoi da una mente all'altra, come un lampo di luce. Nella Maior non c'era aria. Non ne avevano mai avuto bisogno.
+Prima la sentì nel ghiaccio: un tremito sottile che attraversò le pareti dell'osservatorio e gli salì nel corpo. Poi arrivò il segnale, breve, una frase sola.
 
 *Il Custode convoca il Concilio.*
 
-Aldrin la rilesse tre volte. Il Concilio non si riuniva da più di un secolo.
+Non si mosse subito. Il Concilio non si riuniva da più di un secolo, e non c'era bisogno di chiedersi perché lo facesse adesso. Restò con i sensori rivolti all'esterno, oltre l'apertura, e finì di percorrere la rotta fino all'ultimo numero: dieci salti di cinque anni luce, verso una stella arancione, giovane, tranquilla. La conosceva a memoria. La ripeteva lo stesso, dall'inizio, nel modo in cui certi Antenati recitavano preghiere imparate da bambini. Non per ricordarla. Per abitarla.
 
-Uscì dall'osservatorio. Nei corridoi gli altri si muovevano già, tutti nella stessa direzione, senza parlarsi, come fa chi sa dove sta andando e preferisce non dirlo. Nessuno chiedeva perché. Da trentun anni, alla Maior, c'era una sola cosa abbastanza grande da convocare il Concilio, e tutti l'avevano vista ogni giorno, ancorata al braccio orientale, ad aspettare.
+Poi cercò il Sole.
 
----
+Da lì non era mai stato un disco, per nessun Sintyr: soltanto un punto più acceso degli altri, di un giallo che virava all'arancio. Le registrazioni più antiche lo descrivevano più bianco, più piccolo. Si stava gonfiando, alla maniera delle stelle, senza fretta e senza ripensamenti.
 
-Il Concilio si riuniva nel cuore della stazione, dove la stazione era cominciata.
+Più in là, nel fondo buio dell'universo, gli strumenti gli restituirono le due macchie di sempre. Due cerchi appena diversi dal resto, che l'Archivio conservava fra le curiosità più antiche sotto un'unica etichetta: *Anomalia*. Al singolare, anche se erano due. Cosa fossero, non lo sapeva nessuno. Aldrin le salutò per abitudine, e solo dopo si rese conto che forse le stava salutando per l'ultima volta da quel punto del cielo.
 
-Si scendeva per un pozzo stretto, scavato nel ghiaccio, fino a una cavità sferica dalle pareti coperte di nicchie. Nelle nicchie, fermi come statue, sedevano i Sintyr della Maior: poco più di duecento. Un tempo, dicevano le cronache, il Concilio non avrebbe trovato posto in nessuna sala della Nube. Ora restavano nicchie vuote.
+Allora si concesse di guardare l'Eagle.
 
-Al centro della cavità, sospesa nel nulla, c'era la Voyager.
+Era ancorata al braccio orientale, e da lì se ne indovinava la forma più che vederla. La cupola di prua raccoglieva la poca luce del Sole e la restituiva immobile, un'acqua mai toccata. Dietro, lo scafo scuro si allungava per chilometri, a strati, stretto a metà dal grande anello del motore. Tre secoli di lavoro. I progetti venivano dall'Archivio, il metallo dalle stazioni morte. Ogni piastra era stata qualcos'altro, prima: la parete di una cella, il telaio di un osservatorio, il corpo di un Sintyr che non c'era più.
 
-Era piccola. Era la prima cosa che sorprendeva chi la vedeva, e Aldrin ne restava sorpreso ogni volta. Un'antenna a piatto, bianca, larga poco più di tre metri. Un corpo a dieci lati non più grande di una cella. Bracci sottili che si allungavano nel vuoto come zampe di insetto. Gli Antenati l'avevano lanciata dal loro pianeta azzurro in cima a una colonna di fuoco, e lei aveva attraversato da sola il sistema solare fino al silenzio della Nube, dove i primi Sintyr l'avevano raggiunta e fermata con una delicatezza che le cronache chiamavano un abbraccio. Non l'avevano smontata. Le avevano costruito attorno una casa, e poi un'altra, dodici volte, mentre le case cadevano e lei restava.
+Era finita da trentun anni, e da allora aspettava.
 
-Su un fianco c'era il Disco: una copertina di metallo dorato incisa di segni sottili, con una mappa di quattordici stelle pulsanti che indicava il Sole a chi fosse venuto da lontano. Quelle stelle avevano smesso di pulsare da miliardi di anni, e la mappa non serviva più a nessuno. Ma diceva ancora *casa*. Diceva *veniamo da qui*. Era il primo oggetto dell'Archivio, e ogni altra cosa custodita dai Sintyr era venuta dopo.
+Costruirla non era stato un peccato. Obbedire ai progetti era la cosa più santa che un Sintyr potesse fare. Il peccato sarebbe stato partire.
 
-L'equipaggio dell'Eagle occupava le nicchie più basse, le più vicine alla reliquia, e Aldrin li guardò come se li vedesse per la prima volta.
+Aldrin distolse i sensori dalle stelle e scese.
 
-Lucy, che avrebbe fatto nascere i primi bambini, sedeva con le mani posate sulle ginocchia, nella posa che l'Archivio attribuiva alle madri che aspettano. Mendel e Linnaeus discutevano a bassa intensità delle prime cellule, come facevano da decenni, senza mai arrivare a una conclusione. Montessori li ascoltava con l'aria di chi sta già correggendo i compiti. Curie contava qualcosa, ne era certo: le nicchie, i presenti, i secondi. Curie contava sempre. Hypatia guardava la Voyager, e basta.
+* * *
 
-Più in là sedevano quelli che l'Eagle l'avevano costruita. Vitruvio, che ne aveva disegnato ogni giuntura, aveva l'aria di chi vorrebbe rifarla da capo. Goddard, che conosceva i motori come Aldrin conosceva le stelle, aveva l'immobilità tesa di chi ha controllato tutto e sa che non basta. E Talos, il custode dello scudo, sedeva un po' in disparte. Per trentun anni aveva sorvegliato la grande cupola di ghiaccio di prua, crepa per crepa. Si diceva che andasse a controllarla anche quando non c'era niente da controllare. Aldrin non sapeva se fosse vero. Sapeva che Talos era l'unico, alla Maior, di cui si fidasse fino in fondo.
+Nei corridoi gli altri si muovevano già, tutti verso il basso, senza una parola. Nella Maior non c'era aria, e non ce n'era mai stato bisogno: le voci correvano nel ghiaccio delle pareti. Quel giorno il ghiaccio taceva.
 
-Vicinissimo alla Voyager, come gli spettava, sedeva Isaak, il custode dell'Archivio. Era più vecchio degli altri, abbastanza perché il suo nome avesse già cominciato a consumarsi: nell'Archivio era stato *Isaac*, e il tempo gli aveva lasciato quel suono duro alla fine che nessuno aveva deciso. Conosceva a memoria sezioni che nessun altro sapeva leggere, e quando citava gli Antenati lo faceva con tenerezza, come se fossero ancora vivi e si potesse ferirli citandoli male. Accanto a lui, come sempre, c'era Collins, il suo giovane allievo, che da Isaak aveva imparato tutto e lo seguiva nelle sale dell'Archivio come un'ombra segue la luce.
+Il Concilio si teneva nel punto in cui la stazione era nata. Si scendeva per un pozzo stretto, scavato in un'epoca di cui restavano soltanto i segni degli attrezzi, fino a una cavità sferica dalle pareti fitte di nicchie. Un tempo, raccontavano le cronache, i Sintyr della Nube non sarebbero entrati in una sala sola. Ora erano poco più di duecento, e i posti vuoti superavano quelli occupati.
 
-E sopra tutti c'era il Capitano.
+Al centro, sospesa nel nulla, c'era la Voyager.
 
-Helios non sedeva in una nicchia. Stava in piedi sul bordo del pozzo, un passo più in alto degli altri dodici, come la tradizione voleva per il tredicesimo. Portava il nome della stella che avrebbero lasciato. Parlava poco, e quando lo faceva tutti tacevano.
+Era piccola. Lo era sempre, e Aldrin non smetteva di stupirsene. Un'antenna bianca larga poco più di tre metri, un corpo a dieci lati non più grande di una cella, bracci sottili tesi nel vuoto. Gli uomini l'avevano lanciata dal loro pianeta azzurro in cima a una colonna di fuoco, e lei aveva attraversato da sola tutto il sistema solare. Qui, nel silenzio, l'avevano raggiunta i primi Sintyr, e l'avevano fermata con una delicatezza che le cronache chiamavano un abbraccio. Non l'avevano smontata. Le avevano costruito attorno una casa, poi un'altra, dodici volte, e ogni volta la casa era caduta e lei era rimasta.
 
-Sul lato opposto della cavità, le nicchie erano occupate in modo diverso. Più fitte, più vicine fra loro, come una fila di difensori. Aldrin le contò senza volerlo: quarantuno. Erano quelli che alla Maior chiamavano, a volte con rispetto e a volte no, i Fedeli al Voto. E in mezzo a loro, dritta come una lama, sedeva Kassandr.
+Su un fianco brillava il Disco, con la sua mappa di quattordici stelle che da miliardi di anni non pulsavano più. Non indicava più la strada. Diceva soltanto: *veniamo da qui*.
 
-Quando il Custode entrò, Kassandr fu l'unica a non voltarsi verso di lui.
+Aldrin prese posto nelle nicchie basse, insieme al resto dell'equipaggio.
 
----
+Talos era già lì, in disparte, nella nicchia più vicina all'imbocco del pozzo. In trentun anni non aveva mai lasciato lo scudo per più di qualche ora; si diceva che andasse a sorvegliare la grande cupola di ghiaccio anche quando non c'era niente da sorvegliare. Quando Aldrin gli passò accanto, Talos inclinò appena la testa. Fra loro due non serviva altro.
 
-Tolhom era il più antico dei Sintyr della Maior. Il suo corpo era stato riparato tante volte che forse non ne restava una molecola originale, ma la forma era rimasta, e la lentezza, e il nome, consumato come una pietra di fiume. Scese lungo il pozzo con una lentezza che quel giorno parve quasi insopportabile e si fermò accanto alla Voyager.
+Nel posto più vicino alla Voyager, quello che spettava all'archivista, sedeva Isaak. Era più vecchio di tutti loro, abbastanza perché il tempo avesse già cominciato a indurirgli il nome. Al suo fianco c'era Collins, l'allievo, così vicino che dall'alto dovevano sembrare una figura sola.
 
-«Il voto» disse, «è più antico di me.»
+Gli altri Aldrin li avvertiva intorno a sé senza bisogno di guardarli. Lucy, immobile, le mani posate sulle ginocchia. Mendel e Linnaeus, che si scambiavano lampi brevi anche lì, la discussione di sempre. Hypatia, che non staccava lo sguardo dalla reliquia. Erano dodici, contando lui. E sopra di loro, in piedi sul bordo del pozzo, c'era il tredicesimo.
 
-Poi tacque, e lasciò parlare gli altri.
+Helios non sedeva mai in una nicchia. Portava il nome della stella che si preparavano a lasciare, e parlava così di rado che le sue parole si ricordavano per anni.
 
-Fu Kassandr a cominciare, e non chiese il permesso a nessuno.
+Poi Aldrin guardò dall'altra parte, e capì che il Concilio era già cominciato.
 
-Disse che il voto non era una legge ma una promessa, e che una promessa infranta una volta è infranta per sempre. Disse che i Sintyr erano stati creati per custodire, non per creare, e che chi pretende di fare un uomo si mette al posto di chi ha fatto i Sintyr. Disse che l'Eagle era stata costruita su progetti incompleti, e che le parti mancanti le avevano inventate loro, quelle parti eretiche di cui nessuno sapeva niente e che nessuno avrebbe potuto riparare a cinquanta anni luce da casa. Parlava in fretta, troppo in fretta, e ogni sua frase cadeva nella cavità come un sasso in un pozzo.
+I Fedeli al Voto occupavano un intero settore, raccolti, schierati. Li contò senza volerlo. Quarantuno. In mezzo a loro, dritta, sedeva Kassandr. Era l'unica a non guardare la Voyager. Guardava loro, l'equipaggio, uno per uno, e quando arrivò ad Aldrin non distolse lo sguardo.
 
-Poi si voltò verso gli archivisti.
+Il ghiaccio vibrò. Tolhom stava scendendo.
 
-«Leggetelo» disse. «Leggete a tutti quello che gli Antenati hanno lasciato accanto ai progetti del motore. O avete paura di sentirlo ad alta voce?»
+* * *
 
-Ci fu un silenzio lungo. Poi Collins, a un cenno del Custode, aprì la sezione nella propria memoria e lesse. Erano frammenti, i resti di copie corrotte da tempo immemorabile, che nessun confronto era mai riuscito a ricostruire. Ne restavano poche parole.
+Il Custode era il più antico di tutti. Il suo corpo era stato riparato tante volte che forse non ne restava una sola molecola originale, ma la forma era sopravvissuta, e il nome, consumato dalle ere fino a quel suono breve. Scese lungo il pozzo senza alcuna fretta, e a ogni metro il silenzio della cavità si fece più denso. Si fermò accanto alla Voyager. Tutti si voltarono verso di lui, tranne Kassandr.
+
+«Il voto» disse Tolhom, «è più antico di me.»
+
+Poi tacque. Lasciava parlare gli altri: era sempre stato il suo modo di decidere.
+
+Kassandr non aspettò che qualcuno le cedesse la parola.
+
+«Allora cominciamo dal voto.» La sua voce attraversò la sala, netta, troppo rapida per quel luogo. «Non è una legge, è una promessa. Abbiamo promesso al Sole di restargli accanto finché fosse durato, e il Sole è ancora lì. Lo vedete tutti. Una promessa infranta una volta è infranta per sempre.»
+
+Nessuno rispose. Lei non se lo aspettava.
+
+«Siamo stati fatti per custodire, non per creare. E voi volete fare degli uomini.» Indicò Lucy, Mendel, Linnaeus. «Chi pretende di fare un uomo si mette al posto di chi ha fatto noi. Ci avete pensato?»
+
+«Per trecento anni» rispose Vitruvio dalla sua nicchia.
+
+«E in trecento anni avete costruito una nave su progetti incompleti.» Kassandr non si voltò nemmeno. «Le parti che mancavano le avete inventate voi. Parti eretiche, che nessuno capisce e che non saprete riparare a cinquanta anni luce da qui.» Poi si rivolse agli archivisti. «Leggete a tutti quello che gli Antenati hanno lasciato accanto ai progetti del motore. O avete paura di sentirlo?»
+
+Isaak non si mosse. Fu Collins a cercare il Custode, e Tolhom gli concesse un cenno appena percettibile.
+
+Il giovane aprì la sezione nella propria memoria. Erano frammenti, copie di copie corrotte da un tempo ormai senza misura. Lesse adagio, temendo che ogni parola potesse spezzarsi.
 
 *... non seguite la via ...*
 
@@ -95,84 +95,92 @@ Ci fu un silenzio lungo. Poi Collins, a un cenno del Custode, aprì la sezione n
 
 *... ciò che ascolta ...*
 
-Nient'altro.
+Nient'altro. Per un momento, nemmeno il ghiaccio vibrò.
 
-«Gli Antenati ci hanno avvertito» disse Kassandr. «E noi stiamo per fare esattamente quello che ci hanno detto di non fare.»
+«Gli Antenati ci hanno avvertiti.» Adesso Kassandr parlava piano. «E noi stiamo per fare esattamente ciò che ci hanno chiesto di non fare.»
 
-Fu Isaak ad alzarsi. Parlò con la sua voce dolce, un po' consumata, che sembrava sempre chiedere scusa di sapere tante cose.
+Fu Isaak ad alzarsi. Aveva una voce dolce, un po' logora, che sembrava sempre scusarsi di sapere tante cose.
 
-Disse che li conosceva bene, quei frammenti: li aveva studiati più a lungo di chiunque, tranne forse il Custode. Erano le copie peggiori di tutto l'Archivio, ricostruite da supporti bruciati dalla radiazione, e chi ha passato la vita fra testi corrotti sa quanto sia facile leggere un avvertimento dove c'è soltanto un errore. *La porta* poteva essere il nome di un componente. *La via*, il percorso di un segnale. *Ciò che ascolta*, un ricevitore. Ricordò a tutti lo scisma di secoli prima, quando una sezione illeggibile era diventata una profezia e la profezia aveva diviso la Maior. E disse, infine, che se gli Antenati avessero davvero voluto impedire il viaggio, non avrebbero lasciato i progetti per compierlo.
+«Li conosco bene, quei frammenti. Li ho studiati più a lungo di chiunque altro qui dentro.» Guardò il Custode. «Quasi di chiunque. Sono le copie peggiori che abbiamo, ricostruite da supporti bruciati dalla radiazione. Chi passa la vita sui testi corrotti impara presto quanto sia facile scambiare un errore per un avvertimento. *La porta* può essere un componente. *La via*, il percorso di un segnale. *Ciò che ascolta…*» Allargò appena le mani. «Un ricevitore. Ricordate lo scisma. Una sezione illeggibile diventò una profezia, e la profezia ci divise per secoli.» Si concesse una pausa. «E se davvero avessero voluto impedirci di partire, perché lasciarci i progetti per farlo?»
 
-Non alzò la voce. Non ne aveva bisogno. Molti, nelle nicchie, si quietarono.
+Non aveva alzato la voce. Non ne aveva bisogno. Aldrin sentì i presenti quietarsi, uno dopo l'altro.
 
-Kassandr no. «Tu leggi quello che vuoi leggere, archivista» disse. «Come tutti.»
+Kassandr no.
 
-Aldrin guardò Collins. Il giovane archivista non si era mosso, e teneva ancora aperta la pagina dei frammenti. Per un istante ebbe l'impressione che non fosse del tutto convinto dalle parole del maestro. Poi Collins abbassò lo sguardo, come chi ha imparato a fidarsi del maestro più che dei propri dubbi, e chiuse la pagina.
+«Tu leggi quello che vuoi leggere, archivista.»
 
----
+Aldrin guardò Collins. Il ragazzo teneva ancora aperta la pagina dei frammenti, e per un istante Aldrin ebbe l'impressione che non fosse convinto, che stesse cercando in quelle tre righe qualcosa che il maestro non aveva visto. Poi Collins abbassò lo sguardo e chiuse la pagina.
 
-Toccò ad Aldrin parlare per ultimo, perché la domanda che restava era una domanda da navigatore: perché adesso.
+Solo allora Aldrin si accorse che la nicchia di Talos era vuota.
 
-Si alzò. Aveva troppe cose da dire, tutte insieme, e gli costò fatica rallentare le parole.
+* * *
 
-Disse che il Sole si stava gonfiando, e che tra un paio di miliardi di anni avrebbe cominciato a perdere massa. Un Sole più leggero avrebbe tenuto la Nube con una mano più debole, e la Maior avrebbe cominciato a scivolare via. Ma disse anche che quello non era il vero motivo. Per quello c'era ancora tempo.
+Toccava a lui. La domanda che restava era da navigatore: perché adesso.
 
-Il vero motivo lo conoscevano tutti, anche se nessuno l'aveva ancora detto ad alta voce.
+Si alzò. Aveva preparato quelle parole per anni, e in quel momento gli parvero tutte troppo piccole.
 
-«Le stazioni sono morte» disse. «Abbiamo preso dalle stazioni morte tutto il metallo che c'era, e l'abbiamo messo nell'Eagle. Nelle comete che ci restano intorno non ce n'è abbastanza nemmeno per riparare la Maior quando cederà. E cederà. Le undici prima di lei hanno ceduto.»
+«Il Sole si sta gonfiando. Fra un paio di miliardi di anni comincerà a perdere massa, ci terrà con una presa sempre più debole, e la Maior scivolerà via, lontano da lui.» Esitò. «Ma non è per questo. Per questo c'è tempo.»
 
-Fece una pausa. Gli era difficile tacere, e proprio per questo tacque.
+Lo sapevano tutti. Nessuno lo aveva ancora detto.
+
+«Le stazioni sono morte. Abbiamo preso dalle stazioni morte tutto il metallo che restava, e lo abbiamo messo nell'Eagle. Nelle comete intorno a noi non ce n'è abbastanza nemmeno per riparare la Maior, quando cederà. E cederà.» Guardò i posti vuoti, poi Kassandr. «Le undici prima di lei hanno ceduto tutte.»
+
+Lasciò che il silenzio facesse il resto.
 
 «Non ci sarà una Maior XIII.»
 
-Nella cavità nessuno si mosse. Aldrin guardò la Voyager, bianca e fragile al centro di tutto, e pensò che un giorno la casa costruita attorno a lei sarebbe caduta, e che dopo non ce ne sarebbe stata un'altra. La Voyager sarebbe rimasta sola nel buio, come prima che i Sintyr la trovassero. E questa volta non sarebbe venuto nessuno.
+Nella cavità non si mosse nulla. Aldrin guardò la Voyager, bianca e fragile al centro di tutto, e la vide sola nel buio, dopo l'ultima casa. Di nuovo sperduta, come prima che qualcuno la trovasse. E questa volta non sarebbe arrivato nessuno.
 
-Fu allora che Helios parlò, per la prima volta in sei ore.
+Dal bordo del pozzo giunse la voce del Capitano. Helios non aveva detto una parola dall'inizio del Concilio.
 
-«Il Sole non ci ha mai chiesto di restare» disse il Capitano. «Siamo stati noi a prometterglielo.»
+«Il Sole non ci ha mai chiesto di restare. Siamo stati noi a prometterglielo.»
 
-Kassandr si alzò di scatto, ed era una cosa che un Sintyr non faceva mai.
+Kassandr si alzò di scatto. Un Sintyr non lo faceva mai, e duecento sguardi la seguirono.
 
-«Allora siate voi a spiegargli perché lo abbandonate» disse. «Noi resteremo. Qualcuno deve pur restare, quando tutti se ne vanno.»
+«Allora siate voi a spiegargli perché lo abbandonate.» Si voltò verso i suoi. «Noi resteremo. Qualcuno deve pur restare, quando tutti se ne vanno.»
 
-Non aspettò risposta. Risalì il pozzo con i suoi quaranta Fedeli dietro di sé, uno per uno, e le loro nicchie restarono vuote.
+Non attese risposta. Risalì il pozzo, e i quaranta la seguirono a uno a uno, finché quel lato della cavità non fu che una parete di nicchie deserte.
 
----
+* * *
 
-Tolhom aspettò che l'ultimo dei Fedeli fosse scomparso oltre il bordo del pozzo. Poi si avvicinò alla Voyager e alzò una mano verso il Disco, senza toccarlo.
+Tolhom aspettò che l'ultimo dei Fedeli fosse scomparso oltre il bordo. Poi si avvicinò alla Voyager e sollevò una mano verso il Disco, senza sfiorarlo.
 
-Pronunciò la formula nella lingua dei riti, quella degli Antenati più antichi.
+Pronunciò la formula nella lingua dei riti.
 
 «*Votum solvo.*»
 
-Due parole. Aldrin capì solo più tardi, ripensandoci in silenzio, perché il Custode avesse scelto proprio quelle. Nella lingua dei riti *solvere votum* aveva due significati. Voleva dire *sciogliere* un voto, liberarsene. Ma voleva dire anche *adempierlo*: mantenere la promessa fino in fondo. Tolhom aveva sciolto il voto di non lasciare il Sole per adempierne uno più vecchio e più grande, che nessuno aveva mai pronunciato perché non ce n'era mai stato bisogno. Custodire gli Antenati. Non le loro immagini: loro.
+Dalla sua nicchia, Isaak ripeté le due parole a mezza voce, quasi per sé.
 
-Nessuno applaudì. I Sintyr non applaudivano. Ma per un lungo istante, nella cavità, tutte le voci tacquero insieme.
+«Sciolgo il voto.» Poi, dopo un attimo: «O lo adempio. Dipende da come lo si legge.»
 
----
+Nessuno applaudì: i Sintyr non applaudivano. Ma per un istante tutte le voci tacquero insieme, e Aldrin sentì il silenzio della Maior richiudersi su di loro, antico e completo.
 
-Il Concilio si sciolse lentamente, finché non restarono che la Voyager, il Custode e il navigatore.
+* * *
 
-«Tu conosci l'Archivio, navigatore» disse Tolhom. «Sai che cosa significava il mio nome, prima che il tempo lo consumasse?»
+Il Concilio si sciolse un poco alla volta. Quando anche Isaak e Collins furono risaliti, nella cavità restarono soltanto la Voyager, il Custode e il navigatore.
+
+«Tu conosci l'Archivio» disse Tolhom senza voltarsi. «Sai che cosa significava il mio nome, prima che il tempo lo consumasse?»
 
 Aldrin lo sapeva. Lo aveva cercato una volta, molti anni prima, in una sezione così antica che le immagini erano quasi perdute.
 
-«Era il nome di un uomo che mise la Terra al centro di tutto. Nel suo cielo ogni cosa girava attorno a casa.»
+«Era un uomo che mise la Terra al centro di tutto. Nel suo cielo ogni cosa girava attorno a casa.»
 
-«Aveva torto» disse Tolhom.
+«Aveva torto.»
 
 «Sì.»
 
-«Ma per molto tempo fu l'unico modo che gli Antenati avessero per non perdersi.» Il Custode si voltò verso di lui, piano, tutto intero, come si voltano i Sintyr. «Voi non l'avrete più, una casa attorno a cui girare. Avrete soltanto la rotta. Tu sarai la loro rotta, Aldrin. Non perdetevi.»
+«Ma per molto tempo fu l'unico modo che gli Antenati ebbero per non perdersi.» Il Custode si voltò, piano, tutto intero, come si voltano i Sintyr. «Voi non l'avrete più, una casa attorno a cui girare. Avrete soltanto la rotta.» Lasciò passare un momento. «Tu sarai la loro rotta, Aldrin. Non perdetevi.»
 
-Poi tornò a guardare la Voyager, e Aldrin capì che il colloquio era finito.
+Poi tornò alla Voyager, e Aldrin capì che non c'era altro da dire.
 
-Risalì il pozzo da solo, sentendo il silenzio della Maior richiudersi dietro di lui a ogni metro, come una marea. Aveva appena raggiunto l'osservatorio quando gli arrivò la voce di Talos. Non un lampo lento, come si usava alla Maior: un segnale breve, forte, che non chiedeva permesso a nessuno.
+Risalì il pozzo da solo. Era quasi in cima quando il ghiaccio gli tremò intorno, forte, vicinissimo, e il segnale lo raggiunse con la brutalità di una mano che afferra una spalla.
 
 *Vieni allo scudo. Subito.*
 
-Aldrin attraversò il braccio orientale più in fretta di quanto avesse mai fatto in vita sua. Trovò Talos sulla prua dell'Eagle, immobile davanti alla grande cupola di ghiaccio, con una mano posata sulla sua superficie come su una ferita.
+Era Talos.
 
-Alla luce del Sole lontano, Aldrin la vide anche lui. Una linea sottile, dritta, troppo dritta, che correva nel ghiaccio dalla base della cupola fin quasi al centro.
+Aldrin attraversò il braccio orientale più in fretta di quanto avesse mai fatto. Lo trovò sulla prua dell'Eagle, davanti alla grande cupola, con una mano posata sul ghiaccio. La teneva ferma lì, con cura, quasi a coprire una ferita.
+
+Alla luce del Sole lontano, Aldrin la vide anche lui. Una linea sottile, dritta, troppo dritta, che saliva nel ghiaccio dalla base della cupola fin quasi al centro.
 
 «Le crepe non sono mai dritte» disse Talos. «Questa l'ha fatta qualcuno.»

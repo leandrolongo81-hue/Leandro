@@ -497,7 +497,10 @@ Resta un margine di circa 30 pagine prima del tetto di 450. La prima parte può 
 | IV. Il collasso | Il crollo, la città nave, l'onda, la scomparsa di Helios, l'inizio della rinascita | 2 | 20 |
 
 ### Voce e tempo del racconto
-- Il romanzo è il racconto di **Talos**, ma Talos non era presente a quasi nulla di ciò che racconta. La Parte 1 è in **terza persona** che segue da vicino pochi Sintyr, come se Talos ricostruisse la loro storia. La sua voce affiora **raramente**, per esempio in una riga all'inizio di ogni parte.
+- Il romanzo è il racconto di **Talos**, ma Talos non era presente a quasi nulla di ciò che racconta: ricostruisce i fatti dalle memorie che gli sono state *affidate* (*«Quello che ho io mi è stato affidato»*).
+- **Decisione del 29/12/2026:** la Parte 1 è in **terza persona ravvicinata**. Il narratore sta dentro la testa del personaggio: il lettore vede solo ciò che lui vede, sa solo ciò che lui sa, sente i suoi dubbi e i suoi giudizi. Niente anticipazioni del futuro (*"capì solo più tardi"*), niente spiegazioni da narratore onnisciente.
+- **Punto di vista principale: Aldrin.** Un solo punto di vista per capitolo; altri possibili: Talos (il sabotaggio) e Collins (il contagio di Isaak).
+- **Talos narratore resta implicito:** non interviene mai nel testo della Parte 1. Si rivela solo nella cornice (prologo, epilogo, forse poche righe tra le parti). *(Proposto)* Tra le memorie affidate a Talos ci sono i registri di Aldrin: per questo il racconto gli sta così vicino.
 - **Passato remoto** per il racconto di Talos: il tempo della cronaca. Fa contrasto con il presente e il passato prossimo della voce di Nill nel prologo.
 - **Capitolo 1:** inizio dell'Atto I (*La partenza*): la Maior, il voto, la decisione di partire. Punto di vista: **Aldrin**, il navigatore lucido, fondatore del Cluster di Nill (il lettore non lo sa ancora).
 
@@ -949,7 +952,7 @@ Il tempo diventa sempre più protagonista.
 164. Collins è il secondo archivista, collaboratore di Isaak, e sopravvive
 165. I quattro Sintyr morti nella prima purificazione sono Isaak (archivio), Talos (struttura e scudo), Goddard (propulsione) e Vitruvio (costruzione)
 166. Il nuovo Sintyr Talos del prologo porta il nome del Talos morto nella prima parte
-167. La Parte 1 è narrata in terza persona e al passato remoto; la voce di Talos affiora raramente
+167. La Parte 1 è narrata in terza persona ravvicinata e al passato remoto; Talos narratore resta implicito e non interviene nel testo (decisione del 29/12/2026)
 168. I dialoghi usano i caporali « »
 169. Il capitolo 1 segue il punto di vista di Aldrin
 170. Il romanzo è un mix di space opera e fantascienza hard: la scienza è colore, ogni capitolo ha un conflitto e un gancio
@@ -964,6 +967,9 @@ Il tempo diventa sempre più protagonista.
 179. Talos va di notte nella cupola di osservazione di poppa, per un'abitudine ereditata; per Nill apre le schermature sulle stelle
 180. Dopo ogni salto l'anello FTL deve ricaricarsi per ~4 settimane
 181. La capo dei Fedeli al Voto si chiama Kassandr
+182. Il capitolo 1 è stato riscritto il 29/12/2026 in terza persona ravvicinata su Aldrin, con dialoghi diretti e pochi personaggi in primo piano
+183. Nel capitolo 1 Talos lascia il Concilio prima della fine, senza che nessuno se ne accorga, e poco dopo scopre la crepa dritta nello scudo
+184. Nella Maior le voci dei Sintyr si percepiscono anche come vibrazioni nel ghiaccio delle pareti
 
 ---
 
