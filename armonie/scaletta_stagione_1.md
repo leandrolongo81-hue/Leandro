@@ -38,15 +38,16 @@ Capitoli già scritti: 1–10 pubblicati; 11 «Le cose non dette» pronto (vener
 - 👧 Lily messa alle strette da Ephram (in macchina, tornando a casa): «Ma chi lo conosce quel tipo strano? L'ho visto entrare in casa una volta mentre ero all'Everbrew.» E poi: «Appunto, lo vedo in giro, mica ci parlo!» Frecciata su Danny Kowalski: Ephram mantiene la promessa.
 - 📞 La sera, telefonata a **Frank Kovač** a Leadville: «Ephram Brown. Pensavo fossi sparito dalla faccia della terra.» Una pausa in cui nessuno dei due dice quello che pensa.
 
-### Cap. 16: l'Everbrew (il caffè promesso)
-- 🎹 Seme da piantare (in Teoria Avanzata, prima o dopo l'Everbrew): durante una lezione Ephram apre qualcosa sulla lavagna interattiva e sul desktop proiettato si vede per un attimo l'icona del file di Jeremy. Il ragazzo di Lily è in prima fila. Ephram non ci fa caso; se ne ricorderà nel cap. 19.
-- 🎹 Neil mantiene la promessa del caffè e parla di sé: la sua infanzia a Everwood, il padre che andava in municipio, il lavoro, la fatica di crescere un figlio da solo. Quando Ephram chiede della madre di Jeremy, Neil si chiude: «Non è qui. È una storia lunga.» Cambia discorso. **Nessun dettaglio**: Denver, il concorso e la partenza restano tutti per la scena al teatro.
-- 🎹 Ephram riconosce in Neil un padre che fatica a raggiungere il figlio, come Andy, senza dirlo.
-- 👧 Nello stesso locale Ephram vede Lily seduta con un ragazzo, e non è Jeremy. Lo riconosce: è un compagno di classe di Lily, suo studente in Teoria Avanzata, della comitiva dell'Everbrew. **La falsa pista crolla.** Al suo posto nasce la gelosia vera, che per ora tiene dentro. Ephram, tra sé o a Delia: «Era meglio se avesse avuto un segreto con Jeremy.» (Nome del ragazzo da decidere.)
+### Cap. 16: La seconda promessa (giovedì)
+- 🎹 Teoria Avanzata alle due: Danny guarito, Lily al terzo banco, **Caleb Hayes** in prima fila. Il desktop proiettato sulla lavagna («Sembra la mia camera»), con l'icona del file di Jeremy: Ephram si ripromette di spostarlo, e non lo fa. Il biglietto del supplente R. Pierce.
+- 🎹 St. Mary dopo la scuola: Ephram registra male con il telefono e ignora Jeremy. «No, professore, scusi, ma così non si può proprio sentire.» «Se puoi fare di meglio, prego.» Neil ferma la sega. *Canna 1.* «Il suono non finisce quando smetti di sentirlo.» Il registratore vero. La condizione: «Nemmeno mio padre.» «Te lo prometto.» «Le canne grandi si registrano dall'alto.»
+- 🎹 L'Everbrew con Neil (il caffè del cap. 9): il barista, Neil racconta di sé, «Non è qui. È una storia lunga.», «Stavi registrando male apposta?», le spallucce, «Wendell sarebbe fiero di te.»
+- 👧 Lily sul divanetto con Caleb, che la fa ridere con lo stesso video del cap. 13. **La falsa pista crolla**, nasce la gelosia. Neil: il figlio di Tom Hayes, suona, mette video online.
+- 🏠 A casa: Delia ride di lui. «Era meglio se avesse avuto un segreto con Jeremy.» «Questa me la segno. Per quando avrai una figlia.» Lily rientra, il sorriso si spegne, sale in camera.
 
 ### Cap. 17: le canne d'organo (le serate in chiesa)
 - 🎹 **Arriva Frank Kovač** da Leadville con il suo furgone: restaurare tutto richiede mesi, quindi l'elettro-organo diventa il progetto vero. Frank diffida dell'elettronica e si scontra con Jeremy, poi se ne innamora. Al massimo un'occhiata o una domanda su Owen, che Ephram chiude subito.
-- 🎹 Le sere in chiesa a campionare le canne. Jeremy, per la prima volta, ride. Il rapporto diventa complicità. Jeremy parla di sfuggita del pianoforte («non è per me»), e ancora una volta se ne va.
+- 🎹 Le sere in chiesa a campionare le canne, con il registratore vero di Jeremy, dalle impalcature. Jeremy, per la prima volta, ride. Il rapporto diventa complicità. Jeremy parla di sfuggita del pianoforte («non è per me»), e ancora una volta se ne va.
 - 🏠 Ephram toglie il telo al pianoforte verticale e lo fa accordare: una tappa della rinascita, perché si sente di nuovo a casa.
 - 📱 Una telefonata breve e impacciata con Owen, o un messaggio a cui Owen risponde con un monosillabo.
 
