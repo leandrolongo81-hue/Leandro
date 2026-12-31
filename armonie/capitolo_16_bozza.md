@@ -2,9 +2,9 @@
 
 *(bozza)*
 
-Il giovedì la Everwood High aveva lo stesso odore di sempre: cera per pavimenti, felpe bagnate di neve sciolta e qualcosa di fritto che saliva dalla mensa già alle dieci del mattino. Ephram lo respirò entrando dal parcheggio e, per la prima volta in tre giorni, si sentì quasi a casa.
+Il giovedì la Everwood High aveva lo stesso odore di sempre: cera per pavimenti, felpe bagnate di neve sciolta e qualcosa di fritto che saliva dalla mensa già alle dieci del mattino. Ephram lo respirò entrando dal parcheggio e, per la prima volta da tre giorni, si sentì quasi a casa.
 
-Lo studio di Delia, il martedì. La chiesa, il mercoledì. Il suo corpo non sapeva ancora bene in quale vita si trovasse. Ma la scuola aveva i suoi orari e le sue campanelle, e c'era qualcosa di rassicurante nel lasciarsi trasportare da loro, un'ora dopo l'altra, come da una corrente.
+Lo studio di Delia, il martedì. La chiesa, il mercoledì. Il suo corpo non sapeva ancora bene in quale vita si trovasse. Ma la scuola aveva i suoi orari e le sue campanelle, e c'era qualcosa di rassicurante nel lasciarsene trasportare, un'ora dopo l'altra, come da una corrente.
 
 Sulla cattedra dell'aula di musica trovò un biglietto del supplente, scritto in stampatello su un foglio strappato da un quaderno: *Primo anno: visto documentario sui Beatles (parte 1). Tutto tranquillo. Grazie per l'ospitalità! — R. Pierce.* Sotto, una faccina sorridente.
 
@@ -50,9 +50,9 @@ Ephram sentì un piccolo scatto alla bocca dello stomaco, come quando ci si acco
 
 Nessuno aveva notato niente. Perché avrebbero dovuto? Era solo un'icona fra tante, un nome che a nessuno avrebbe detto niente. Caleb stava già scrivendo sul quaderno, il plettro tra i denti.
 
-*Stasera,* si disse Ephram. *A fine lezione lo sposto.*
+*A fine lezione,* si disse Ephram. *Lo sposto a fine lezione.*
 
-La lezione andò meglio di quanto sperasse. Parlarono di cadenze perfette e cadenze sospese, di come una frase musicale può chiudersi come una porta o restare aperta come una domanda. Ephram suonò sulla tastiera collegata alla lavagna una cadenza d'inganno, e chiese alla classe cosa avesse sentito.
+La lezione andò meglio di quanto avesse sperato. Parlarono di cadenze perfette e cadenze sospese, di come una frase musicale può chiudersi come una porta o restare aperta come una domanda. Ephram suonò sulla tastiera collegata alla lavagna una cadenza d'inganno, e chiese alla classe cosa avesse sentito.
 
 «Che sembrava finita e invece no» disse Caleb.
 
@@ -60,7 +60,7 @@ La lezione andò meglio di quanto sperasse. Parlarono di cadenze perfette e cade
 
 «Come mia sorella quando dice che mi presta la macchina» disse Danny, e la classe rise di nuovo.
 
-Quando suonò la campanella, Danny gli si fermò davanti con una domanda sul compito, poi un'altra, poi un'altra ancora, che in realtà era un modo goffo di dirgli grazie senza dirlo. Ephram lo ascoltò fino in fondo. Poi spense il pannello, chiuse il computer, prese la borsa e uscì.
+Quando suonò la campanella, Danny gli si fermò davanti con una domanda sul compito, poi un'altra, poi un'altra ancora: tutte insieme, in realtà, erano un modo goffo di dirgli grazie senza dirlo. Ephram lo ascoltò fino in fondo. Poi spense il pannello, chiuse il computer, prese la borsa e uscì.
 
 Il rettangolino bianco restò dov'era.
 
@@ -72,7 +72,7 @@ Dentro, la chiesa non era più silenziosa. Due ragazzi della squadra di Neil sta
 
 Ephram salì in cantoria.
 
-Il telo di plastica era ancora lì, con le canne smontate allineate sopra, come le aveva lasciate il giorno prima. Si accovacciò accanto alla più grande, quella che Jeremy aveva fatto suonare per primo. Tirò fuori il telefono, aprì l'app per le note vocali e premette il tasto rosso.
+Il telo di plastica era ancora lì, con le canne smontate allineate sopra, come le aveva lasciate il giorno prima. Si accovacciò accanto alla più grande, quella che Jeremy aveva fatto suonare per prima. Tirò fuori il telefono, aprì l'app per le note vocali e premette il tasto rosso.
 
 Batté le nocche sul metallo.
 
@@ -84,13 +84,13 @@ Fu alla quarta volta che sentì i passi sulla scala di legno.
 
 Non si voltò. Riconobbe il rumore delle scarpe da ginnastica sui gradini e quello, leggerissimo, di uno zaino appoggiato a terra. Continuò a fare quello che stava facendo. Batté le nocche, registrò, riascoltò, scosse la testa.
 
-Jeremy non disse niente. Passò alle sue spalle, a qualche metro di distanza, e andò verso l'altra estremità del telo, dove c'erano le canne più piccole. Si accovacciò. Ephram lo sentiva muoversi, il fruscio della felpa, il tintinnio di una canna sollevata e riappoggiata. Non lo guardò. Si impose di non guardarlo, come ci si impone di non guardare un animale selvatico che si è avvicinato troppo, per paura che scappi.
+Jeremy non disse niente. Passò alle sue spalle, a qualche metro di distanza, e andò verso l'altra estremità del telo, dove c'erano le canne più piccole. Si accovacciò. Ephram lo sentiva muoversi: il fruscio della felpa, il tintinnio di una canna sollevata e riappoggiata. Non lo guardò. Si impose di non guardarlo, come ci si impone di non guardare un animale selvatico che si è avvicinato troppo, per paura che scappi.
 
 Registrò di nuovo. Riascoltò. Il suono era peggio di prima: in sottofondo, adesso, c'era anche il rumore di un martello.
 
 Ripartì.
 
-Dietro di lui, Jeremy si era fermato. Ephram lo sentì dal silenzio, un silenzio diverso, più teso. Batté sulla canna. Riascoltò, con il telefono vicino all'orecchio, e il suono uscì fuori ancora una volta piccolo, sporco, sbagliato.
+Dietro di lui, Jeremy si era fermato. Ephram lo sentì dal silenzio, un silenzio diverso, più teso. Batté sulla canna. Riascoltò, con il telefono vicino all'orecchio, e il suono uscì ancora una volta piccolo, sporco, sbagliato.
 
 «No, professore, scusi» disse Jeremy all'improvviso. «Ma così non si può proprio sentire.»
 
@@ -156,7 +156,7 @@ Ephram guardò istintivamente verso il basso, dove Neil, in fondo alla navata, a
 
 Jeremy lo fissò, come aveva fatto lunedì nell'aula di musica: a lungo, con quegli occhi azzurri troppo seri, come per pesare le parole e capire se reggevano. Ephram sostenne lo sguardo.
 
-Poi il ragazzo raccolse la giacca dal pavimento, la scosse dalla polvere e se la rimise. Prese lo zaino. Arrivato in cima alla scala, si fermò.
+Poi il ragazzo raccolse la giacca dal pavimento, ne scosse via la polvere e se la rimise. Prese lo zaino. Arrivato in cima alla scala, si fermò.
 
 «Le canne grandi si registrano dall'alto» disse, senza voltarsi. «Dalle impalcature.»
 
@@ -164,7 +164,7 @@ E scese.
 
 Ephram rimase in cantoria, con il telefono in mano, ad ascoltare i suoi passi che si allontanavano nella navata. Sentì il portone che si apriva e si richiudeva. Poi, dal fondo della chiesa, la sega che ripartiva.
 
-Abbassò lo sguardo sul telefono. Sullo schermo c'era la registrazione, l'ultima della lista. Jeremy non le aveva dato un nome. Ephram la rinominò, dopo averci pensato un momento: *Canna 1.*
+Abbassò lo sguardo sul telefono. Sullo schermo c'era la registrazione, l'ultima della lista, con il nome automatico che le aveva dato l'app: un numero e una data. Ephram lo cambiò, dopo averci pensato un momento: *Canna 1.*
 
 ---
 
@@ -174,7 +174,7 @@ L'Everbrew alle sei di sera era un altro posto rispetto alla mattina. Le luci er
 
 Al bancone c'era il solito ragazzo con la barba. Quando li aveva visti entrare aveva alzato il mento.
 
-«Americano lungo, niente zucchero, lo lascia raffreddare» aveva detto, indicando Ephram. Poi a Neil: «E per lei nero, doppio, in tazza grande.»
+«Americano lungo, niente zucchero, lo lascia raffreddare» aveva detto, indicando Ephram. Poi a Neil: «E per lei nero, doppio, nel bicchiere grande.»
 
 Neil lo aveva guardato sorpreso. «Anche io ho un solito?»
 
@@ -182,7 +182,7 @@ Neil lo aveva guardato sorpreso. «Anche io ho un solito?»
 
 «È inquietante» aveva detto Neil.
 
-«È il suo lavoro» aveva detto Ephram, prima che il barista potesse rispondere. E il ragazzo con la barba, per la prima volta da quando lo conosceva, aveva sorriso.
+«È il suo lavoro» aveva detto Ephram, prima che il barista potesse rispondere. E il ragazzo con la barba, per la prima volta da quando Ephram lo conosceva, aveva sorriso.
 
 Adesso erano seduti a un tavolino vicino alla vetrina, con i giacconi appoggiati sulle sedie vuote e i bicchieri caldi tra le mani. Fuori era già buio. Le luci della strada si accendevano una dopo l'altra, e sul vetro si riflettevano i loro volti, sovrapposti alle case del quartiere nuovo.
 
@@ -212,11 +212,11 @@ Neil lo guardò. «Più o meno.»
 
 Non aggiunse altro, ed Ephram non chiese. Guardò fuori dalla vetrina, dove una macchina passava lentamente, con i fari accesi.
 
-«Non è facile» disse Neil dopo un po'. «Crescere un ragazzo da solo. Nessuno ti dà un manuale. Fai quello che puoi. Gli prepari la cena, gli lavi le felpe, gli chiedi com'è andata a scuola. E lui ti risponde "bene" e sale in camera.» Fece girare il bicchiere tra le mani. «A volte ho l'impressione di parlargli da dietro un vetro. Io lo vedo, lui mi vede. Ma non ci sentiamo.»
+«Non è facile» disse Neil dopo un po'. «Crescere un ragazzo da solo. Nessuno ti dà un manuale. Fai quello che puoi. Gli prepari la cena, gli lavi le felpe, gli chiedi com'è andata a scuola. E lui ti risponde “bene” e sale in camera.» Fece girare il bicchiere tra le mani. «A volte ho l'impressione di parlargli da dietro un vetro. Io lo vedo, lui mi vede. Ma non ci sentiamo.»
 
 Ephram non rispose subito.
 
-Conosceva quella faccia. L'aveva vista per anni, dall'altra parte di un tavolo di cucina, mentre lui stesso, quindicenne, rispondeva *bene* e saliva in camera. Solo che allora era dall'altra parte del vetro. Ed era servito molto tempo, troppo, per capire che anche chi stava di qua soffriva.
+Conosceva quella faccia. L'aveva vista per anni, seduto di fronte a lui a un tavolo di cucina, mentre lui stesso, quindicenne, rispondeva *bene* e saliva in camera. Solo che allora era dall'altra parte del vetro. Ed era servito molto tempo, troppo, per capire che anche chi stava di qua soffriva.
 
 Non lo disse. Non era il momento, e forse non sarebbe mai stato il momento.
 
@@ -254,9 +254,9 @@ Neil scosse la testa, piano, e sulle sue labbra comparve un sorriso che non rius
 
 Uscirono poco dopo le sette.
 
-Mentre Neil si infilava il giaccone, Ephram lanciò un'ultima occhiata al locale. Non sapeva bene perché. Forse per abitudine, forse perché una parte di lui, da quando era tornato, guardava sempre se in una stanza c'era qualcuno che conosceva.
+Mentre Neil si infilava il giaccone, Ephram lanciò un'ultima occhiata al locale. Non sapeva bene perché. Forse per abitudine, forse perché una parte di lui, da quando era tornato, guardava sempre se in una stanza ci fosse qualcuno che conosceva.
 
-La comitiva in fondo si era sfaldata. I divanetti erano mezzi vuoti, con giacconi abbandonati e bicchieri di carta sul tavolino. Restavano solo due persone, sedute vicine, chinate sullo stesso telefono.
+La comitiva in fondo si era sfaldata. I divanetti erano mezzo vuoti, con giacconi abbandonati e bicchieri di carta sul tavolino. Restavano solo due persone, sedute vicine, chinate sullo stesso telefono.
 
 Una era Lily.
 
@@ -278,11 +278,11 @@ Non era mai stato Jeremy.
 
 Avrebbe dovuto sentirsi sollevato. Tutte quelle settimane a spiare i loro sguardi, a contare i silenzi, a costruire una storia che esisteva solo nella sua testa. Era finita. Lily non nascondeva niente su Jeremy Carter. Davvero lo vedeva solo in giro, e davvero non ci parlava.
 
-E invece non era sollievo quello che sentiva. Era qualcos'altro. Qualcosa di più piccolo, più acido, che gli si annodò in gola e che non aveva nessun diritto di sentire.
+E invece non era sollievo quello che sentiva. Era qualcos'altro. Qualcosa di più piccolo, più acido, che gli si annodò in gola e che lui non aveva nessun diritto di provare.
 
 In quel momento Lily alzò gli occhi.
 
-Lo vide. Il sorriso le restò sulla bocca ancora per un istante, per inerzia, poi si spense, come una luce quando si stacca la spina. Si raddrizzò sul divanetto e si allontanò impercettibilmente da Caleb, di qualche centimetro. Lo guardò. Non fece nessun cenno, nessun saluto. Solo quello sguardo fermo, che diceva più chiaramente di qualsiasi parola: *non ti azzardare*.
+Lo vide. Il sorriso le restò sulla bocca ancora per un istante, per inerzia, poi si spense, come una luce quando si stacca la spina. Si raddrizzò sul divanetto e si allontanò impercettibilmente da Caleb, di qualche centimetro. Guardò Ephram. Non fece nessun cenno, nessun saluto. Solo quello sguardo fermo, che diceva più chiaramente di qualsiasi parola: *non ti azzardare*.
 
 Ephram distolse gli occhi per primo.
 
@@ -300,9 +300,9 @@ Neil lo guardò di sbieco, con l'aria di chi ha cresciuto un adolescente e conos
 
 Lily non tornò per cena.
 
-Mandò un messaggio a Delia, alle sette e quaranta: *Ceno da Megan. Torno per le nove.* Delia lo lesse ad alta voce mentre scolava la pasta, senza fare commenti, e Ephram si concentrò moltissimo sul suo piatto.
+Mandò un messaggio a Delia, alle sette e quaranta: *Ceno da Megan. Torno per le nove.* Delia lo lesse ad alta voce mentre tirava fuori l'arrosto dal forno, senza fare commenti, ed Ephram si concentrò moltissimo sul suo piatto.
 
-A tavola, Chloe raccontò che la maestra aveva portato in classe un criceto, e che il criceto si chiamava Mister Biscotto, e che Mister Biscotto aveva morso Tyler Ross, e che Tyler Ross se l'era meritato. Finn chiese a Ephram se le canne dell'organo erano alte come la casetta sull'albero, ed Ephram disse che alcune erano più alte, e Finn non ci credette. Ben raccontò di un neonato che aveva fatto pipì addosso a un'infermiera durante la visita di controllo, e Chloe rise così tanto che dovette alzarsi da tavola.
+A tavola, Chloe raccontò che la maestra aveva portato in classe un criceto, e che il criceto si chiamava Mister Biscotto, e che Mister Biscotto aveva morso Tyler Ross, e che Tyler Ross se l'era meritato. Finn chiese a Ephram se le canne dell'organo fossero alte come la casetta sull'albero, ed Ephram disse che alcune erano più alte, e Finn non ci credette. Ben raccontò di un neonato che aveva fatto pipì addosso a un'infermiera durante la visita di controllo, e Chloe rise così tanto che dovette alzarsi da tavola.
 
 Ephram rise anche lui, nei punti giusti. Ma ogni tanto il suo sguardo andava alla sedia vuota in fondo al tavolo.
 
@@ -358,17 +358,17 @@ Delia lo guardò per un lungo momento, con la tazza ferma a metà strada. Poi la
 
 Lily rientrò alle nove e cinque.
 
-Ephram era ancora in cucina, al tavolo, con il portatile aperto davanti e una tazza di caffè che si era raffreddata senza che lui l'avesse toccata. Stava riascoltando *Canna 1* con le cuffie, per la decima volta, cercando di capire che cosa esattamente Jeremy avesse fatto di diverso. Sentì la porta d'ingresso aprirsi e richiudersi, poi dei passi nell'ingresso.
+Ephram era ancora in cucina, al tavolo, con il portatile aperto davanti e una tazza di caffè che si era raffreddata senza che lui l'avesse toccata. Stava riascoltando *Canna 1* con le cuffie, per la decima volta, cercando di capire che cosa esattamente Jeremy avesse fatto di diverso. Sentì la porta d'ingresso aprirsi e richiudersi, poi dei passi nel corridoio.
 
 Lily entrò in cucina con il telefono in mano e un sorriso sulle labbra. Un sorriso morbido, distratto, rivolto a qualcosa sullo schermo. Stava scrivendo con i pollici, veloce.
 
 Poi alzò gli occhi e vide Ephram.
 
-Il sorriso si spense. Non di colpo: lentamente, come si spegne il fondo di una nota. Il telefono si abbassò. Per un istante restarono così, uno di fronte all'altra, nella luce gialla della cucina, e nessuno dei due disse niente.
+Il sorriso si spense. Non di colpo: lentamente, come si spegne la coda di una nota. Il telefono si abbassò. Per un istante restarono così, uno di fronte all'altra, nella luce gialla della cucina, e nessuno dei due disse niente.
 
 Ephram si tolse le cuffie. Aprì la bocca per dire qualcosa, qualunque cosa. *Com'è andata da Megan?* No. *Ti ho vista.* No. *È un bravo ragazzo, Caleb.* Nemmeno.
 
-Lily non aspettò. Prese una bottiglietta d'acqua dal frigorifero, chiuse lo sportello con un colpo d'anca e uscì dalla cucina senza una parola. La sentì salire le scale. Sentì la porta della sua stanza che si chiudeva, non sbattuta, solo chiusa. Che era peggio.
+Lily non aspettò. Prese una bottiglietta d'acqua dal frigorifero, chiuse lo sportello con un colpo d'anca e uscì dalla cucina senza una parola. La sentì salire le scale. Sentì la porta della sua stanza che si chiudeva, non sbattuta, solo chiusa. Il che era peggio.
 
 Poi, dopo un momento, attraverso il soffitto, arrivò la musica. Bassa, attutita, una chitarra acustica e una voce di ragazzo.
 
