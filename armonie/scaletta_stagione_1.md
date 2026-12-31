@@ -38,7 +38,7 @@ Capitoli già scritti: 1–10 pubblicati; 11 «Le cose non dette» pronto (vener
 - 👧 Lily messa alle strette da Ephram (in macchina, tornando a casa): «Ma chi lo conosce quel tipo strano? L'ho visto entrare in casa una volta mentre ero all'Everbrew.» E poi: «Appunto, lo vedo in giro, mica ci parlo!» Frecciata su Danny Kowalski: Ephram mantiene la promessa.
 - 📞 La sera, telefonata a **Frank Kovač** a Leadville: «Ephram Brown. Pensavo fossi sparito dalla faccia della terra.» Una pausa in cui nessuno dei due dice quello che pensa.
 
-### Cap. 16: La seconda promessa (giovedì)
+### Cap. 16: Promesse (giovedì)
 - 🎹 Teoria Avanzata alle due: Danny guarito, Lily al terzo banco, **Caleb Hayes** in prima fila. Il desktop proiettato sulla lavagna («Sembra la mia camera»), con l'icona del file di Jeremy: Ephram si ripromette di spostarlo, e non lo fa. Il biglietto del supplente R. Pierce.
 - 🎹 St. Mary dopo la scuola: Ephram registra male con il telefono e ignora Jeremy. «No, professore, scusi, ma così non si può proprio sentire.» «Se puoi fare di meglio, prego.» Neil ferma la sega. *Canna 1.* «Il suono non finisce quando smetti di sentirlo.» Il registratore vero. La condizione: «Nemmeno mio padre.» «Te lo prometto.» «Le canne grandi si registrano dall'alto.»
 - 🎹 L'Everbrew con Neil (il caffè del cap. 9): il barista, Neil racconta di sé, «Non è qui. È una storia lunga.», «Stavi registrando male apposta?», le spallucce, «Wendell sarebbe fiero di te.»

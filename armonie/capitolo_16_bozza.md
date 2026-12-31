@@ -1,4 +1,4 @@
-# Capitolo 16: La seconda promessa
+# Capitolo 16: Promesse
 
 *(bozza)*
 
@@ -100,7 +100,7 @@ Jeremy era in piedi, a tre passi da lui, con le mani nelle tasche della felpa e 
 
 Era la prima volta che gli parlava così. Non una sillaba strappata, non una risposta. Una frase intera, venuta fuori da sola, senza che nessuno gliela chiedesse.
 
-Ephram sentì qualcosa muoversi nel petto, ma non lo lasciò salire fino alla faccia. Sapeva, come sanno tutti quelli che hanno insegnato abbastanza a lungo, che certi momenti si rompono se li guardi troppo da vicino. Rimase un attimo in silenzio. Poi allungò il braccio e gli porse il telefono.
+Ephram sentì qualcosa muoversi nel petto, ma non lo lasciò salire fino alla faccia. Sapeva, come sanno tutti quelli che hanno insegnato abbastanza a lungo, che certi momenti si rompono se li guardi troppo da vicino. Lasciò passare un attimo. Poi allungò il braccio e gli porse il telefono.
 
 «Se puoi fare di meglio, prego.»
 
@@ -122,15 +122,15 @@ Jeremy si inginocchiò accanto alla canna grande. Prima di tutto la sollevò dal
 
 «Il telo vibra» disse, a mezza voce, quasi a se stesso. «Si sente.»
 
-Poi sistemò la canna tenendola per la base, non per il corpo, e appoggiò il telefono a terra, a un braccio di distanza, inclinato in un modo preciso che Ephram non avrebbe saputo spiegare. Premette il tasto rosso. Aspettò. Aspettò ancora, più di quanto sembrasse necessario, finché il silenzio della chiesa non fu completo, così completo che Ephram sentì il suo stesso respiro e smise di respirare.
+Sistemò la canna tenendola per la base, non per il corpo, e appoggiò il telefono a terra, a un braccio di distanza, inclinato in un modo preciso che Ephram non avrebbe saputo spiegare. Premette il tasto rosso. Aspettò. Aspettò ancora, più di quanto sembrasse necessario, finché il silenzio della chiesa non fu completo, così completo che Ephram sentì il suo stesso respiro e smise di respirare.
 
 Jeremy batté le nocche sulla canna. Una volta sola.
 
 La nota si alzò nella navata vuota. Profonda, piena, lunga. Si allargò sotto le volte, toccò le pareti di pietra, tornò indietro, e Jeremy non si mosse, non respirò, finché l'ultimo filo di suono non si fu spento del tutto. Solo allora fermò la registrazione.
 
-Riascoltò, con il telefono vicino all'orecchio. Poi, senza dire niente, lo porse a Ephram.
+Riascoltò, la testa piegata verso il telefono. Poi, senza dire niente, lo porse a Ephram.
 
-Ephram premette play. Era la stessa canna, lo stesso telefono, la stessa chiesa. Ma era un altro suono. C'era dentro tutto: il metallo, l'aria, la pietra, perfino lo spazio vuoto della navata. Era come la differenza tra una fotografia sfocata di un paesaggio e una finestra aperta.
+Ephram premette play. Era la stessa canna, lo stesso telefono, la stessa chiesa. Ma era un altro suono. C'era dentro tutto: il metallo, l'aria, la pietra, perfino lo spazio vuoto della navata. Era la stessa differenza che c'è tra una fotografia sfocata di un paesaggio e una finestra aperta.
 
 «Come hai fatto?»
 
@@ -150,13 +150,13 @@ Poi Jeremy si girò verso di lui.
 
 «Se lo faccio» disse piano, «nessuno lo sente finché non lo dico io.» Una pausa. «Nemmeno mio padre.»
 
-Ephram guardò istintivamente verso il basso, dove Neil, in fondo alla navata, aveva ripreso a misurare le sue assi in silenzio, girato di spalle, come se non stesse ascoltando. Poi tornò a guardare Jeremy.
+Ephram guardò istintivamente verso il basso, dove Neil, in fondo alla navata, aveva ripreso a misurare le sue assi in silenzio, girato di spalle, come se non stesse ascoltando. Tornò a guardare Jeremy.
 
 «Te lo prometto.»
 
 Jeremy lo fissò, come aveva fatto lunedì nell'aula di musica: a lungo, con quegli occhi azzurri troppo seri, come per pesare le parole e capire se reggevano. Ephram sostenne lo sguardo.
 
-Poi il ragazzo raccolse la giacca dal pavimento, ne scosse via la polvere e se la rimise. Prese lo zaino. Arrivato in cima alla scala, si fermò.
+Il ragazzo raccolse la giacca dal pavimento, ne scosse via la polvere e se la rimise. Prese lo zaino. Arrivato in cima alla scala, si fermò.
 
 «Le canne grandi si registrano dall'alto» disse, senza voltarsi. «Dalle impalcature.»
 
@@ -208,7 +208,7 @@ Neil gli parlò del lavoro. Di come aveva cominciato da ragazzo, portando i secc
 
 «Come me» disse Ephram.
 
-Neil lo guardò. «Più o meno.»
+Neil fece una smorfia. «Più o meno.»
 
 Non aggiunse altro, ed Ephram non chiese. Guardò fuori dalla vetrina, dove una macchina passava lentamente, con i fari accesi.
 
@@ -228,7 +228,7 @@ Il cambiamento fu immediato. Neil non si irrigidì, non alzò la voce. Semplicem
 
 Ephram annuì. Non insistette.
 
-Neil posò il bicchiere sul tavolo e lo guardò. Quando parlò di nuovo, il tono era tornato leggero, ma gli occhi no.
+Neil posò il bicchiere sul tavolo. Quando parlò di nuovo, il tono era tornato leggero, ma gli occhi no.
 
 «Oggi pomeriggio» disse. «In cantoria. Cosa vi siete detti?»
 
@@ -240,7 +240,7 @@ Ephram pensò a Jeremy in cima alla scala. *Nemmeno mio padre.*
 
 «Più o meno.»
 
-Neil restò in silenzio per un momento. Poi si appoggiò allo schienale e lo guardò con gli occhi socchiusi.
+Neil non disse niente per un po'. Poi si appoggiò allo schienale, gli occhi socchiusi.
 
 «Stavi registrando male apposta?»
 
@@ -314,7 +314,7 @@ Ephram guardò il piatto. Era vero.
 
 «Lo stai consumando» disse Delia.
 
-Lui lo posò sulla pila, piegò lo strofinaccio e si sedette. Rimase un momento in silenzio, poi parlò, senza guardarla.
+Lui lo posò sulla pila, piegò lo strofinaccio e si sedette. Esitò, poi parlò, senza guardarla.
 
 «L'ho vista all'Everbrew. Con un ragazzo.»
 
@@ -350,7 +350,7 @@ Ephram sospirò.
 
 «Era meglio se avesse avuto un segreto con Jeremy.»
 
-Delia lo guardò per un lungo momento, con la tazza ferma a metà strada. Poi la posò sul tavolo, si alzò, gli passò accanto e, prima di uscire dalla cucina, gli diede un bacio leggero sulla testa, come si fa con i bambini.
+Delia lo guardò per un lungo momento, con la tazza ferma a metà strada. La posò sul tavolo, si alzò, gli passò accanto e, prima di uscire dalla cucina, gli diede un bacio leggero sulla testa, come si fa con i bambini.
 
 «Questa me la segno» disse. «Per quando avrai una figlia.»
 
