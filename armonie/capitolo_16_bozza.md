@@ -216,7 +216,7 @@ Non aggiunse altro, ed Ephram non chiese. Guardò fuori dalla vetrina, dove una 
 
 Ephram non rispose subito.
 
-Conosceva quella faccia. L'aveva vista per anni, seduto di fronte a lui a un tavolo di cucina, mentre lui stesso, quindicenne, rispondeva *bene* e saliva in camera. Solo che allora era dall'altra parte del vetro. Ed era servito molto tempo, troppo, per capire che anche chi stava di qua soffriva.
+Conosceva quella faccia. L'aveva vista per anni, di fronte a sé, a un tavolo di cucina, mentre lui stesso, quindicenne, rispondeva *bene* e saliva in camera. Solo che allora era dall'altra parte del vetro. Ed era servito molto tempo, troppo, per capire che anche chi stava di qua soffriva.
 
 Non lo disse. Non era il momento, e forse non sarebbe mai stato il momento.
 
